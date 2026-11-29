@@ -2,50 +2,50 @@
  "buy:base": {
   "n": 36,
   "n3": 22,
-  "avg3": -0.02,
-  "up3": 0.455,
-  "n_next": 29,
-  "same_next": 0.655,
-  "rev_next": 0.103,
-  "n3x": 22,
-  "avg3x": -0.051,
-  "up3x": 0.455,
-  "check": 0.455,
-  "check_n": 22,
+  "avg3": -0.033,
+  "up3": 0.409,
+  "n_next": 28,
+  "same_next": 0.643,
+  "rev_next": 0.107,
+  "n3x": 21,
+  "avg3x": -0.058,
+  "up3x": 0.429,
+  "check": 0.429,
+  "check_n": 21,
   "check_name": "之后 3 个月跑赢指数",
-  "check_base": 0.509
+  "check_base": 0.514
  },
  "buy:dip": {
-  "n": 82,
-  "n3": 41,
-  "avg3": 0.167,
-  "up3": 0.634,
-  "n_next": 53,
-  "same_next": 0.679,
-  "rev_next": 0.113,
-  "n3x": 41,
-  "avg3x": 0.146,
-  "up3x": 0.585,
-  "check": 0.585,
-  "check_n": 41,
+  "n": 86,
+  "n3": 42,
+  "avg3": 0.163,
+  "up3": 0.643,
+  "n_next": 54,
+  "same_next": 0.685,
+  "rev_next": 0.111,
+  "n3x": 42,
+  "avg3x": 0.144,
+  "up3x": 0.595,
+  "check": 0.595,
+  "check_n": 42,
   "check_name": "之后 3 个月跑赢指数",
-  "check_base": 0.509
+  "check_base": 0.514
  },
  "buy:mom": {
-  "n": 45,
-  "n3": 29,
-  "avg3": 0.097,
-  "up3": 0.517,
-  "n_next": 40,
-  "same_next": 0.75,
-  "rev_next": 0.1,
-  "n3x": 29,
-  "avg3x": 0.106,
-  "up3x": 0.483,
-  "check": 0.483,
-  "check_n": 29,
+  "n": 47,
+  "n3": 30,
+  "avg3": 0.1,
+  "up3": 0.533,
+  "n_next": 42,
+  "same_next": 0.762,
+  "rev_next": 0.095,
+  "n3x": 30,
+  "avg3x": 0.11,
+  "up3x": 0.5,
+  "check": 0.5,
+  "check_n": 30,
   "check_name": "之后 3 个月跑赢指数",
-  "check_base": 0.509
+  "check_base": 0.514
  },
  "buy:plc": {
   "n": 6,
@@ -73,7 +73,7 @@
   "check": 1.0,
   "check_n": 5,
   "check_name": "下一份公告还是同方向",
-  "check_base": 0.694
+  "check_base": 0.699
  },
  "buy:pull": {
   "n": 9,
@@ -89,7 +89,7 @@
   "check": 0.714,
   "check_n": 7,
   "check_name": "之后 3 个月跑赢指数",
-  "check_base": 0.509
+  "check_base": 0.514
  },
  "buy:short": {
   "n": 4,
@@ -120,7 +120,7 @@
   "up3x": 0.333
  },
  "sell:bounce": {
-  "n": 3,
+  "n": 4,
   "n3": 0,
   "avg3": null,
   "up3": null,
@@ -136,9 +136,9 @@
   "n3": 26,
   "avg3": -0.047,
   "up3": 0.308,
-  "n_next": 30,
-  "same_next": 0.633,
-  "rev_next": 0.233,
+  "n_next": 31,
+  "same_next": 0.613,
+  "rev_next": 0.258,
   "n3x": 26,
   "avg3x": -0.042,
   "up3x": 0.346
@@ -169,13 +169,13 @@
   "check": 1.0,
   "check_n": 1,
   "check_name": "90 天内反向",
-  "check_base": 0.222
+  "check_base": 0.237
  },
  "sell:stop": {
-  "n": 27,
-  "n3": 5,
-  "avg3": -0.045,
-  "up3": 0.4,
+  "n": 28,
+  "n3": 6,
+  "avg3": -0.067,
+  "up3": 0.333,
   "n_next": 10,
   "same_next": 0.9,
   "rev_next": 0.0,
@@ -185,7 +185,7 @@
   "check": 1.0,
   "check_n": 4,
   "check_name": "半年内没有买回",
-  "check_base": 0.645
+  "check_base": 0.625
  },
  "sell:wind": {
   "n": 1,

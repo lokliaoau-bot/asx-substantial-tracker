@@ -1,13 +1,8 @@
 {
  "schema": 2,
- "updated_at": "2026-11-29T11:38:57+11:00",
- "last_success_at": "2026-11-24T21:45:10+11:00",
+ "updated_at": "2026-12-07T18:16:11+11:00",
+ "last_success_at": "2026-12-07T18:08:27+11:00",
  "scanned_days": [
-  "2026-10-26",
-  "2026-10-27",
-  "2026-10-28",
-  "2026-10-29",
-  "2026-10-30",
   "2026-11-02",
   "2026-11-03",
   "2026-11-04",
@@ -30,41 +25,48 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07"
  ],
- "partial_days": {},
+ "partial_days": {
+  "2026-12-07": "18:08"
+ },
  "last_run": {
-  "ok": false,
-  "list_pages_ok": 0,
-  "substantial_found": 242,
-  "pdf_checked": 148,
-  "skipped_noise": 7,
+  "ok": true,
+  "list_pages_ok": 2,
+  "substantial_found": 586,
+  "pdf_checked": 293,
+  "skipped_noise": 26,
   "deferred": 0,
   "backfill": {
    "ok": true,
-   "from": "2026-11-08",
-   "added": 155,
-   "incremental": true
+   "from": "2026-11-21",
+   "added": 225,
+   "incremental": false
   },
   "insight": {
-   "detail_added": 11,
-   "prices_ok": 11,
+   "detail_added": 20,
+   "prices_ok": 18,
    "prices_failed": 0,
-   "history_added": 11,
-   "positions": 99,
-   "backfill_read": 0,
-   "backfill_added": 0,
+   "history_added": 19,
+   "positions": 114,
+   "backfill_read": 51,
+   "backfill_added": 47,
    "history_refreshed": 0,
-   "backfill_pending": 6,
+   "backfill_pending": 1,
    "reconcile": {
-    "ok": 54,
-    "bad": 7
+    "ok": 50,
+    "bad": 11
    }
   },
-  "errors": [
-   "读取 todayAnns.do 失败：HTTP 503（https://www.asx.com.au/asx/v2/statistics/todayAnns.do）",
-   "读取 prevBusDayAnns.do 失败：HTTP 503（https://www.asx.com.au/asx/v2/statistics/prevBusDayAnns.do）"
-  ]
+  "errors": []
  },
  "watchlist": [
   "Paradice Investment Management",
@@ -143,50 +145,50 @@
  },
  "calibration": {
   "buy:base": {
-   "n": 36,
-   "n3": 22,
-   "avg3": -0.033,
-   "up3": 0.409,
-   "n_next": 28,
-   "same_next": 0.643,
-   "rev_next": 0.107,
-   "n3x": 21,
-   "avg3x": -0.058,
-   "up3x": 0.429,
-   "check": 0.429,
-   "check_n": 21,
+   "n": 41,
+   "n3": 26,
+   "avg3": -0.027,
+   "up3": 0.423,
+   "n_next": 32,
+   "same_next": 0.688,
+   "rev_next": 0.094,
+   "n3x": 25,
+   "avg3x": -0.053,
+   "up3x": 0.4,
+   "check": 0.4,
+   "check_n": 25,
    "check_name": "之后 3 个月跑赢指数",
    "check_base": 0.514
   },
   "buy:dip": {
-   "n": 86,
-   "n3": 42,
-   "avg3": 0.163,
-   "up3": 0.643,
-   "n_next": 54,
-   "same_next": 0.685,
-   "rev_next": 0.111,
-   "n3x": 42,
-   "avg3x": 0.144,
-   "up3x": 0.595,
-   "check": 0.595,
-   "check_n": 42,
+   "n": 105,
+   "n3": 56,
+   "avg3": 0.126,
+   "up3": 0.625,
+   "n_next": 71,
+   "same_next": 0.718,
+   "rev_next": 0.099,
+   "n3x": 56,
+   "avg3x": 0.119,
+   "up3x": 0.607,
+   "check": 0.607,
+   "check_n": 56,
    "check_name": "之后 3 个月跑赢指数",
    "check_base": 0.514
   },
   "buy:mom": {
-   "n": 47,
-   "n3": 30,
-   "avg3": 0.1,
-   "up3": 0.533,
-   "n_next": 42,
-   "same_next": 0.762,
-   "rev_next": 0.095,
-   "n3x": 30,
-   "avg3x": 0.11,
-   "up3x": 0.5,
-   "check": 0.5,
-   "check_n": 30,
+   "n": 55,
+   "n3": 36,
+   "avg3": 0.085,
+   "up3": 0.5,
+   "n_next": 49,
+   "same_next": 0.755,
+   "rev_next": 0.082,
+   "n3x": 36,
+   "avg3x": 0.094,
+   "up3x": 0.472,
+   "check": 0.472,
+   "check_n": 36,
    "check_name": "之后 3 个月跑赢指数",
    "check_base": 0.514
   },
@@ -203,23 +205,23 @@
    "up3x": 0.667
   },
   "buy:prog": {
-   "n": 8,
-   "n3": 5,
-   "avg3": 0.028,
-   "up3": 0.2,
-   "n_next": 5,
+   "n": 11,
+   "n3": 8,
+   "avg3": 0.068,
+   "up3": 0.5,
+   "n_next": 8,
    "same_next": 1.0,
    "rev_next": 0.0,
-   "n3x": 5,
-   "avg3x": 0.027,
-   "up3x": 0.2,
+   "n3x": 8,
+   "avg3x": 0.066,
+   "up3x": 0.375,
    "check": 1.0,
-   "check_n": 5,
+   "check_n": 8,
    "check_name": "下一份公告还是同方向",
-   "check_base": 0.699
+   "check_base": 0.723
   },
   "buy:pull": {
-   "n": 9,
+   "n": 10,
    "n3": 7,
    "avg3": 0.309,
    "up3": 0.714,
@@ -248,7 +250,7 @@
    "check": 0.5,
    "check_n": 4,
    "check_name": "90 天内反向",
-   "check_base": 0.163
+   "check_base": 0.138
   },
   "sell:base": {
    "n": 4,
@@ -275,16 +277,16 @@
    "up3x": null
   },
   "sell:profit": {
-   "n": 43,
-   "n3": 26,
-   "avg3": -0.047,
-   "up3": 0.308,
-   "n_next": 31,
-   "same_next": 0.613,
-   "rev_next": 0.258,
-   "n3x": 26,
-   "avg3x": -0.042,
-   "up3x": 0.346
+   "n": 52,
+   "n3": 33,
+   "avg3": -0.035,
+   "up3": 0.364,
+   "n_next": 38,
+   "same_next": 0.632,
+   "rev_next": 0.211,
+   "n3x": 33,
+   "avg3x": -0.028,
+   "up3x": 0.424
   },
   "sell:rebal": {
    "n": 1,
@@ -299,7 +301,7 @@
    "up3x": null
   },
   "sell:short": {
-   "n": 2,
+   "n": 3,
    "n3": 0,
    "avg3": null,
    "up3": null,
@@ -312,38 +314,1258 @@
    "check": 1.0,
    "check_n": 1,
    "check_name": "90 天内反向",
-   "check_base": 0.237
+   "check_base": 0.188
   },
   "sell:stop": {
-   "n": 28,
-   "n3": 6,
-   "avg3": -0.067,
-   "up3": 0.333,
-   "n_next": 10,
-   "same_next": 0.9,
+   "n": 35,
+   "n3": 9,
+   "avg3": -0.038,
+   "up3": 0.444,
+   "n_next": 13,
+   "same_next": 0.923,
    "rev_next": 0.0,
-   "n3x": 5,
-   "avg3x": -0.017,
-   "up3x": 0.4,
+   "n3x": 8,
+   "avg3x": -0.011,
+   "up3x": 0.5,
    "check": 1.0,
-   "check_n": 4,
+   "check_n": 7,
    "check_name": "半年内没有买回",
-   "check_base": 0.625
+   "check_base": 0.69
   },
   "sell:wind": {
-   "n": 1,
-   "n3": 0,
-   "avg3": null,
-   "up3": null,
-   "n_next": 0,
-   "same_next": null,
-   "rev_next": null,
-   "n3x": 0,
-   "avg3x": null,
-   "up3x": null
+   "n": 3,
+   "n3": 1,
+   "avg3": 0.013,
+   "up3": 1.0,
+   "n_next": 1,
+   "same_next": 1.0,
+   "rev_next": 0.0,
+   "n3x": 1,
+   "avg3x": 0.032,
+   "up3x": 1.0,
+   "check": 1.0,
+   "check_n": 1,
+   "check_name": "下一份公告还是同方向",
+   "check_base": 0.724
   }
  },
  "notices": [
+  {
+   "id": "03175889",
+   "code": "RZI",
+   "company": "RA IZ INVEST L IMITED",
+   "date": "2026-12-07",
+   "time": "17:09",
+   "headline": "Change in substantial holding from Tiga Trading Pty Ltd",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175889",
+   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077kjtxzb8fq2d.pdf",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "",
+   "voting_power": [
+    15.14,
+    16.56
+   ],
+   "lodged_code": "",
+   "holder": "Thorney / Tiga Trading",
+   "group": "主动基金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Financials",
+   "insight": {
+    "action": "add_dip",
+    "label": "逢低加仓",
+    "tone": "bull",
+    "confidence": "中",
+    "reasons": [
+     "注意：这份公告的逐笔明细加总和持股数的变化对不上（明细多半没读全）。下面的方向和幅度按持股数判断，明细里的均价、买卖时间和交易形状不可信，没有用。",
+     "持股比例 15.14% → 16.56%，持股数增加 150 万股（相当于原持仓的 9%）。",
+     "这次披露的明细里（6/3–12/7，29 笔）：买入 126 万股。",
+     "变动时股价约 $0.400，之前近 1 个月 -1%、3 个月 -33%、6 个月 -27%、12 个月 -52%，处在一年区间（$0.300–$0.830）的低位。",
+     "同期小盘股指数（Small Ordinaries）3 个月 -8%、12 个月 -13%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
+     "这只股票平时波动就大（一天约 ±4.3%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
+     "综合打分：最像「逢低买入」（68%），依据：买之前股价跌了一轮；股价在一年区间的低位。其次是「普通加仓」20%。",
+     "怎么做的：在市场上买。",
+     "战略/家族投资者：用自有资金长期持有，有时会谋求话语权，增减持的分量比较重。"
+    ],
+    "style": "战略/家族投资者",
+    "tags": [],
+    "how": "在市场上买",
+    "purposes": [
+     {
+      "k": "dip",
+      "name": "逢低买入",
+      "p": 0.677
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.195
+     },
+     {
+      "k": "mom",
+      "name": "顺势追加",
+      "p": 0.047
+     }
+    ],
+    "strength": 18,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "03175885",
+   "code": "RZI",
+   "company": "RA IZ INVEST L IMITED",
+   "date": "2026-12-07",
+   "time": "17:07",
+   "headline": "Change in substantial holding for RZI",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175885",
+   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077kjk0rzpnphv.pdf",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "",
+   "voting_power": [
+    15.14,
+    16.56
+   ],
+   "lodged_code": "TEK",
+   "holder": "Thorney / Tiga Trading",
+   "group": "主动基金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Financials",
+   "insight": {
+    "action": "add_dip",
+    "label": "逢低加仓",
+    "tone": "bull",
+    "confidence": "中",
+    "reasons": [
+     "注意：这份公告的逐笔明细加总和持股数的变化对不上（明细多半没读全）。下面的方向和幅度按持股数判断，明细里的均价、买卖时间和交易形状不可信，没有用。",
+     "持股比例 15.14% → 16.56%，持股数增加 150 万股（相当于原持仓的 9%）。",
+     "这次披露的明细里（6/1–12/7，30 笔）：买入 128 万股。",
+     "变动时股价约 $0.400，之前近 1 个月 -1%、3 个月 -33%、6 个月 -27%、12 个月 -52%，处在一年区间（$0.300–$0.830）的低位。",
+     "同期小盘股指数（Small Ordinaries）3 个月 -8%、12 个月 -13%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
+     "这只股票平时波动就大（一天约 ±4.3%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
+     "综合打分：最像「逢低买入」（68%），依据：买之前股价跌了一轮；股价在一年区间的低位。其次是「普通加仓」20%。",
+     "怎么做的：在市场上买。",
+     "战略/家族投资者：用自有资金长期持有，有时会谋求话语权，增减持的分量比较重。"
+    ],
+    "style": "战略/家族投资者",
+    "tags": [],
+    "how": "在市场上买",
+    "purposes": [
+     {
+      "k": "dip",
+      "name": "逢低买入",
+      "p": 0.677
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.195
+     },
+     {
+      "k": "mom",
+      "name": "顺势追加",
+      "p": 0.047
+     }
+    ],
+    "strength": 18,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "03175764",
+   "code": "INA",
+   "company": "",
+   "date": "2026-12-07",
+   "time": "13:54",
+   "headline": "Ceasing to be a substantial holder",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175764",
+   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077k6y3ct6xmj0.pdf",
+   "price_sensitive": false,
+   "type": "ceasing",
+   "change_date": "",
+   "voting_power": [],
+   "lodged_code": "",
+   "holder": "Australian Retirement Trust",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Real Estate",
+   "insight": {
+    "action": "flip",
+    "label": "先买后卖，做了一个来回",
+    "tone": "neutral",
+    "confidence": "中",
+    "reasons": [
+     "持股比例降到 5% 以下。之后的买卖不用再公告，是否清仓看不出来。",
+     "这次披露的明细里（6/24–12/3，44 笔）：买入 289 万股（均价约 $4.25），卖出 452 万股（均价约 $5.00）。",
+     "分 32 天慢慢卖出，只占同期成交量的 1% 左右，不着急。",
+     "变动时股价约 $5.25，之前近 1 个月 -1%、3 个月 +45%、6 个月 +39%、12 个月 +3%，处在一年区间（$3.57–$5.36）的高位。",
+     "期间公司是被收购的一方（11/13「Receipt of non-exclusive proposal from Warburg Pincus」），但它买卖两边都有，这里不据此判断它是在套利还是借机退出。",
+     "买的量大多在前、卖的量大多在后：先买进再卖出，做了一个来回，卖出均价比买入价高 17.6%（赚了差价）。净卖出只是来回之后的差额，方向信号不强。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": []
+   }
+  },
+  {
+   "id": "03175356",
+   "code": "SXE",
+   "company": "SOUTHERN CROSS ELECTRICA L ENGINEERING L TD",
+   "date": "2026-12-04",
+   "time": "18:36",
+   "headline": "Change in substantial holding from Tiga Trading Pty Ltd",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175356",
+   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077hd3n4ctl02n.pdf",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "",
+   "voting_power": [
+    6.15,
+    5.02
+   ],
+   "lodged_code": "",
+   "holder": "Thorney / Tiga Trading",
+   "group": "主动基金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Industrials",
+   "insight": {
+    "action": "passive_dilute",
+    "label": "被动稀释（没怎么卖）",
+    "tone": "neutral",
+    "confidence": "高",
+    "reasons": [
+     "持股比例 6.15% → 5.02%，持股数减少 85.4 万股（相当于原持仓的 5%）。",
+     "持股数几乎没动，比例却掉了 1.13 个百分点：公司总股本变大了约 16%（增发、配售或期权行权），它没有跟着买，所以被摊薄。",
+     "对得上：公司在 7/13「SCEE successfully completes Share Purchase Plan」公告了融资。",
+     "战略/家族投资者：用自有资金长期持有，有时会谋求话语权，增减持的分量比较重。"
+    ],
+    "style": "战略/家族投资者",
+    "tags": []
+   }
+  },
+  {
+   "id": "03175236",
+   "code": "DRR",
+   "company": "",
+   "date": "2026-12-04",
+   "time": "16:12",
+   "headline": "Ceasing to be a substantial holder",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175236",
+   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077h2xmyphnjzf.pdf",
+   "price_sensitive": false,
+   "type": "ceasing",
+   "change_date": "2026-12-01",
+   "voting_power": [],
+   "lodged_code": "",
+   "holder": "Aware Super",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": true,
+   "sector": "Materials",
+   "insight": {
+    "action": "exit_loss",
+    "label": "减到 5% 以下，像止损离场",
+    "tone": "bear",
+    "confidence": "低",
+    "reasons": [
+     "持股比例降到 5% 以下。之后的买卖不用再公告，是否清仓看不出来。",
+     "变动时股价约 $3.82，之前近 1 个月 -4%、3 个月 -8%、6 个月 -14%、12 个月 -5%，处在一年区间（$3.60–$4.71）的低位。",
+     "综合打分：最像「止损或看法变差」（58%），依据：股价在一年区间的低位；卖之前股价跌了不少。其次是「普通减仓」23%。",
+     "怎么做的：在市场上卖。",
+     "前后三周它在 GYG、VNT 加仓：这边卖、那边买，整体并没有在撤。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。",
+     "这份是扫描件，数字靠文字识别，可能有错。"
+    ],
+    "style": "养老金",
+    "tags": [],
+    "how": "在市场上卖",
+    "purposes": [
+     {
+      "k": "stop",
+      "name": "止损或看法变差",
+      "p": 0.576
+     },
+     {
+      "k": "base",
+      "name": "普通减仓",
+      "p": 0.226
+     },
+     {
+      "k": "swap",
+      "name": "换股调出",
+      "p": 0.063
+     }
+    ],
+    "strength": null,
+    "side": "sell"
+   }
+  },
+  {
+   "id": "03175217",
+   "code": "CBE",
+   "company": "",
+   "date": "2026-12-04",
+   "time": "15:39",
+   "headline": "Change in substantial holding",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175217",
+   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077h1d8g6fpq78.pdf",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "",
+   "voting_power": [
+    5.031,
+    6.199
+   ],
+   "lodged_code": "",
+   "holder": "Australian Retirement Trust",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Materials",
+   "insight": {
+    "action": "add_pull",
+    "label": "回调时加仓（长期在涨）",
+    "tone": "bull",
+    "confidence": "中",
+    "reasons": [
+     "持股比例 5.031% → 6.199%，持股数增加 1,558 万股（相当于原持仓的 24%）。",
+     "这次披露的明细里（10/8–12/2，15 笔）：买入 1,594 万股（均价约 $0.266），卖出 35.8 万股（均价约 $0.179）。",
+     "变动时股价约 $0.260，之前近 1 个月 +18%、3 个月 -34%、6 个月 -26%、12 个月 +100%，处在一年区间（$0.090–$0.425）的中间。",
+     "同期小盘股指数（Small Ordinaries）3 个月 -7%、12 个月 -13%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
+     "这只股票平时波动就大（一天约 ±6.8%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
+     "逐笔看（14 个交易日）：买入的量有 59% 发生在股价下跌的日子（同期下跌的日子占 55%），这段时间股价 -22%；后半段的量是前半段的 10 倍以上，越做越多。",
+     "长短期方向不一样：长期是涨的（近 12 个月 +113%），最近才回落（近 3 个月 -27%），股价也不在一年的低位——是在上涨途中的回调里买，和“跌了很久去抄底”不是一回事。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "综合打分：最像「回调买入（长期在涨）」（60%），依据：长期在涨、最近回落，股价不在低位。其次是「普通加仓」18%、「逢低买入」9%。",
+     "怎么做的：在市场上分 14 个交易日慢慢买，不显眼。",
+     "前后三周它在 ALD 减仓：有买有卖，属于正常调整。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": [],
+    "how": "在市场上分 14 个交易日慢慢买，不显眼",
+    "purposes": [
+     {
+      "k": "pull",
+      "name": "回调买入（长期在涨）",
+      "p": 0.599
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.178
+     },
+     {
+      "k": "dip",
+      "name": "逢低买入",
+      "p": 0.091
+     }
+    ],
+    "strength": 39,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "mk-2924-03170668-6A1358828",
+   "code": "SMM",
+   "company": "Somerset Minerals Ltd",
+   "date": "2026-12-03",
+   "time": "17:30",
+   "headline": "Ceasing to be a substantial holder",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170668-6A1358828",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170668-6A1358828",
+   "price_sensitive": false,
+   "type": "ceasing",
+   "change_date": "2026-12-01",
+   "voting_power": [],
+   "lodged_code": "",
+   "holder": "Regal Funds Management",
+   "group": "主动基金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Materials",
+   "insight": {
+    "action": "exit_loss",
+    "label": "减到 5% 以下，像止损离场",
+    "tone": "bear",
+    "confidence": "高",
+    "reasons": [
+     "持股比例降到 5% 以下（上一次披露是 5.72%）。之后的买卖不用再公告，是否清仓看不出来。",
+     "这次披露的明细里（2/17–12/1，11 笔）：买入 3,500 万股（均价约 $0.009），卖出 1,871 万股（均价约 $0.010）。",
+     "变动时股价约 $0.005，之前近 1 个月 -29%、3 个月 -58%、6 个月 -50%、12 个月 -62%，处在一年区间（$0.005–$0.022）的低位。",
+     "同期小盘股指数（Small Ordinaries）3 个月 -8%、12 个月 -14%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
+     "卖出发生在收购消息（7/27「Receipt of Non-Binding Indicative Proposal - Updated」，消息出来后股价 +12%）之后：像是借收购带来的涨价退出，不等最终结果。",
+     "逐笔看（5 个交易日）：卖出的量有 65% 发生在股价下跌的日子（同期下跌的日子占 31%），这段时间股价 -69%。",
+     "它之前的平均买入成本约 $0.013（按 2025/12/17 以来的公告累计，覆盖了卖出前持仓的 100%），这次卖出价约 $0.010，低了 22%：是亏钱卖的。",
+     "持仓阶段：从建仓算起约 12 个月，持股比例最高到过 5.72%；这次之后比最高点至少少了 13%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 1 次买入、0 次减仓。这是它建仓以来第一次减仓。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「止损或看法变差」（92%），依据：卖出价低于自己的买入成本；卖之前股价跌了不少；股价在一年区间的低位。",
+     "怎么做的：在市场上卖。",
+     "前后三周它在 DXN、WTM 加仓：这边卖、那边买，像是换股（调仓）。",
+     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
+    ],
+    "style": "多空对冲基金",
+    "tags": [
+     "收购相关",
+     "换股"
+    ],
+    "how": "在市场上卖",
+    "purposes": [
+     {
+      "k": "stop",
+      "name": "止损或看法变差",
+      "p": 0.924
+     },
+     {
+      "k": "deal",
+      "name": "借收购消息退出",
+      "p": 0.036
+     },
+     {
+      "k": "base",
+      "name": "普通减仓",
+      "p": 0.02
+     }
+    ],
+    "strength": null,
+    "side": "sell"
+   }
+  },
+  {
+   "id": "mk-2924-03170104-2A1714490",
+   "code": "ASX",
+   "company": "ASX Ltd",
+   "date": "2026-12-02",
+   "time": "17:00",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170104-2A1714490",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170104-2A1714490",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "2026-11-30",
+   "voting_power": [
+    7.54,
+    6.43
+   ],
+   "lodged_code": "",
+   "holder": "AustralianSuper",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Financials",
+   "insight": {
+    "action": "trim_profit",
+    "label": "减仓，像获利了结",
+    "tone": "bear",
+    "confidence": "中",
+    "reasons": [
+     "持股比例 7.54% → 6.43%，持股数减少 205 万股（相当于原持仓的 14%）。",
+     "这次披露的明细里（4/1–11/30，240 笔）：买入 41.4 万股（均价约 $56.09），卖出 246 万股（均价约 $58.32）。",
+     "分 149 天慢慢卖出，只占同期成交量的 2% 左右，不着急。",
+     "变动时股价约 $67.65，之前近 1 个月 +2%、3 个月 +20%、6 个月 +43%、12 个月 +16%，处在一年区间（$45.31–$67.72）的高位。",
+     "逐笔看（86 个交易日）：卖出的量有 78% 发生在股价下跌的日子（同期下跌的日子占 49%），这段时间股价 +27%。",
+     "持仓阶段：从能查到的最早一份公告算起约 33 个月，持股比例最高到过 11.56%；这次之后比最高点少了 43%（按股数算）。之前公告过 4 次买入、3 次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：最像「获利了结」（75%），依据：卖之前股价涨了一大段；股价在一年区间的高位；已经拿了一年半以上。",
+     "怎么做的：在市场上分 86 个交易日慢慢卖，不显眼。",
+     "前后三周它在 A4N、PLS、PRU、RHC（共 5 只） 加仓：这边卖、那边买，整体并没有在撤。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": [
+     "已减三成"
+    ],
+    "how": "在市场上分 86 个交易日慢慢卖，不显眼",
+    "purposes": [
+     {
+      "k": "profit",
+      "name": "获利了结",
+      "p": 0.749
+     },
+     {
+      "k": "base",
+      "name": "普通减仓",
+      "p": 0.076
+     },
+     {
+      "k": "wind",
+      "name": "分批减仓（一路在减）",
+      "p": 0.074
+     }
+    ],
+    "strength": 20,
+    "side": "sell"
+   }
+  },
+  {
+   "id": "mk-2924-03170078-6A1358585",
+   "code": "SFR",
+   "company": "Sandfire Resources Limited",
+   "date": "2026-12-02",
+   "time": "16:27",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170078-6A1358585",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170078-6A1358585",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "2026-11-30",
+   "voting_power": [
+    9.45,
+    8.45
+   ],
+   "lodged_code": "",
+   "holder": "AustralianSuper",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Materials",
+   "insight": {
+    "action": "trim_wind",
+    "label": "分批减仓，已减掉三成以上",
+    "tone": "bear",
+    "confidence": "中",
+    "reasons": [
+     "持股比例 9.45% → 8.45%，持股数减少 468 万股（相当于原持仓的 11%）。",
+     "这次披露的明细里（10/12–11/30，79 笔）：买入 12.4 万股（均价约 $19.03），卖出 480 万股（均价约 $19.44）。",
+     "变动时股价约 $18.36，之前近 1 个月 -9%、3 个月 -20%、6 个月 -6%、12 个月 +17%，处在一年区间（$14.72–$24.15）的中低位。",
+     "这是它近 4 个月在这只股票上连续第 2 次减仓。",
+     "逐笔看（24 个交易日）：卖出的量有 35% 发生在股价下跌的日子（同期下跌的日子占 58%），这段时间股价 -17%。",
+     "减掉的不到原持仓的一成多，属于小幅减仓。",
+     "持仓阶段：从能查到的最早一份公告算起约 15 个月，持股比例最高到过 14.74%；这次之后比最高点少了 41%（按股数算）。之前公告过 0 次买入、5 次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：最像「分批减仓（一路在减）」（32%），依据：已经比最高点少了 41%；这家基金一旦开始减仓，通常会一路减下去；近 4 个月连续第 2 次减仓。其次是「止损或看法变差」23%、「普通减仓」17%。",
+     "怎么做的：在市场上分 24 个交易日慢慢卖，不显眼。",
+     "这个结论贴着边：「卖之前股价跌了不少」这条证据的分量差三成，结论就会变成「减仓，像止损」。",
+     "前后三周它在 A4N、PLS、PRU、RHC（共 5 只） 加仓：这边卖、那边买，整体并没有在撤。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": [
+     "连续减仓",
+     "已减三成"
+    ],
+    "how": "在市场上分 24 个交易日慢慢卖，不显眼",
+    "purposes": [
+     {
+      "k": "wind",
+      "name": "分批减仓（一路在减）",
+      "p": 0.315
+     },
+     {
+      "k": "stop",
+      "name": "止损或看法变差",
+      "p": 0.23
+     },
+     {
+      "k": "base",
+      "name": "普通减仓",
+      "p": 0.173
+     }
+    ],
+    "strength": 30,
+    "side": "sell"
+   }
+  },
+  {
+   "id": "mk-2924-03170073-3A708108",
+   "code": "BSL",
+   "company": "Bluescope Steel Limited",
+   "date": "2026-12-02",
+   "time": "16:22",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170073-3A708108",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170073-3A708108",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "2026-11-30",
+   "voting_power": [
+    13.52,
+    12.48
+   ],
+   "lodged_code": "",
+   "holder": "AustralianSuper",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Materials",
+   "insight": {
+    "action": "trim_profit",
+    "label": "减仓，像获利了结",
+    "tone": "bear",
+    "confidence": "高",
+    "reasons": [
+     "持股比例 13.52% → 12.48%，持股数减少 453 万股（相当于原持仓的 8%）。",
+     "这次披露的明细里（1/6–11/30，253 笔）：买入 36.5 万股（均价约 $30.92），卖出 489 万股（均价约 $32.73）。",
+     "分 174 天慢慢卖出，只占同期成交量的 1% 左右，不着急。",
+     "变动时股价约 $32.73，之前近 1 个月 -2%、3 个月 +8%、6 个月 +6%、12 个月 +42%，处在一年区间（$22.34–$34.46）的高位。",
+     "逐笔看（91 个交易日）：卖出的量有 20% 发生在股价下跌的日子（同期下跌的日子占 43%），这段时间股价 +21%；后半段的量是前半段的 10 倍以上，越做越多。",
+     "减掉的不到原持仓的一成多，属于小幅减仓。",
+     "它之前的平均买入成本约 $22.22（按 2024/2/26 以来的公告累计，覆盖了卖出前持仓的 65%），这次卖出价约 $32.73，高出 47%：是赚钱卖的。",
+     "持仓阶段：从首次越过 5% 披露线算起约 29 个月，持股比例最高到过 13.52%。之前公告过 9 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "流动性：卖之前的持仓相当于这只股票约 45 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
+     "综合打分：最像「获利了结」（98%），依据：卖出价高于自己的买入成本；股价在一年区间的高位；卖之前股价涨了一大段。",
+     "怎么做的：在市场上分 91 个交易日慢慢卖，不显眼。",
+     "前后三周它在 A4N、PLS、PRU、RHC（共 5 只） 加仓：这边卖、那边买，整体并没有在撤。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": [
+     "仓位难卖"
+    ],
+    "how": "在市场上分 91 个交易日慢慢卖，不显眼",
+    "purposes": [
+     {
+      "k": "profit",
+      "name": "获利了结",
+      "p": 0.981
+     },
+     {
+      "k": "rebal",
+      "name": "仓位管理（涨多了减一点）",
+      "p": 0.012
+     },
+     {
+      "k": "base",
+      "name": "普通减仓",
+      "p": 0.004
+     }
+    ],
+    "strength": 12,
+    "side": "sell"
+   }
+  },
+  {
+   "id": "mk-2924-03170071-6A1358582",
+   "code": "PLS",
+   "company": "PLS Group Ltd",
+   "date": "2026-12-02",
+   "time": "16:19",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170071-6A1358582",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170071-6A1358582",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "2026-11-30",
+   "voting_power": [
+    15.32,
+    16.68
+   ],
+   "lodged_code": "",
+   "holder": "AustralianSuper",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Materials",
+   "insight": {
+    "action": "add_dip",
+    "label": "逢低加仓",
+    "tone": "bull",
+    "confidence": "高",
+    "reasons": [
+     "持股比例 15.32% → 16.68%，持股数增加 4,408 万股（相当于原持仓的 9%）。",
+     "这次披露的明细里（11/23–11/30，12 笔）：买入 4,428 万股（均价约 $2.64），卖出 19.9 万股（均价约 $2.63）。",
+     "变动时股价约 $2.58，之前近 1 个月 -2%、3 个月 -52%、6 个月 -62%、12 个月 -36%，处在一年区间（$2.56–$6.74）的低位。",
+     "这是它近 4 个月在这只股票上连续第 4 次加仓。",
+     "逐笔看（6 个交易日）：买入的量有 100% 发生在股价下跌的日子（同期下跌的日子占 50%），这段时间股价 -2%；后半段的量是前半段的 0.4 倍，越做越少。",
+     "持仓阶段：从能查到的最早一份公告算起约 35 个月，持股比例最高到过 17.54%。之前公告过 13 次买入、5 次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：最像「逢低买入」（87%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入的量集中在股价下跌的日子。",
+     "怎么做的：在市场上买。",
+     "前后三周它在 ASX、BSL、QBE、SFR 减仓：有买有卖，属于正常调整。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": [
+     "连续加仓"
+    ],
+    "how": "在市场上买",
+    "purposes": [
+     {
+      "k": "dip",
+      "name": "逢低买入",
+      "p": 0.868
+     },
+     {
+      "k": "prog",
+      "name": "按计划持续建仓",
+      "p": 0.052
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.038
+     }
+    ],
+    "strength": 39,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "mk-2924-03170047-3A708097",
+   "code": "RWC",
+   "company": "Reliance Worldwide Corporation Ltd",
+   "date": "2026-12-02",
+   "time": "15:23",
+   "headline": "Ceasing to be a substantial holder",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170047-3A708097",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170047-3A708097",
+   "price_sensitive": false,
+   "type": "ceasing",
+   "change_date": "2026-11-27",
+   "voting_power": [],
+   "lodged_code": "",
+   "holder": "Aware Super",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Industrials",
+   "insight": {
+    "action": "flip",
+    "label": "先买后卖，做了一个来回",
+    "tone": "neutral",
+    "confidence": "中",
+    "reasons": [
+     "持股比例降到 5% 以下（上一次披露是 5.31%）。之后的买卖不用再公告，是否清仓看不出来。",
+     "这次披露的明细里（3/26–11/27，105 笔）：买入 3,558 万股（均价约 $4.06），卖出 4,399 万股（均价约 $4.19）。",
+     "变动时股价约 $5.06，之前近 1 个月 +17%、3 个月 +21%、6 个月 +60%、12 个月 +20%，处在一年区间（$2.90–$5.10）的高位。",
+     "期间公司是被收购的一方（11/4「Dispatch of Scheme Booklet, letter and proxy form」），但它买卖两边都有，这里不据此判断它是在套利还是借机退出。",
+     "买的量大多在前、卖的量大多在后：先买进再卖出，做了一个来回，卖出均价比买入价高 3.4%（赚了差价）。净卖出只是来回之后的差额，方向信号不强。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": []
+   }
+  },
+  {
+   "id": "mk-2924-03170037-2A1714468",
+   "code": "CU6",
+   "company": "CLARITY PHARMACEUTICALS LTD",
+   "date": "2026-12-02",
+   "time": "15:04",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170037-2A1714468",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03170037-2A1714468",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "",
+   "voting_power": [
+    5.07,
+    6.37
+   ],
+   "lodged_code": "",
+   "holder": "Rest",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Health Care",
+   "insight": {
+    "action": "add_dip",
+    "label": "逢低加仓",
+    "tone": "bull",
+    "confidence": "中",
+    "reasons": [
+     "注意：这份公告的逐笔明细加总和持股数的变化对不上（明细多半没读全）。下面的方向和幅度按持股数判断，明细里的均价、买卖时间和交易形状不可信，没有用。",
+     "持股比例 5.07% → 6.37%，持股数增加 488 万股（相当于原持仓的 26%）。",
+     "这次披露的明细里（11/17–11/30，17 笔）：买入 620 万股。",
+     "变动时股价约 $1.80，之前近 1 个月 +15%、3 个月 -21%、6 个月 -24%、12 个月 -50%，处在一年区间（$1.38–$3.96）的低位。",
+     "这是它近 4 个月在这只股票上连续第 2 次加仓。",
+     "持仓阶段：从建仓算起约 35 个月，持股比例最高到过 5.07%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
+     "综合打分：最像「逢低买入」（76%），依据：买之前股价跌了一轮；股价在一年区间的低位。其次是「普通加仓」13%。",
+     "怎么做的：在市场上买。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": [
+     "连续加仓"
+    ],
+    "how": "在市场上买",
+    "purposes": [
+     {
+      "k": "dip",
+      "name": "逢低买入",
+      "p": 0.759
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.133
+     },
+     {
+      "k": "mom",
+      "name": "顺势追加",
+      "p": 0.032
+     }
+    ],
+    "strength": 63,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "mk-2924-03169541-3A707993",
+   "code": "TTT",
+   "company": "TITOMIC LTD",
+   "date": "2026-12-01",
+   "time": "17:29",
+   "headline": "Ceasing to be a substantial holder",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03169541-3A707993",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03169541-3A707993",
+   "price_sensitive": false,
+   "type": "ceasing",
+   "change_date": "2026-11-26",
+   "voting_power": [],
+   "lodged_code": "",
+   "holder": "Regal Funds Management",
+   "group": "主动基金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "",
+   "insight": {
+    "action": "exit_deal",
+    "label": "收购消息后减到 5% 以下，借机退出",
+    "tone": "neutral",
+    "confidence": "中",
+    "reasons": [
+     "持股比例降到 5% 以下（上一次披露是 5.6%）。之后的买卖不用再公告。",
+     "这次披露的明细里（11/10–11/26，11 笔）：卖出 1,055 万股（均价约 $0.090）。",
+     "卖出发生在收购消息（11/23「Results of Scheme Meeting」，从标题看这家公司是被收购的一方）之后：像是借收购带来的涨价退出，不等最终结果。",
+     "这是它近 4 个月在这只股票上连续第 2 次减仓。",
+     "上一份公告时持有 1.01 亿股，这次明细里净卖出 1,055 万股：估计还剩约 9,084 万股（约 5.0%，没算总股本的变化）。",
+     "它之前的平均买入成本约 $0.177（按 2024/10/22 以来的公告累计，覆盖了卖出前持仓的 100%），这次卖出价约 $0.090，低了 49%：是亏钱卖的。",
+     "持仓阶段：从建仓算起约 25 个月，持股比例最高到过 8.84%；这次之后比最高点至少少了 43%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 3 次买入、2 次减仓。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「借收购消息退出」（29%），依据：卖出发生在公司被收购的消息之后。其次是「止损或看法变差」22%、「分批减仓（一路在减）」18%。",
+     "怎么做的：在市场上卖。",
+     "这个结论贴着边：「卖出价低于自己的买入成本」这条证据的分量差三成，结论就会变成「减到 5% 以下，像止损离场」。",
+     "前后三周它在 DXN、WTM 加仓：这边卖、那边买，像是换股（调仓）。",
+     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
+    ],
+    "style": "多空对冲基金",
+    "tags": [
+     "收购相关",
+     "连续减仓",
+     "已减三成",
+     "换股"
+    ],
+    "how": "在市场上卖",
+    "purposes": [
+     {
+      "k": "deal",
+      "name": "借收购消息退出",
+      "p": 0.287
+     },
+     {
+      "k": "stop",
+      "name": "止损或看法变差",
+      "p": 0.216
+     },
+     {
+      "k": "wind",
+      "name": "分批减仓（一路在减）",
+      "p": 0.183
+     }
+    ],
+    "strength": 34,
+    "side": "sell"
+   }
+  },
+  {
+   "id": "mk-2924-03169478-2A1714204",
+   "code": "SBZ",
+   "company": "Schoolblazer Ltd",
+   "date": "2026-12-01",
+   "time": "16:26",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03169478-2A1714204",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03169478-2A1714204",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "2026-11-30",
+   "voting_power": [
+    13.82,
+    14.9
+   ],
+   "lodged_code": "",
+   "holder": "Perennial",
+   "group": "主动基金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Industrials",
+   "insight": {
+    "action": "add_placement",
+    "label": "参与配售加仓",
+    "tone": "bull",
+    "confidence": "高",
+    "reasons": [
+     "持股比例 13.82% → 14.9%，持股数增加 802 万股（相当于原持仓的 11%）。",
+     "这次披露的明细里（8/31–11/30，62 笔）：买入 1,776 万股（均价约 $0.118），卖出 974 万股（均价约 $0.100）。",
+     "它买入的量是同期整个市场成交量的 1.2 倍：不可能都是在场内成交的，大部分应该是认购新股（配售）、大宗交易或场外转让。",
+     "变动时股价约 $0.125，之前近 1 个月 +9%、3 个月 -24%、6 个月 -31%、12 个月 -47%，处在一年区间（$0.095–$0.240）的低位。",
+     "同期小盘股指数（Small Ordinaries）3 个月 -10%、12 个月 -15%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
+     "公司在 11/6「Proposed issue of securities - SBZ」公告了融资：这次买入很可能主要是认购新股（参与融资，价格通常比市价低），不是在市场上抢筹。",
+     "这是它近 4 个月在这只股票上连续第 3 次加仓。",
+     "逐笔看（24 个交易日）：买入的量有 10% 发生在股价下跌的日子（同期下跌的日子占 33%），这段时间股价 -22%。",
+     "持仓阶段：从能查到的最早一份公告算起约 7 个月，持股比例最高到过 13.82%；这次之后是它在这只股票上持仓的新高。之前公告过 4 次买入、0 次减仓。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「参与融资」（91%），依据：公司同期公告了融资，而且买入量超过场内成交量或总股本明显增加；买入量超过同期全市场成交量，是一次性拿下的。",
+     "怎么做的：多半是认购新股（配售）。至于为什么：撇开成交方式不看，动机上最像「换股调入」（在各种动机里占 38%）。",
+     "前后三周它在 AMX、FLX、PC2 减仓：像是把钱从那边挪到这只（调仓）。",
+     "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
+    ],
+    "style": "主动选股基金",
+    "tags": [
+     "参与融资",
+     "连续加仓",
+     "换股"
+    ],
+    "how": "多半是认购新股（配售）",
+    "why": {
+     "k": "swap",
+     "name": "换股调入",
+     "p": 0.38
+    },
+    "purposes": [
+     {
+      "k": "plc",
+      "name": "参与融资",
+      "p": 0.91
+     },
+     {
+      "k": "swap",
+      "name": "换股调入",
+      "p": 0.034
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.03
+     }
+    ],
+    "strength": 64,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "mk-2924-03168976-6A1358108",
+   "code": "GMD",
+   "company": "Genesis Minerals Ltd",
+   "date": "2026-11-30",
+   "time": "19:12",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168976-6A1358108",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168976-6A1358108",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "2026-11-26",
+   "voting_power": [
+    16.16,
+    9.98
+   ],
+   "lodged_code": "",
+   "holder": "AustralianSuper",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Materials",
+   "insight": {
+    "action": "passive_dilute",
+    "label": "被动稀释（没怎么卖）",
+    "tone": "neutral",
+    "confidence": "高",
+    "reasons": [
+     "持股比例 16.16% → 9.98%，持股数增加 1,277 万股（相当于原持仓的 7%）。",
+     "持股数几乎没动，比例却掉了 6.18 个百分点：公司总股本变大了约 73%（增发、配售或期权行权），它没有跟着买，所以被摊薄。",
+     "对得上：公司在 10/27「BTR:Genesis Leads $82m Placement to Accelerate Sandstone Gro」公告了融资。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": []
+   }
+  },
+  {
+   "id": "mk-2924-03168898-6A1358063",
+   "code": "WTM",
+   "company": "WARATAH MINERALS LTD",
+   "date": "2026-11-30",
+   "time": "17:55",
+   "headline": "Becoming a substantial holder",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168898-6A1358063",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168898-6A1358063",
+   "price_sensitive": false,
+   "type": "becoming",
+   "change_date": "2026-11-26",
+   "voting_power": [
+    5.29
+   ],
+   "lodged_code": "",
+   "holder": "Regal Funds Management",
+   "group": "主动基金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Materials",
+   "insight": {
+    "action": "build_placement",
+    "label": "参与配售建仓",
+    "tone": "bull",
+    "confidence": "高",
+    "reasons": [
+     "持股比例首次达到 5.29%，共 2,360 万股。",
+     "成为大股东前 4 个月（11/5–11/26，10 笔）：买入 756 万股（均价约 $0.648）。",
+     "它买入的量占了同期全市场成交量的 27%：是这段时间最主要的买家之一，买得很坚决。",
+     "变动时股价约 $0.620，之前近 1 个月 -14%、3 个月 ±0%、6 个月 -7%、12 个月 +17%，处在一年区间（$0.430–$0.840）的中间。",
+     "同期小盘股指数（Small Ordinaries）3 个月 -12%、12 个月 -17%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
+     "公司的发行文件对得上：11/26 按 $0.650 发行 7,692 万股新股（配售，Appendix 3B），发行价比公告前一天的收盘价低 6%；它的买入均价约 $0.648，就是在认购这次发行。",
+     "买入紧跟在公司 10/30「Quarterly Activities/Appendix 5B Cash Flow Report」之后：像是对这份业绩的反应。",
+     "逐笔看（6 个交易日）：买入的量有 6% 发生在股价下跌的日子（同期下跌的日子占 71%），这段时间股价 -21%；后半段的量是前半段的 10 倍以上，越做越多。",
+     "最近 4 个月净买入的只占现有持仓的 32%：早就有底仓，这次只是加到了 5% 披露线以上。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「参与融资」（95%），依据：公司的发行文件（Appendix 3B/2A）价格、日期都对得上；公司同期公告了融资。",
+     "怎么做的：认购公司发的新股（公司的发行文件对得上）。至于为什么：撇开成交方式不看，动机上最像「换股调入」（在各种动机里占 54%）。",
+     "前后三周它在 AI1、CYC、FLC、MVP（共 10 只） 减仓：像是把钱从那边挪到这只（调仓）。",
+     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
+    ],
+    "style": "多空对冲基金",
+    "tags": [
+     "参与融资",
+     "业绩后",
+     "换股"
+    ],
+    "how": "认购公司发的新股（公司的发行文件对得上）",
+    "why": {
+     "k": "swap",
+     "name": "换股调入",
+     "p": 0.542
+    },
+    "purposes": [
+     {
+      "k": "plc",
+      "name": "参与融资",
+      "p": 0.95
+     },
+     {
+      "k": "swap",
+      "name": "换股调入",
+      "p": 0.027
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.015
+     }
+    ],
+    "strength": 67,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "mk-2924-03168811-6A1358013",
+   "code": "AHE",
+   "company": "Adheris Health Ltd",
+   "date": "2026-11-30",
+   "time": "16:49",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168811-6A1358013",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168811-6A1358013",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "2026-11-26",
+   "voting_power": [
+    15.03,
+    18.39
+   ],
+   "lodged_code": "",
+   "holder": "Perennial",
+   "group": "主动基金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Health Care",
+   "insight": {
+    "action": "add_dip",
+    "label": "逢低加仓",
+    "tone": "bull",
+    "confidence": "高",
+    "reasons": [
+     "持股比例 15.03% → 18.39%，持股数增加 2,750 万股（相当于原持仓的 31%）。",
+     "这次披露的明细里（2025/4/10–2026/11/26，131 笔）：买入 1.42 亿股（均价约 $0.018），卖出 1.15 亿股（均价约 $0.018）。",
+     "它买入的量占了同期全市场成交量的 36%：是这段时间最主要的买家之一，买得很坚决。",
+     "变动时股价约 $0.012，之前近 1 个月 -8%、3 个月 -14%、6 个月 -40%、12 个月 -40%，处在一年区间（$0.012–$0.024）的低位。",
+     "同期小盘股指数（Small Ordinaries）3 个月 -12%、12 个月 -17%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
+     "这只股票平时波动就大（一天约 ±5.8%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
+     "逐笔看（62 个交易日）：买入的量有 10% 发生在股价下跌的日子（同期下跌的日子占 33%），这段时间股价 -86%；后半段的量是前半段的 3.7 倍，越做越多。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
+     "交易形状：这次买的量有 60% 集中在 11/26 一天，是平时日成交量的 10 倍——是一次性拿下一大笔（接了别人的大宗，或认购新股），不是在市场上慢慢买。",
+     "跟投比例：这段时间公司的总股本增加了约 7%（发了新股），它的持股数增加了 31%——比按比例跟投多得多（约 4.5 倍），是借这次发新股主动提高了自己的份额。",
+     "综合打分：最像「逢低买入」（61%），依据：股价在一年区间的低位；买之前股价跌了一轮；买的过程中股价一直在跌，它没有停。其次是「换股调入」16%、「普通加仓」14%。",
+     "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
+     "前后三周它在 AMX、FLX、PC2 减仓：像是把钱从那边挪到这只（调仓）。",
+     "同一只股票上，名单里的 Mercer 最近一个月却在减仓：机构之间看法不一。",
+     "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
+    ],
+    "style": "主动选股基金",
+    "tags": [
+     "超比例",
+     "大宗",
+     "换股",
+     "有人反向"
+    ],
+    "how": "一次性的大宗交易，不是在市场上零散成交",
+    "purposes": [
+     {
+      "k": "dip",
+      "name": "逢低买入",
+      "p": 0.613
+     },
+     {
+      "k": "swap",
+      "name": "换股调入",
+      "p": 0.16
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.139
+     }
+    ],
+    "strength": 70,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "mk-2924-03168782-2A1713862",
+   "code": "RHC",
+   "company": "Ramsay Health Care Limited",
+   "date": "2026-11-30",
+   "time": "16:29",
+   "headline": "Change in substantial holding",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168782-2A1713862",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168782-2A1713862",
+   "price_sensitive": false,
+   "type": "change",
+   "change_date": "2026-11-26",
+   "voting_power": [
+    6.43,
+    8.56
+   ],
+   "lodged_code": "",
+   "holder": "AustralianSuper",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Health Care",
+   "insight": {
+    "action": "add_chase",
+    "label": "顺势加仓",
+    "tone": "bull",
+    "confidence": "中",
+    "reasons": [
+     "持股比例 6.43% → 8.56%，持股数增加 490 万股（相当于原持仓的 33%）。",
+     "这次披露的明细里（11/23–11/26，8 笔）：买入 490 万股（均价约 $51.85），卖出 1,290 股（均价约 $53.85）。",
+     "变动时股价约 $51.04，之前近 1 个月 -8%、3 个月 +2%、6 个月 +38%、12 个月 +37%，处在一年区间（$34.10–$56.07）的中高位。",
+     "这是它近 4 个月在这只股票上连续第 3 次加仓。",
+     "它之前的平均买入成本约 $44.92，这次买入价约 $51.85，比成本高 15%：已经赚钱了还在加，是加码。",
+     "持仓阶段：从建仓算起约 8 个月，持股比例最高到过 6.43%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：最像「顺势追加」（41%），依据：股价在一年区间的高位；已经赚钱了还在加；近 3 个月股价在涨。其次是「按计划持续建仓」28%、「普通加仓」16%。",
+     "怎么做的：在市场上买。",
+     "这个结论贴着边：「近 4 个月连续第 3 次加仓」这条证据的分量差三成，结论就会变成「持续加仓，像按计划建仓」。",
+     "前后三周它在 ASX、BSL、QBE、SFR 减仓：有买有卖，属于正常调整。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": [
+     "连续加仓"
+    ],
+    "how": "在市场上买",
+    "purposes": [
+     {
+      "k": "mom",
+      "name": "顺势追加",
+      "p": 0.412
+     },
+     {
+      "k": "prog",
+      "name": "按计划持续建仓",
+      "p": 0.282
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.155
+     }
+    ],
+    "strength": 84,
+    "side": "buy"
+   }
+  },
+  {
+   "id": "mk-2924-03168751-6A1357979",
+   "code": "GMD",
+   "company": "GENESIS MINERALS LIMITED",
+   "date": "2026-11-30",
+   "time": "15:56",
+   "headline": "Ceasing to be a substantial holder",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168751-6A1357979",
+   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03168751-6A1357979",
+   "price_sensitive": false,
+   "type": "ceasing",
+   "change_date": "2026-11-26",
+   "voting_power": [],
+   "lodged_code": "",
+   "holder": "Australian Retirement Trust",
+   "group": "养老金",
+   "confidence": "高",
+   "ocr": false,
+   "sector": "Materials",
+   "insight": {
+    "action": "short_out",
+    "label": "买入不久就卖出，像短线交易",
+    "tone": "neutral",
+    "confidence": "中",
+    "reasons": [
+     "持股比例降到 5% 以下（上一次披露是 5.714%）。之后的买卖不用再公告，是否清仓看不出来。",
+     "这次披露的明细里（11/19–11/25，8 笔）：买入 253 万股（均价约 $6.47），卖出 2.8 万股（均价约 $6.03）。",
+     "变动时股价约 $6.40，之前近 1 个月 ±0%、3 个月 -23%、6 个月 +15%、12 个月 -3%，处在一年区间（$4.80–$8.67）的中低位。",
+     "这只股票平时波动就大（一天约 ±4.1%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
+     "期间公司有并购相关的公告（11/23「VAU: Final Outcome of Scheme Consideration Elections」），从标题看这家公司是出手收购的一方（或者只是对方的公告），这里不据此下结论。",
+     "它 7 天前的公告还是加仓，这么快就掉头。",
+     "它之前的平均买入成本约 $6.66（按 2026/7/24 以来的公告累计，覆盖了卖出前持仓的 41%），这次卖出价约 $6.03，和成本差不多：不像获利了结，也谈不上止损。",
+     "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5.71%；这次之后比最高点至少少了 12%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "综合打分：最像「短线交易」（51%），依据：7 天前还在加仓；这家基金经常卖了不久就反手。其次是「普通减仓」22%、「换股调出」14%。",
+     "怎么做的：在市场上卖。",
+     "这个结论贴着边：「7 天前还在加仓」这条证据的分量差三成，结论就会变成「减到 5% 以下」。",
+     "前后三周它在 AZJ、CBE、MTS、PPT（共 6 只） 加仓：这边卖、那边买，整体并没有在撤。",
+     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
+    ],
+    "style": "养老金",
+    "tags": [],
+    "how": "在市场上卖",
+    "purposes": [
+     {
+      "k": "short",
+      "name": "短线交易",
+      "p": 0.51
+     },
+     {
+      "k": "base",
+      "name": "普通减仓",
+      "p": 0.217
+     },
+     {
+      "k": "swap",
+      "name": "换股调出",
+      "p": 0.141
+     }
+    ],
+    "strength": null,
+    "side": "sell"
+   }
+  },
   {
    "id": "mk-2924-03167406-6A1357370",
    "code": "PNR",
@@ -381,11 +1603,11 @@
      "减掉的不到原持仓的一成多，属于小幅减仓。",
      "长短期方向不一样：长期跌了很多（近 12 个月 -40%），最近在反弹（近 3 个月 +19%）——是趁反弹卖。不知道它的成本，说不准是赚是亏，但不是“高位获利了结”，也不是“越跌越卖”。",
      "持仓阶段：从能查到的最早一份公告算起约 33 个月，持股比例最高到过 14.54%；这次之后比最高点少了 32%（按股数算）。之前公告过 6 次买入、8 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：最像「趁反弹减仓」（36%），依据：长期跌了很多、最近反弹时卖。其次是「换股调出」18%、「普通减仓」16%。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「趁反弹减仓」（33%），依据：长期跌了很多、最近反弹时卖。其次是「换股调出」25%、「普通减仓」14%。",
      "怎么做的：在市场上卖。",
-     "这个结论贴着边：「同期在另外 2 只股票上加仓」这条证据的分量差三成，结论就会变成「减仓」。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是原材料/矿业、买的多是科技，像行业轮动。",
+     "这个结论贴着边：「卖的和买的不在一个行业」这条证据的分量差三成，结论就会变成「减仓」。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。卖的是原材料/矿业、买的多是科技，像行业轮动。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -399,17 +1621,17 @@
      {
       "k": "bounce",
       "name": "趁反弹减仓",
-      "p": 0.358
+      "p": 0.327
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.182
+      "p": 0.254
      },
      {
       "k": "base",
       "name": "普通减仓",
-      "p": 0.158
+      "p": 0.144
      }
     ],
     "strength": 38,
@@ -474,20 +1696,47 @@
    "ocr": false,
    "sector": "Energy",
    "insight": {
-    "action": "flip",
-    "label": "先买后卖，做了一个来回",
+    "action": "slip",
+    "label": "小幅卖出，刚好跌破 5% 线",
     "tone": "neutral",
     "confidence": "中",
     "reasons": [
-     "持股比例降到 5% 以下。之后的买卖不用再公告，是否清仓看不出来。",
+     "持股比例降到 5% 以下（上一次披露是 5.005%）。之后的买卖不用再公告。",
      "这次披露的明细里（4/8–11/24，247 笔）：买入 302 万股（均价约 $36.08），卖出 305 万股（均价约 $36.14）。",
      "分 130 天慢慢卖出，只占同期成交量的 1% 左右，不着急。",
      "变动时股价约 $34.38，之前近 1 个月 -12%、3 个月 -19%、6 个月 +2%、12 个月 +11%，处在一年区间（$27.75–$44.84）的中低位。",
-     "买的量大多在前、卖的量大多在后：先买进再卖出，做了一个来回，卖出均价比买入价高 0.2%（基本持平）。净卖出只是来回之后的差额，方向信号不强。",
+     "上一次披露时就只比 5% 高一点，这次只卖了很少一部分就跌破了披露线，谈不上清仓。",
+     "逐笔看（71 个交易日）：卖出的量有 70% 发生在股价下跌的日子（同期下跌的日子占 47%），这段时间股价 +7%；后半段的量是前半段的 2.2 倍，越做越多。",
+     "上一份公告时持有 1,193 万股，这次明细里净卖出 2.9 万股：估计还剩约 1,190 万股（约 5.0%，没算总股本的变化）。",
+     "持仓阶段：从首次越过 5% 披露线算起约 8 个月，持股比例最高到过 5%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "形式上只是刚好跌破 5% 线；综合打分：最像「止损或看法变差」（32%），依据：卖之前股价跌了不少；股价在一年区间的低位。其次是「仓位管理（涨多了减一点）」21%、「普通减仓」20%。",
+     "怎么做的：在市场上分 71 个交易日慢慢卖，不显眼。",
+     "前后三周它在 AZJ、CBE、GMD、MTS（共 8 只） 加仓：这边卖、那边买，整体并没有在撤。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
-    "tags": []
+    "tags": [],
+    "how": "在市场上分 71 个交易日慢慢卖，不显眼",
+    "purposes": [
+     {
+      "k": "stop",
+      "name": "止损或看法变差",
+      "p": 0.32
+     },
+     {
+      "k": "rebal",
+      "name": "仓位管理（涨多了减一点）",
+      "p": 0.214
+     },
+     {
+      "k": "base",
+      "name": "普通减仓",
+      "p": 0.203
+     }
+    ],
+    "strength": 2,
+    "side": "sell"
    }
   },
   {
@@ -521,34 +1770,38 @@
      "持股比例 6.25% → 7.3%，持股数增加 618 万股（相当于原持仓的 15%）。",
      "这次披露的明细里（9/29–11/20，45 笔）：买入 623 万股（均价约 $7.00），卖出 4.7 万股（均价约 $7.24）。",
      "变动时股价约 $6.95，之前近 1 个月 +1%、3 个月 +5%、6 个月 -10%、12 个月 -9%，处在一年区间（$6.33–$8.63）的中低位。",
+     "这是它近 4 个月在这只股票上连续第 2 次加仓。",
      "逐笔看（24 个交易日）：买入的量有 39% 发生在股价下跌的日子（同期下跌的日子占 44%），这段时间股价 +4%。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 74% 的情况下一份公告还是同方向，约 6% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（30%）。其次是「逢低买入」32%、「顺势追加」21%。",
+     "持仓阶段：从能查到的最早一份公告算起约 13 个月，持股比例最高到过 7.52%；之前已经从最高点减掉过 19%，这次是往回买。之前公告过 1 次买入、2 次减仓。",
+     "这家基金的习惯（按它过去 11 次有后续的动作统计）：约 72% 的情况下一份公告还是同方向，约 5% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（28%）。其次是「逢低买入」29%、「顺势追加」19%。",
      "怎么做的：在市场上分 24 个交易日慢慢买，不显眼。",
      "这个结论贴着边：「买之前股价跌了一轮」这条证据的分量差三成，结论就会变成「逢低加仓」。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
-    "tags": [],
+    "tags": [
+     "连续加仓"
+    ],
     "how": "在市场上分 24 个交易日慢慢买，不显眼",
     "purposes": [
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.302
+      "p": 0.275
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.322
+      "p": 0.293
      },
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.21
+      "p": 0.191
      }
     ],
-    "strength": 28,
+    "strength": 38,
     "side": "buy"
    }
   },
@@ -586,11 +1839,11 @@
      "这是它近 4 个月在这只股票上连续第 5 次加仓。",
      "逐笔看（9 个交易日）：买入的量有 35% 发生在股价下跌的日子（同期下跌的日子占 42%），这段时间股价 +13%；后半段的量是前半段的 1.8 倍，越做越多。",
      "持仓阶段：从能查到的最早一份公告算起约 26 个月，持股比例最高到过 18.07%；这次之后是它在这只股票上持仓的新高。之前公告过 5 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
      "收购线：买完之后持股 19.25%，已经顶到 20% 的收购线（超过 20% 一般要向所有股东发收购要约或经股东批准，另外只允许每 6 个月多买 3%）。它在这只股票上基本没有再买的空间了：之后不再加仓不代表看法变了。",
-     "综合打分：最像「顺势追加」（65%），依据：近 3 个月股价在涨；股价在一年区间的高位；买的过程中股价一直在涨，它还在追。其次是「按计划持续建仓」25%。",
+     "综合打分：最像「顺势追加」（66%），依据：近 3 个月股价在涨；股价在一年区间的高位；买的过程中股价一直在涨，它还在追。其次是「按计划持续建仓」23%。",
      "怎么做的：在市场上分 9 个交易日慢慢买，不显眼。",
-     "前后三周它在 QBE 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ASX、BSL、QBE、SFR 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -603,17 +1856,17 @@
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.647
+      "p": 0.661
      },
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.25
+      "p": 0.228
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.062
+      "p": 0.053
      }
     ],
     "strength": 34,
@@ -653,36 +1906,41 @@
      "它买入的量占了同期全市场成交量的 82%：是这段时间最主要的买家之一，买得很坚决。",
      "变动时股价约 $0.080，之前近 1 个月 -9%、3 个月 -14%、6 个月 -9%、12 个月 -33%，处在一年区间（$0.073–$0.135）的低位。",
      "同期小盘股指数（Small Ordinaries）12 个月 -15%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
+     "这是它近 4 个月在这只股票上连续第 2 次加仓。",
      "逐笔看（10 个交易日）：买入的量有 75% 发生在股价下跌的日子（同期下跌的日子占 38%），这段时间股价 -18%；后半段的量是前半段的 10 倍以上，越做越多。",
+     "它之前的平均买入成本约 $0.111，这次买入价约 $0.084，比成本低 24%：在摊低成本。",
+     "持仓阶段：从首次越过 5% 披露线算起约 25 个月，持股比例最高到过 9.23%；这次之后是它在这只股票上持仓的新高。之前公告过 3 次买入、0 次减仓。",
+     "这家基金的习惯（按它过去 6 次有后续的动作统计）：约 76% 的情况下一份公告还是同方向，约 7% 会在 3 个月内掉头——样本还少，仅供参考。",
      "交易形状：这次买的量有 72% 集中在 11/23 一天，是平时日成交量的 49 倍——是一次性拿下一大笔（接了别人的大宗，或认购新股），不是在市场上慢慢买。",
-     "综合打分：最像「逢低买入」（76%），依据：股价在一年区间的低位；买入的量集中在股价下跌的日子；买之前股价跌了一轮。其次是「普通加仓」14%。",
+     "综合打分：最像「逢低买入」（93%），依据：股价在一年区间的低位；买入价低于自己的成本；买入的量集中在股价下跌的日子。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
      "前后三周它在 AHE 减仓：有买有卖，属于正常调整。",
      "平台/多经理：把钱分给很多外部经理和指数组合，合计持仓的变化信号最弱。"
     ],
     "style": "平台/多经理",
     "tags": [
-     "大宗"
+     "大宗",
+     "连续加仓"
     ],
     "how": "一次性的大宗交易，不是在市场上零散成交",
     "purposes": [
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.759
+      "p": 0.93
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.145
+      "p": 0.041
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.026
+      "p": 0.007
      }
     ],
-    "strength": 46,
+    "strength": 56,
     "side": "buy"
    }
   },
@@ -721,12 +1979,14 @@
      "同期小盘股指数（Small Ordinaries）12 个月 -15%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
      "逐笔看（21 个交易日）：卖出的量有 98% 发生在股价下跌的日子（同期下跌的日子占 53%），这段时间股价 -17%。",
      "减掉的不到原持仓的一成多，属于小幅减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "它之前的平均买入成本约 $1.34（按 2024/2/29 以来的公告累计，覆盖了卖出前持仓的 87%），这次卖出价约 $0.512，低了 62%：是亏钱卖的。",
+     "持仓阶段：从建仓算起约 33 个月，持股比例最高到过 11.31%；这次之后比最高点少了 11%（按股数算）。之前公告过 3 次买入、0 次减仓。这是它建仓以来第一次减仓。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "流动性：卖之前的持仓相当于这只股票约 152 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
-     "综合打分：最像「止损或看法变差」（70%），依据：股价在一年区间的低位；卖之前股价跌了不少；股价越跌它卖得越多。其次是「换股调出」13%、「普通减仓」11%。",
+     "综合打分：最像「止损或看法变差」（98%），依据：卖出价低于自己的买入成本；股价在一年区间的低位；卖之前股价跌了不少。",
      "怎么做的：在市场上卖，是同期最主要的卖家之一。",
      "注意：这次只减了持仓的 11%，大头还留着，而且这个仓位在市场上本来就卖不动。“止损”是认错离场的意思，用在这里重了：更像是在股价不好的时候先降一点风险。所以把握最多算“中”。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是医疗、买的多是科技，像行业轮动。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。卖的是医疗、买的多是科技，像行业轮动。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -739,17 +1999,17 @@
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.695
+      "p": 0.978
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.127
+      "p": 0.012
      },
      {
       "k": "base",
       "name": "普通减仓",
-      "p": 0.11
+      "p": 0.007
      }
     ],
     "strength": 44,
@@ -791,7 +2051,7 @@
      "这是它近 4 个月在这只股票上连续第 4 次加仓。",
      "逐笔看（27 个交易日）：买入的量有 71% 发生在股价下跌的日子（同期下跌的日子占 48%），这段时间股价 -50%。",
      "持仓阶段：从建仓算起约 4 个月，持股比例最高到过 8.08%；这次之后是它在这只股票上持仓的新高。之前公告过 3 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「逢低买入」（94%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入的量集中在股价下跌的日子。",
      "怎么做的：在市场上分 27 个交易日慢慢买，不显眼。",
      "前后三周它在 AMX、FLX、PC2 减仓：像是把钱从那边挪到这只（调仓）。",
@@ -807,17 +2067,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.937
+      "p": 0.941
+     },
+     {
+      "k": "prog",
+      "name": "按计划持续建仓",
+      "p": 0.021
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.02
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.018
+      "p": 0.017
      }
     ],
     "strength": 46,
@@ -857,11 +2117,11 @@
      "变动时股价约 $2.74，之前近 1 个月 +5%、3 个月 -50%、6 个月 -57%、12 个月 -30%，处在一年区间（$2.56–$6.74）的低位。",
      "这是它近 4 个月在这只股票上连续第 3 次加仓。",
      "逐笔看（16 个交易日）：买入的量有 27% 发生在股价下跌的日子（同期下跌的日子占 38%），这段时间股价 +4%；后半段的量是前半段的 0.3 倍，越做越少。",
-     "持仓阶段：从首次越过 5% 披露线算起约 36 个月，持股比例最高到过 17.54%；之前已经从最高点减掉过 19%，这次是往回买。之前公告过 13 次买入、5 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
-     "综合打分：最像「逢低买入」（74%），依据：买之前股价跌了一轮；股价在一年区间的低位；这家基金习惯在股价弱的时候买。其次是「按计划持续建仓」14%。",
+     "持仓阶段：从能查到的最早一份公告算起约 35 个月，持股比例最高到过 17.54%；之前已经从最高点减掉过 19%，这次是往回买。之前公告过 12 次买入、5 次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：最像「逢低买入」（67%），依据：买之前股价跌了一轮；股价在一年区间的低位。其次是「按计划持续建仓」17%。",
      "怎么做的：在市场上分 16 个交易日慢慢买，不显眼。",
-     "前后三周它在 QBE 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ASX、BSL、QBE、SFR 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -873,17 +2133,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.736
+      "p": 0.666
      },
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.145
+      "p": 0.166
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.073
+      "p": 0.079
      }
     ],
     "strength": 37,
@@ -921,34 +2181,39 @@
      "持股比例 5.25% → 6.43%，持股数增加 274 万股（相当于原持仓的 23%）。",
      "这次披露的明细里（8/12–11/23，122 笔）：买入 286 万股（均价约 $52.32），卖出 12.2 万股（均价约 $54.04）。",
      "变动时股价约 $53.95，之前近 1 个月 -2%、3 个月 +22%、6 个月 +42%、12 个月 +73%，处在一年区间（$31.90–$56.07）的高位。",
+     "这是它近 4 个月在这只股票上连续第 2 次加仓。",
      "逐笔看（53 个交易日）：买入的量有 49% 发生在股价下跌的日子（同期下跌的日子占 50%），这段时间股价 +20%。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
-     "综合打分：最像「顺势追加」（84%），依据：近 3 个月股价在涨；股价在一年区间的高位；买的过程中股价一直在涨，它还在追。其次是「普通加仓」8%。",
+     "它之前的平均买入成本约 $43.07，这次买入价约 $52.32，比成本高 21%：已经赚钱了还在加，是加码。",
+     "持仓阶段：从建仓算起约 7 个月，持股比例最高到过 5.25%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：最像「顺势追加」（88%），依据：近 3 个月股价在涨；股价在一年区间的高位；已经赚钱了还在加。",
      "怎么做的：在市场上分 53 个交易日慢慢买，不显眼。",
-     "前后三周它在 QBE 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ASX、BSL、QBE、SFR 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
-    "tags": [],
+    "tags": [
+     "连续加仓"
+    ],
     "how": "在市场上分 53 个交易日慢慢买，不显眼",
     "purposes": [
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.835
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.08
+      "p": 0.875
      },
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.033
+      "p": 0.047
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.04
      }
     ],
-    "strength": 35,
+    "strength": 45,
     "side": "buy"
    }
   },
@@ -975,8 +2240,8 @@
    "ocr": false,
    "sector": "Materials",
    "insight": {
-    "action": "add_dip",
-    "label": "逢低加仓",
+    "action": "add",
+    "label": "加仓",
     "tone": "bull",
     "confidence": "中",
     "reasons": [
@@ -984,11 +2249,13 @@
      "这次披露的明细里（6/30–11/23，162 笔）：买入 1,539 万股（均价约 $6.06），卖出 195 万股（均价约 $6.02）。",
      "变动时股价约 $5.85，之前近 1 个月 +8%、3 个月 -6%、6 个月 +8%、12 个月 +13%，处在一年区间（$4.56–$6.84）的中间。",
      "逐笔看（43 个交易日）：买入的量有 88% 发生在股价下跌的日子（同期下跌的日子占 53%），这段时间股价 +13%；后半段的量是前半段的 10 倍以上，越做越多。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
-     "综合打分：最像「逢低买入」（35%），依据：买入的量集中在股价下跌的日子；买之前股价跌了一轮；这家基金习惯在股价弱的时候买。其次是「普通加仓」32%、「顺势追加」12%。",
+     "它之前的平均买入成本约 $5.18，这次买入价约 $6.06，比成本高 17%：已经赚钱了还在加，是加码。",
+     "持仓阶段：从建仓算起约 14 个月，持股比例最高到过 8.31%；这次之后是它在这只股票上持仓的新高。之前公告过 4 次买入、0 次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（28%）。其次是「顺势追加」23%、「换股调入」18%。",
      "怎么做的：在市场上分 43 个交易日慢慢买，不显眼。",
-     "这个结论贴着边：「买之前股价跌了一轮」这条证据的分量差三成，结论就会变成「加仓」。",
-     "前后三周它在 QBE 减仓：有买有卖，属于正常调整。",
+     "这个结论贴着边：打分里某一项的分量差三成，结论就会变成「顺势加仓」。",
+     "前后三周它在 ASX、BSL、QBE、SFR 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -996,19 +2263,19 @@
     "how": "在市场上分 43 个交易日慢慢买，不显眼",
     "purposes": [
      {
-      "k": "dip",
-      "name": "逢低买入",
-      "p": 0.349
-     },
-     {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.315
+      "p": 0.283
      },
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.123
+      "p": 0.234
+     },
+     {
+      "k": "swap",
+      "name": "换股调入",
+      "p": 0.184
      }
     ],
     "strength": 20,
@@ -1051,8 +2318,8 @@
      "逐笔看（31 个交易日）：买入的量有 42% 发生在股价下跌的日子（同期下跌的日子占 37%），这段时间股价 +2%。",
      "它之前的平均买入成本约 $2.36，这次买入价约 $2.72，比成本高 15%：已经赚钱了还在加，是加码。",
      "持仓阶段：从建仓算起约 6 个月，持股比例最高到过 6.3%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 17 次有后续的动作统计）：约 74% 的情况下一份公告还是同方向，约 12% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（31%）。其次是「顺势追加」19%、「按计划持续建仓」17%。",
+     "这家基金的习惯（按它过去 17 次有后续的动作统计）：约 75% 的情况下一份公告还是同方向，约 12% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（31%）。其次是「顺势追加」19%、「按计划持续建仓」18%。",
      "怎么做的：在市场上买。",
      "前后三周它在 DXN 减仓：像是把钱从那边挪到这只（调仓）。",
      "这只股票出现在它的月报（WMI《October 2026 Investment Update》，2026-11-13）的持仓表里，但没有文字说明。",
@@ -1068,17 +2335,17 @@
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.312
+      "p": 0.31
      },
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.19
+      "p": 0.189
      },
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.171
+      "p": 0.177
      }
     ],
     "strength": 53,
@@ -1128,11 +2395,11 @@
      "上一份公告时持有 9,378 万股，这次明细里净卖出 1,912 万股：估计还剩约 7,466 万股（约 4.2%，没算总股本的变化）。",
      "它之前的平均买入成本约 $0.031（按 2025/8/25 以来的公告累计，覆盖了卖出前持仓的 97%），这次卖出价约 $0.037，高出 20%：是赚钱卖的。",
      "持仓阶段：从建仓算起约 15 个月，持股比例最高到过 6.32%；这次之后比最高点至少少了 21%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 2 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次卖的量有 73% 集中在 11/20 一天，是平时日成交量的 5 倍——是一次性卖给了接盘方（大宗交易），不是在市场上慢慢卖：卖得很干脆。",
-     "综合打分：最像「获利了结」（98%），依据：卖出价高于自己的买入成本；卖之前股价涨了一大段；股价在一年区间的高位。",
+     "综合打分：最像「获利了结」（97%），依据：卖出价高于自己的买入成本；卖之前股价涨了一大段；股价在一年区间的高位。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是金融、买的多是科技，像行业轮动。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。卖的是金融、买的多是科技，像行业轮动。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -1146,12 +2413,12 @@
      {
       "k": "profit",
       "name": "获利了结",
-      "p": 0.979
+      "p": 0.974
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.01
+      "p": 0.015
      },
      {
       "k": "base",
@@ -1203,10 +2470,10 @@
      "减掉的不到原持仓的一成多，属于小幅减仓。",
      "它之前的平均买入成本约 $0.095（按 2026/4/23 以来的公告累计，覆盖了卖出前持仓的 100%），这次卖出价约 $0.069，低了 27%：是亏钱卖的。",
      "持仓阶段：从建仓算起约 7 个月，持股比例最高到过 10.83%；这次之后比最高点少了 22%（按股数算）。之前公告过 2 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「止损或看法变差」（98%），依据：卖出价低于自己的买入成本；卖之前股价跌了不少；股价在一年区间的低位。",
      "怎么做的：在市场上卖，是同期最主要的卖家之一。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。而且买的多是同一个行业的，像是在行业里挑了更看好的。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。而且买的多是同一个行业的，像是在行业里挑了更看好的。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -1220,17 +2487,17 @@
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.978
+      "p": 0.975
+     },
+     {
+      "k": "swap",
+      "name": "换股调出",
+      "p": 0.01
      },
      {
       "k": "base",
       "name": "普通减仓",
       "p": 0.008
-     },
-     {
-      "k": "swap",
-      "name": "换股调出",
-      "p": 0.006
      }
     ],
     "strength": 56,
@@ -1268,6 +2535,7 @@
      "变动时股价约 $4.71，之前近 1 个月 -20%、3 个月 -16%、6 个月 -23%、12 个月 -15%，处在一年区间（$4.71–$6.76）的低位。",
      "综合打分：最像「逢低买入」（74%），依据：买之前股价跌了一轮；股价在一年区间的低位。其次是「普通加仓」16%。",
      "怎么做的：在市场上买。",
+     "前后三周它在 DRR 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -1277,12 +2545,12 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.745
+      "p": 0.735
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.16
+      "p": 0.157
      },
      {
       "k": "mom",
@@ -1389,7 +2657,7 @@
      "变动时股价约 $1.38，之前近 1 个月 -21%、3 个月 -33%、6 个月 -40%、12 个月 -79%，处在一年区间（$1.25–$7.64）的低位。",
      "减掉的不到原持仓的一成多，属于小幅减仓。",
      "持仓阶段：从能查到的最早一份公告算起约 23 个月，持股比例最高到过 25.26%；这次之后比最高点少了 38%（按股数算）。之前公告过 1 次买入、2 次减仓。",
-     "这家基金的习惯（按它过去 6 次有后续的动作统计）：约 61% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "这家基金的习惯（按它过去 6 次有后续的动作统计）：约 62% 的情况下一份公告还是同方向，约 14% 会在 3 个月内掉头——样本还少，仅供参考。",
      "综合打分：最像「止损或看法变差」（84%），依据：卖之前股价跌了不少；股价在一年区间的低位。其次是「普通减仓」9%。",
      "怎么做的：在市场上卖。",
      "战略/家族投资者：用自有资金长期持有，有时会谋求话语权，增减持的分量比较重。"
@@ -1403,7 +2671,7 @@
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.839
+      "p": 0.838
      },
      {
       "k": "base",
@@ -1458,12 +2726,12 @@
      "减掉的不到原持仓的一成多，属于小幅减仓。",
      "它之前的平均买入成本约 $0.870（按 2026/2/9 以来的公告累计，覆盖了卖出前持仓的 98%），这次卖出价约 $0.688，低了 21%：是亏钱卖的。",
      "持仓阶段：从建仓算起约 9 个月，持股比例最高到过 13.82%。之前公告过 2 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "流动性：卖之前的持仓相当于这只股票约 66 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
-     "综合打分：最像「止损或看法变差」（98%），依据：卖出价低于自己的买入成本；卖之前股价跌了不少；股价在一年区间的低位。",
+     "综合打分：最像「止损或看法变差」（97%），依据：卖出价低于自己的买入成本；卖之前股价跌了不少；股价在一年区间的低位。",
      "怎么做的：在市场上卖，是同期最主要的卖家之一。",
      "注意：这次只减了持仓的 9%，大头还留着，而且这个仓位在市场上本来就卖不动。“止损”是认错离场的意思，用在这里重了：更像是在股价不好的时候先降一点风险。所以把握最多算“中”。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是医疗、买的多是科技，像行业轮动。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。卖的是医疗、买的多是科技，像行业轮动。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -1476,12 +2744,12 @@
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.976
+      "p": 0.971
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.009
+      "p": 0.013
      },
      {
       "k": "base",
@@ -1527,11 +2795,12 @@
      "逐笔看（12 个交易日）：卖出的量有 86% 发生在股价下跌的日子（同期下跌的日子占 47%），这段时间股价 -16%。",
      "上一份公告时持有 6,531 万股，这次明细里净卖出 678 万股：估计还剩约 5,854 万股（约 5.1%，没算总股本的变化）。",
      "持仓阶段：从能查到的最早一份公告算起约 36 个月，持股比例最高到过 9.01%；这次之后比最高点至少少了 44%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 1 次买入、3 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "流动性：卖之前的持仓相当于这只股票约 126 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
-     "综合打分：最像「止损或看法变差」（52%），依据：股价在一年区间的低位；卖之前股价跌了不少；股价越跌它卖得越多。其次是「分批减仓（一路在减）」14%、「换股调出」14%。",
+     "综合打分：最像「止损或看法变差」（48%），依据：股价在一年区间的低位；卖之前股价跌了不少；股价越跌它卖得越多。其次是「换股调出」20%、「分批减仓（一路在减）」13%。",
      "怎么做的：在市场上卖，是同期最主要的卖家之一。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是公用事业、买的多是科技，像行业轮动。",
+     "这个结论贴着边：「同期在另外 3 只股票上加仓」这条证据的分量差三成，结论就会变成「减到 5% 以下」。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。卖的是公用事业、买的多是科技，像行业轮动。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -1546,17 +2815,17 @@
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.52
-     },
-     {
-      "k": "wind",
-      "name": "分批减仓（一路在减）",
-      "p": 0.141
+      "p": 0.484
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.138
+      "p": 0.198
+     },
+     {
+      "k": "wind",
+      "name": "分批减仓（一路在减）",
+      "p": 0.132
      }
     ],
     "strength": 54,
@@ -1597,10 +2866,10 @@
      "期间公司有并购相关的公告（11/17「VAU: Scheme Becomes Effective」），从标题看这家公司是出手收购的一方（或者只是对方的公告），这里不据此下结论。",
      "逐笔看（51 个交易日）：买入的量有 91% 发生在股价下跌的日子（同期下跌的日子占 53%），这段时间股价 +1%；后半段的量是前半段的 10 倍以上，越做越多。",
      "现有持仓里约 41% 是最近 4 个月净买入的。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "综合打分：最像「逢低买入」（52%），依据：买入的量集中在股价下跌的日子；买之前股价跌了一轮；股价在一年区间的低位。其次是「普通加仓」25%。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "综合打分：最像「逢低买入」（50%），依据：买入的量集中在股价下跌的日子；买之前股价跌了一轮；股价在一年区间的低位。其次是「普通加仓」24%、「换股调入」10%。",
      "怎么做的：在市场上分 51 个交易日慢慢买，不显眼。",
-     "前后三周它在 EOS、MP1 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ALD、EOS、MP1 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -1610,17 +2879,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.515
+      "p": 0.497
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.247
+      "p": 0.238
      },
      {
-      "k": "mom",
-      "name": "顺势追加",
-      "p": 0.074
+      "k": "swap",
+      "name": "换股调入",
+      "p": 0.101
      }
     ],
     "strength": 43,
@@ -1662,12 +2931,12 @@
      "这是它近 4 个月在这只股票上连续第 2 次加仓。",
      "逐笔看（7 个交易日）：买入的量有 90% 发生在股价下跌的日子（同期下跌的日子占 57%），这段时间股价 -18%；后半段的量是前半段的 10 倍以上，越做越多。",
      "持仓阶段：从首次越过 5% 披露线算起约 2 个月，持股比例最高到过 5.07%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
      "交易形状：这次买的量有 88% 集中在 11/19 一天，是平时日成交量的 7 倍——是一次性拿下一大笔（接了别人的大宗，或认购新股），不是在市场上慢慢买。",
      "跟投比例：这段时间公司的总股本增加了约 32%（发了新股），它的持股数增加了 63%——比按比例跟投多得多（约 2.0 倍），是借这次发新股主动提高了自己的份额。",
      "综合打分：最像「参与融资」（100%），依据：公司的发行文件（Appendix 3B/2A）价格、日期都对得上；公司同期公告了融资，而且买入量超过场内成交量或总股本明显增加；大部分是一天之内一次性拿下的。",
      "怎么做的：认购公司发的新股（公司的发行文件对得上）。至于为什么：从股价和成本上看不出特别的动机。",
-     "前后三周它在 EOS、MP1 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ALD、EOS、MP1 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -1681,7 +2950,7 @@
     "why": {
      "k": "base",
      "name": "普通加仓",
-     "p": 0.62
+     "p": 0.568
     },
     "purposes": [
      {
@@ -1740,11 +3009,11 @@
      "这是它近 4 个月在这只股票上连续第 3 次加仓。",
      "逐笔看（16 个交易日）：买入的量有 70% 发生在股价下跌的日子（同期下跌的日子占 60%），这段时间股价 +1%；后半段的量是前半段的 1.9 倍，越做越多。",
      "持仓阶段：从建仓算起约 6 个月，持股比例最高到过 6.29%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 8% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「按计划持续建仓」（36%），依据：近 4 个月连续第 3 次加仓；涨的日子跌的日子都在买，不挑价格；这家基金一旦开始加仓，通常会一路加下去。其次是「整体加仓（资金流入）」24%、「普通加仓」18%。",
      "怎么做的：在市场上买，是同期最主要的买家之一。",
-     "这个结论贴着边：打分里某一项的分量差三成，结论就会变成「加仓」。",
-     "前后三周它在 BMC、EWC、IMD、LIN（共 7 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
+     "这个结论贴着边：「近 4 个月连续第 3 次加仓」这条证据的分量差三成，结论就会变成「加仓」。",
+     "前后三周它在 BMC、EWC、IMD、MIN（共 6 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -1757,17 +3026,17 @@
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.356
+      "p": 0.363
      },
      {
       "k": "flow",
       "name": "整体加仓（资金流入）",
-      "p": 0.244
+      "p": 0.242
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.183
+      "p": 0.182
      }
     ],
     "strength": 82,
@@ -1807,10 +3076,10 @@
      "变动时股价约 $3.21，之前近 1 个月 -4%、3 个月 -14%、6 个月 -16%、12 个月 -3%，处在一年区间（$3.10–$4.43）的低位。",
      "逐笔看（16 个交易日）：买入的量有 42% 发生在股价下跌的日子（同期下跌的日子占 46%），这段时间股价 -13%。",
      "持仓阶段：从能查到的最早一份公告算起约 13 个月，持股比例最高到过 13.25%；这次之后是它在这只股票上持仓的新高。之前公告过 0 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 8% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「逢低买入」（61%），依据：股价在一年区间的低位；买之前股价跌了一轮；买的过程中股价一直在跌，它没有停。其次是「整体加仓（资金流入）」16%、「普通加仓」12%。",
      "怎么做的：在市场上分 16 个交易日慢慢买，不显眼。",
-     "前后三周它在 BMC、EMR、EWC、LIN（共 7 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
+     "前后三周它在 BMC、EMR、EWC、MIN（共 6 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -1873,8 +3142,8 @@
      "变动时股价约 $0.580，之前近 1 个月 +55%、3 个月 +27%、6 个月 +63%、12 个月 -35%，处在一年区间（$0.315–$1.04）的中低位。",
      "这只股票平时波动就大（一天约 ±3.9%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
      "这是它近 4 个月在这只股票上连续第 2 次加仓。",
-     "持仓阶段：从能查到的最早一份公告算起约 36 个月，持股比例最高到过 13.02%；这次之后是它在这只股票上持仓的新高。之前公告过 3 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 74% 的情况下一份公告还是同方向，约 6% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "持仓阶段：从能查到的最早一份公告算起约 15 个月，持股比例最高到过 13.02%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
+     "这家基金的习惯（按它过去 11 次有后续的动作统计）：约 72% 的情况下一份公告还是同方向，约 5% 会在 3 个月内掉头——样本还少，仅供参考。",
      "综合打分：最像「顺势追加」（34%），依据：近 3 个月股价在涨。其次是「逢低买入」27%、「普通加仓」22%。",
      "怎么做的：在市场上买，是同期最主要的买家之一。",
      "这个结论贴着边：「买之前股价跌了一轮」这条证据的分量差三成，结论就会变成「加仓」。",
@@ -1890,17 +3159,17 @@
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.34
+      "p": 0.342
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.271
+      "p": 0.273
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.221
+      "p": 0.223
      }
     ],
     "strength": 56,
@@ -1977,11 +3246,11 @@
      "上一份公告时持有 752 万股，这次明细里净卖出 273 万股：估计还剩约 479 万股（约 4.2%，没算总股本的变化）。",
      "它之前的平均买入成本约 $0.455（按 2024/8/5 以来的公告累计，覆盖了卖出前持仓的 57%），这次卖出价约 $0.401，低了 12%：是亏钱卖的。",
      "持仓阶段：从建仓算起约 28 个月，持股比例最高到过 10.16%；这次之后比最高点至少少了 51%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 1 次买入、3 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次卖的量有 100% 集中在 11/17 一天，是平时日成交量的 12 倍——是一次性卖给了接盘方（大宗交易），不是在市场上慢慢卖：卖得很干脆。",
-     "综合打分：最像「止损或看法变差」（52%），依据：卖出价低于自己的买入成本；股价在一年区间的低位；卖之前股价跌了不少。其次是「分批减仓（一路在减）」27%、「换股调出」10%。",
+     "综合打分：最像「止损或看法变差」（50%），依据：卖出价低于自己的买入成本；股价在一年区间的低位；卖之前股价跌了不少。其次是「分批减仓（一路在减）」25%、「换股调出」15%。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是医疗、买的多是科技，像行业轮动。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。卖的是医疗、买的多是科技，像行业轮动。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -1996,17 +3265,17 @@
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.524
+      "p": 0.497
      },
      {
       "k": "wind",
       "name": "分批减仓（一路在减）",
-      "p": 0.267
+      "p": 0.254
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.101
+      "p": 0.147
      }
     ],
     "strength": 90,
@@ -2048,11 +3317,11 @@
      "逐笔看（11 个交易日）：买入的量有 76% 发生在股价下跌的日子（同期下跌的日子占 77%），这段时间股价 ±0%。",
      "它之前的平均买入成本约 $4.75，这次买入价约 $5.55，比成本高 17%：已经赚钱了还在加，是加码。",
      "持仓阶段：从能查到的最早一份公告算起约 31 个月，持股比例最高到过 15.25%；这次之后是它在这只股票上持仓的新高。之前公告过 10 次买入、2 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 8% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「按计划持续建仓」（38%），依据：近 4 个月连续第 3 次加仓；涨的日子跌的日子都在买，不挑价格；这家基金一旦开始加仓，通常会一路加下去。其次是「整体加仓（资金流入）」26%、「普通加仓」19%。",
      "怎么做的：在市场上买。",
-     "这个结论贴着边：打分里某一项的分量差三成，结论就会变成「加仓」。",
-     "前后三周它在 BMC、EMR、EWC、IMD（共 8 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
+     "这个结论贴着边：「近 4 个月连续第 3 次加仓」这条证据的分量差三成，结论就会变成「加仓」。",
+     "前后三周它在 BMC、EMR、EWC、IMD（共 6 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "基金自己的说法（LSF《Monthly Report - August 2026》，2026-09-08，英文原文）：“Gold equities, including Eldorado Gold and Westgold Resources, materially outperformed the index, with producers across the sector benefiting from operating leverage and record cash flow, which supported dividends substantially above market expectations.”",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
@@ -2067,17 +3336,17 @@
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.377
+      "p": 0.384
      },
      {
       "k": "flow",
       "name": "整体加仓（资金流入）",
-      "p": 0.259
+      "p": 0.256
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.194
+      "p": 0.192
      }
     ],
     "strength": 55,
@@ -2127,7 +3396,7 @@
      "这是它近 4 个月在这只股票上连续第 2 次减仓。",
      "逐笔看（42 个交易日）：卖出的量有 41% 发生在股价下跌的日子（同期下跌的日子占 45%），这段时间股价 +7%；后半段的量是前半段的 3.4 倍，越做越多。",
      "持仓阶段：从能查到的最早一份公告算起约 26 个月，持股比例最高到过 9.4%；这次之后比最高点少了 22%（按股数算）。之前公告过 1 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
      "综合打分：最像「获利了结」（65%），依据：卖之前股价涨了一大段；股价在一年区间的高位；已经拿了一年半以上。其次是「仓位管理（涨多了减一点）」13%、「普通减仓」10%。",
      "怎么做的：在市场上分 42 个交易日慢慢卖，不显眼。",
      "前后三周它在 A4N、PLS、PRU、RHC（共 6 只） 加仓：这边卖、那边买，整体并没有在撤。",
@@ -2142,7 +3411,7 @@
      {
       "k": "profit",
       "name": "获利了结",
-      "p": 0.647
+      "p": 0.646
      },
      {
       "k": "rebal",
@@ -2230,8 +3499,8 @@
      "同期小盘股指数（Small Ordinaries）3 个月 -11%、12 个月 -15%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
      "逐笔看（58 个交易日）：买入的量有 35% 发生在股价下跌的日子（同期下跌的日子占 44%），这段时间股价 +24%。",
      "持仓阶段：从建仓算起约 12 个月，持股比例最高到过 13.57%；这次之后是它在这只股票上持仓的新高。之前公告过 4 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 17 次有后续的动作统计）：约 74% 的情况下一份公告还是同方向，约 12% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（37%）。其次是「顺势追加」22%、「换股调入」18%。",
+     "这家基金的习惯（按它过去 17 次有后续的动作统计）：约 75% 的情况下一份公告还是同方向，约 12% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（36%）。其次是「顺势追加」22%、「换股调入」18%。",
      "怎么做的：在市场上买。",
      "前后三周它在 DXN 减仓：像是把钱从那边挪到这只（调仓）。",
      "这只股票出现在它的月报（WMI《October 2026 Investment Update》，2026-11-13）的持仓表里，但没有文字说明。",
@@ -2246,12 +3515,12 @@
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.366
+      "p": 0.365
      },
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.223
+      "p": 0.222
      },
      {
       "k": "swap",
@@ -2340,11 +3609,11 @@
      "变动时股价约 $0.150，之前近 1 个月 -45%、3 个月 -29%、6 个月 +614%、12 个月 +206%，处在一年区间（$0.016–$0.550）的中低位。",
      "同期小盘股指数（Small Ordinaries）3 个月 -11%、12 个月 -15%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
      "逐笔看（19 个交易日）：买入的量有 60% 发生在股价下跌的日子（同期下跌的日子占 47%），这段时间股价 -30%。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：最像「逢低买入」（48%），依据：买之前股价跌了一轮；股价在一年区间的低位；买的过程中股价一直在跌，它没有停。其次是「换股调入」28%、「普通加仓」16%。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「逢低买入」（50%），依据：买之前股价跌了一轮；股价在一年区间的低位；买的过程中股价一直在跌，它没有停。其次是「换股调入」27%、「普通加仓」15%。",
      "怎么做的：在市场上买。",
-     "这个结论贴着边：「同期在另外 9 只股票上减仓」这条证据的分量差三成，结论就会变成「换股调入（卖别的、买这只）」。",
-     "前后三周它在 AI1、CYC、FLC、MVP（共 9 只） 减仓：像是把钱从那边挪到这只（调仓）。",
+     "这个结论贴着边：「同期在另外 11 只股票上减仓」这条证据的分量差三成，结论就会变成「换股调入（卖别的、买这只）」。",
+     "前后三周它在 AI1、CYC、FLC、MVP（共 11 只） 减仓：像是把钱从那边挪到这只（调仓）。",
      "同一只股票上，名单里的 Ellerston Capital 最近一个月也在加仓：多家同向，信号更强。",
      "同一只股票上，名单里的 Wilson Asset Management 最近一个月却在减仓：机构之间看法不一。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
@@ -2360,17 +3629,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.485
+      "p": 0.497
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.277
+      "p": 0.272
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.157
+      "p": 0.154
      }
     ],
     "strength": null,
@@ -2612,12 +3881,12 @@
      "逐笔看（8 个交易日）：卖出的量有 75% 发生在股价下跌的日子（同期下跌的日子占 42%），这段时间股价 -6%。",
      "它之前的平均买入成本约 $0.455（按 2024/8/5 以来的公告累计，覆盖了卖出前持仓的 64%），这次卖出价约 $0.461，和成本差不多：不像获利了结，也谈不上止损。",
      "持仓阶段：从建仓算起约 27 个月，持股比例最高到过 10.16%；这次之后比最高点少了 29%（按股数算）。之前公告过 1 次买入、2 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "流动性：卖之前的持仓相当于这只股票约 49 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
-     "综合打分：最像「换股调出」（38%），依据：同期在另外 2 只股票上加仓；卖的和买的不在一个行业。其次是「普通减仓」33%、「止损或看法变差」12%。",
+     "综合打分：最像「换股调出」（48%），依据：同期在另外 3 只股票上加仓；卖的和买的不在一个行业。其次是「普通减仓」27%、「止损或看法变差」10%。",
      "怎么做的：在市场上卖。",
-     "这个结论贴着边：「同期在另外 2 只股票上加仓」这条证据的分量差三成，结论就会变成「减仓」。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是医疗、买的多是科技，像行业轮动。",
+     "这个结论贴着边：「同期在另外 3 只股票上加仓」这条证据的分量差三成，结论就会变成「减仓」。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。卖的是医疗、买的多是科技，像行业轮动。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -2631,17 +3900,17 @@
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.378
+      "p": 0.483
      },
      {
       "k": "base",
       "name": "普通减仓",
-      "p": 0.328
+      "p": 0.273
      },
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.124
+      "p": 0.103
      }
     ],
     "strength": 42,
@@ -2680,7 +3949,7 @@
      "逐笔看（42 个交易日）：卖出的量有 48% 发生在股价下跌的日子（同期下跌的日子占 47%），这段时间股价 +18%；后半段的量是前半段的 3.9 倍，越做越多。",
      "上一份公告时持有 596 万股，这次明细里净卖出 19.8 万股：估计还剩约 577 万股（约 4.9%，没算总股本的变化）。",
      "持仓阶段：从首次越过 5% 披露线算起约 4 个月，持股比例最高到过 5.05%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 30% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 51% 的情况下一份公告还是同方向，约 29% 会在 3 个月内掉头——样本还少，仅供参考。",
      "形式上只是刚好跌破 5% 线；综合打分：最像「仓位管理（涨多了减一点）」（28%），依据：只减了一小部分；股价涨过一段。其次是「普通减仓」24%、「获利了结」20%。",
      "怎么做的：在市场上分 42 个交易日慢慢卖，不显眼。",
      "前后三周它在 KAR 加仓：这边卖、那边买，整体并没有在撤。",
@@ -2744,8 +4013,8 @@
      "变动时股价约 $0.540，之前近 1 个月 +40%、3 个月 +29%、6 个月 +46%、12 个月 -41%，处在一年区间（$0.315–$1.04）的中低位。",
      "这只股票平时波动就大（一天约 ±3.9%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
      "逐笔看（80 个交易日）：买入的量有 25% 发生在股价下跌的日子（同期下跌的日子占 47%），这段时间股价 -41%；后半段的量是前半段的 10 倍以上，越做越多。",
-     "持仓阶段：从能查到的最早一份公告算起约 36 个月，持股比例最高到过 11.94%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 74% 的情况下一份公告还是同方向，约 6% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "持仓阶段：从能查到的最早一份公告算起约 15 个月，持股比例最高到过 11.94%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
+     "这家基金的习惯（按它过去 11 次有后续的动作统计）：约 72% 的情况下一份公告还是同方向，约 5% 会在 3 个月内掉头——样本还少，仅供参考。",
      "综合打分：几种目的的可能性接近，分不出主次，先按普通加仓看。最高的是「顺势追加」（45%）。其次是「逢低买入」38%、「普通加仓」11%。",
      "怎么做的：在市场上分 80 个交易日慢慢买，不显眼。",
      "这个结论贴着边：「买之前股价跌了一轮」这条证据的分量差三成，结论就会变成「顺势加仓」。",
@@ -2759,17 +4028,17 @@
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.448
+      "p": 0.449
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.379
+      "p": 0.38
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.107
+      "p": 0.108
      }
     ],
     "strength": 13,
@@ -2808,11 +4077,11 @@
      "同期小盘股指数（Small Ordinaries）3 个月 -11%、12 个月 -15%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
      "它 27 天前的公告还是加仓，这么快就掉头。",
      "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5.04%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
      "流动性：卖之前的持仓相当于这只股票约 44 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
-     "综合打分：最像「止损或看法变差」（59%），依据：卖之前股价跌了不少；股价在一年区间的低位。其次是「短线交易」17%、「换股调出」13%。",
+     "综合打分：最像「止损或看法变差」（60%），依据：卖之前股价跌了不少；股价在一年区间的低位。其次是「短线交易」15%、「换股调出」13%。",
      "怎么做的：在市场上卖，是同期最主要的卖家之一。",
-     "前后三周它在 3PL、AMX、CYG、CYM（共 6 只） 加仓：这边卖、那边买，像是换股（调仓）。",
+     "前后三周它在 3PL、AHE、AMX、CYG（共 8 只） 加仓：这边卖、那边买，像是换股（调仓）。",
      "同一只股票上，名单里的 Thorney / Tiga Trading 最近一个月却在加仓：机构之间看法不一。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
     ],
@@ -2827,17 +4096,17 @@
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.59
+      "p": 0.605
      },
      {
       "k": "short",
       "name": "短线交易",
-      "p": 0.171
+      "p": 0.149
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.128
+      "p": 0.132
      }
     ],
     "strength": null,
@@ -2877,13 +4146,13 @@
      "明细里有一笔整数金额的买入（7.67 亿股 × $0.068），但公司那段时间的发行文件里没有这个价格的新股：不是认购配售（可能是场外协议、互换，或者价格栏填的不是成交价），不当作参与融资。",
      "变动时股价约 $0.072，之前近 1 个月 +1%、3 个月 +14%、6 个月 +71%、12 个月 +16%，处在一年区间（$0.029–$0.075）的高位。",
      "现有持仓的 100% 是最近 4 个月净买入的，属于快速建仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 8% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次买的量有 100% 集中在 11/12 一天，是平时日成交量的 22 倍——是一次性拿下一大笔（接了别人的大宗，或认购新股），不是在市场上慢慢买。",
      "收购线：买完之后持股 19.9%，已经顶到 20% 的收购线（超过 20% 一般要向所有股东发收购要约或经股东批准，另外只允许每 6 个月多买 3%）。它在这只股票上基本没有再买的空间了：之后不再加仓不代表看法变了。",
      "综合打分：最像「顺势追加」（39%），依据：股价在一年区间的高位；近 3 个月股价在涨。其次是「整体加仓（资金流入）」29%、「普通加仓」22%。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
      "这个结论贴着边：「近 3 个月股价在涨」这条证据的分量差三成，结论就会变成「新进建仓」。",
-     "前后三周它在 BMC、EMR、IMD、LIN（共 8 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
+     "前后三周它在 BMC、EMR、IMD、MIN（共 6 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -2943,8 +4212,9 @@
     "reasons": [
      "持股比例首次达到 5%，共 502 万股。",
      "变动时股价约 $27.40，之前近 1 个月 +2%、3 个月 +14%、6 个月 +63%、12 个月 +11%，处在一年区间（$15.11–$29.89）的高位。",
-     "综合打分：最像「顺势追加」（72%），依据：股价在一年区间的高位；近 3 个月股价在涨。其次是「普通加仓」17%。",
+     "综合打分：最像「顺势追加」（71%），依据：股价在一年区间的高位；近 3 个月股价在涨。其次是「普通加仓」17%。",
      "怎么做的：在市场上买。",
+     "前后三周它在 DRR 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -2954,17 +4224,17 @@
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.723
+      "p": 0.712
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.174
+      "p": 0.171
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.042
+      "p": 0.041
      }
     ],
     "strength": null,
@@ -3046,10 +4316,10 @@
      "这是它近 4 个月在这只股票上连续第 2 次加仓。",
      "逐笔看（12 个交易日）：买入的量有 29% 发生在股价下跌的日子（同期下跌的日子占 31%），这段时间股价 +18%。",
      "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5.53%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 8% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「逢低买入」（62%），依据：买之前股价跌了一轮；股价在一年区间的低位；这家基金习惯在股价弱的时候买。其次是「整体加仓（资金流入）」14%、「普通加仓」11%。",
      "怎么做的：在市场上买。",
-     "前后三周它在 BMC、EMR、EWC、IMD（共 8 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
+     "前后三周它在 BMC、EMR、EWC、IMD（共 6 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "基金自己的说法（LSF《Monthly Report - October 2026》，2026-11-09，英文原文）：“Key detractors included Mineral Resources and Lloyds, while The Lottery Corporation contributed positively. Mineral Resources fell 15.7% over the month as prices weakened for iron ore (-2%) and lithium (-30%).”",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
@@ -3065,7 +4335,7 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.625
+      "p": 0.624
      },
      {
       "k": "flow",
@@ -3124,10 +4394,10 @@
      "买入发生在收购消息（7/1「Perpetual rejects non-binding indicative proposal」，消息出来后股价 +21%）之后：可能在赌收购成功，或者赌有人出更高的价。",
      "逐笔看（43 个交易日）：买入的量有 34% 发生在股价下跌的日子（同期下跌的日子占 49%），这段时间股价 -6%。",
      "最近 4 个月净买入的只占现有持仓的 25%：早就有底仓，这次只是加到了 5% 披露线以上。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（36%）。其次是「换股调入」23%、「逢低买入」11%。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（39%）。其次是「换股调入」17%、「逢低买入」12%。",
      "怎么做的：在市场上分 43 个交易日慢慢买，不显眼。",
-     "前后三周它在 ANN、BAP、EOS、MP1（共 5 只） 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ALD、EOS、MP1 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -3139,17 +4409,17 @@
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.359
+      "p": 0.391
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.234
+      "p": 0.166
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.114
+      "p": 0.124
      }
     ],
     "strength": 39,
@@ -3192,11 +4462,11 @@
      "它 10 天前的公告还是加仓，这么快就掉头。",
      "上一份公告时持有 1,961 万股，这次明细里净卖出 58.6 万股：估计还剩约 1,902 万股（约 4.9%，没算总股本的变化）。",
      "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5.06%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
      "流动性：卖之前的持仓相当于这只股票约 76 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
-     "形式上只是刚好跌破 5% 线；综合打分：几种目的的可能性接近，分不出主次，先按普通减仓看。最高的是「短线交易」（25%）。其次是「获利了结」22%、「换股调出」19%。",
+     "形式上只是刚好跌破 5% 线；综合打分：几种目的的可能性接近，分不出主次，先按普通减仓看。最高的是「获利了结」（23%）。其次是「短线交易」22%、「换股调出」20%。",
      "怎么做的：在市场上卖，是同期最主要的卖家之一。",
-     "前后三周它在 3PL、AMX、CYG、CYM（共 5 只） 加仓：这边卖、那边买，像是换股（调仓）。",
+     "前后三周它在 3PL、AHE、AMX、CYG（共 7 只） 加仓：这边卖、那边买，像是换股（调仓）。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
     ],
     "style": "主动选股基金",
@@ -3208,19 +4478,19 @@
     "how": "在市场上卖，是同期最主要的卖家之一",
     "purposes": [
      {
-      "k": "short",
-      "name": "短线交易",
-      "p": 0.254
-     },
-     {
       "k": "profit",
       "name": "获利了结",
-      "p": 0.223
+      "p": 0.231
+     },
+     {
+      "k": "short",
+      "name": "短线交易",
+      "p": 0.225
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.191
+      "p": 0.199
      }
     ],
     "strength": 34,
@@ -3252,7 +4522,7 @@
     "action": "build_dip",
     "label": "逢低建仓",
     "tone": "bull",
-    "confidence": "中",
+    "confidence": "高",
     "reasons": [
      "持股比例首次达到 5.02%，共 3,214 万股。",
      "这份 603 列出的明细（比规定的 4 个月更长）（2025/8/29–2026/11/11，24 笔）：买入 8,084 万股，卖出 4,870 万股。",
@@ -3265,8 +4535,8 @@
      "逐笔看（15 个交易日）：买入的量有 32% 发生在股价下跌的日子（同期下跌的日子占 44%），这段时间股价 +4%；后半段的量是前半段的 0.5 倍，越做越少。",
      "明细从 2025/8/29 开始，净买入正好等于现有持仓：这个仓位是那时候从零建起来的。",
      "现有持仓的 68% 是最近 4 个月净买入的，属于快速建仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：最像「逢低买入」（74%），依据：买之前股价跌了一轮；股价在一年区间的低位；这家基金习惯在股价弱的时候买。其次是「普通加仓」13%。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「逢低买入」（77%），依据：买之前股价跌了一轮；股价在一年区间的低位；这家基金习惯在股价弱的时候买。其次是「普通加仓」11%。",
      "怎么做的：在市场上买，是同期最主要的买家之一。",
      "前后三周它在 FLX 减仓：像是把钱从那边挪到这只（调仓）。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
@@ -3280,17 +4550,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.736
+      "p": 0.774
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.127
+      "p": 0.111
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.062
+      "p": 0.054
      }
     ],
     "strength": 67,
@@ -3326,22 +4596,25 @@
      "变动时股价约 $0.012，之前近 1 个月 -20%、3 个月 -29%、6 个月 -43%、12 个月 -52%，处在一年区间（$0.012–$0.025）的低位。",
      "同期小盘股指数（Small Ordinaries）3 个月 -7%、12 个月 -11%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
      "持仓阶段：从首次越过 5% 披露线算起约 3 个月，持股比例最高到过 5.15%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
+     "这家基金的习惯（按它过去 6 次有后续的动作统计）：约 76% 的情况下一份公告还是同方向，约 7% 会在 3 个月内掉头——样本还少，仅供参考。",
      "流动性：卖之前的持仓相当于这只股票约 77 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
      "综合打分：最像「止损或看法变差」（75%），依据：卖之前股价跌了不少；股价在一年区间的低位。其次是「普通减仓」13%。",
      "怎么做的：在市场上卖。",
      "前后三周它在 EXP、PPE 加仓：这边卖、那边买，整体并没有在撤。",
+     "同一只股票上，名单里的 Perennial 最近一个月却在加仓：机构之间看法不一。",
      "平台/多经理：把钱分给很多外部经理和指数组合，合计持仓的变化信号最弱。"
     ],
     "style": "平台/多经理",
     "tags": [
-     "仓位难卖"
+     "仓位难卖",
+     "有人反向"
     ],
     "how": "在市场上卖",
     "purposes": [
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.753
+      "p": 0.754
      },
      {
       "k": "base",
@@ -3435,11 +4708,11 @@
      "变动时股价约 $0.380，之前近 1 个月 -31%、3 个月 -29%、6 个月 -42%、12 个月 -49%，处在一年区间（$0.335–$0.930）的低位。",
      "逐笔看（86 个交易日）：买入的量有 39% 发生在股价下跌的日子（同期下跌的日子占 51%），这段时间股价 -26%；后半段的量是前半段的 2.4 倍，越做越多。",
      "持仓阶段：从首次越过 5% 披露线算起约 20 个月，持股比例最高到过 5%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
      "跟投比例：这段时间公司的总股本增加了约 28%（发了新股），它的持股数增加了 53%——比按比例跟投多得多（约 1.9 倍），是借这次发新股主动提高了自己的份额。",
-     "综合打分：最像「逢低买入」（85%），依据：买之前股价跌了一轮；股价在一年区间的低位；买的过程中股价一直在跌，它没有停。",
+     "综合打分：最像「逢低买入」（81%），依据：买之前股价跌了一轮；股价在一年区间的低位；买的过程中股价一直在跌，它没有停。",
      "怎么做的：在市场上分 86 个交易日慢慢买，不显眼。",
-     "前后三周它在 CPU、PWH、QBE 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ASX、BSL、QBE、SFR 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -3451,17 +4724,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.849
+      "p": 0.811
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.052
+      "p": 0.059
      },
      {
       "k": "plc",
       "name": "参与融资",
-      "p": 0.042
+      "p": 0.048
      }
     ],
     "strength": 42,
@@ -3501,10 +4774,10 @@
      "变动时股价约 $3.85，之前近 1 个月 +5%、3 个月 -8%、6 个月 -3%、12 个月 +13%，处在一年区间（$3.42–$4.38）的中低位。",
      "逐笔看（31 个交易日）：买入的量有 30% 发生在股价下跌的日子（同期下跌的日子占 44%），这段时间股价 -8%；后半段的量是前半段的 1.8 倍，越做越多。",
      "最近 4 个月净买入的只占现有持仓的 18%：早就有底仓，这次只是加到了 5% 披露线以上。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（38%）。其次是「换股调入」25%、「逢低买入」13%。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（42%）。其次是「换股调入」18%、「逢低买入」14%。",
      "怎么做的：在市场上分 31 个交易日慢慢买，不显眼。",
-     "前后三周它在 ANN、BAP、EOS、MP1（共 5 只） 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ALD、EOS、MP1 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -3514,17 +4787,17 @@
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.38
+      "p": 0.416
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.248
+      "p": 0.177
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.133
+      "p": 0.145
      }
     ],
     "strength": 26,
@@ -3551,9 +4824,9 @@
    "ocr": false,
    "sector": "Industrials",
    "insight": {
-    "action": "exit_deal",
-    "label": "收购消息后减到 5% 以下，借机退出",
-    "tone": "neutral",
+    "action": "exit",
+    "label": "减到 5% 以下",
+    "tone": "bear",
     "confidence": "中",
     "reasons": [
      "持股比例降到 5% 以下（上一次披露是 6.5%）。之后的买卖不用再公告。",
@@ -3567,12 +4840,12 @@
      "上一份公告时持有 311 万股，这次明细里净卖出 311 万股：基本卖光了，是清仓。",
      "它之前的平均买入成本约 $1.19（按 2024/4/10 以来的公告累计，覆盖了卖出前持仓的 100%），这次卖出价约 $1.02，低了 14%：是亏钱卖的。",
      "持仓阶段：从建仓算起约 31 个月，持股比例最高到过 7.53%；这次之后比最高点至少少了 34%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 2 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次卖的量有 95% 集中在 11/6 一天，是平时日成交量的 17 倍——是一次性卖给了接盘方（大宗交易），不是在市场上慢慢卖：卖得很干脆。",
-     "综合打分：最像「借收购消息退出」（27%），依据：卖出发生在公司被收购的消息之后。其次是「换股调出」18%、「普通减仓」15%。",
+     "综合打分：几种目的的可能性接近，分不出主次，先按普通减仓看。最高的是「换股调出」（25%）。其次是「借收购消息退出」25%、「普通减仓」14%。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
-     "这个结论贴着边：「卖出发生在公司被收购的消息之后」这条证据的分量差三成，结论就会变成「减到 5% 以下」。",
-     "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是工业、买的多是科技，像行业轮动。",
+     "这个结论贴着边：「卖出发生在公司被收购的消息之后」这条证据的分量差三成，结论就会变成「换股调出（卖这只、买别的）」。",
+     "前后三周它在 DXN、ELS、WTM 加仓：这边卖、那边买，像是换股（调仓）。卖的是工业、买的多是科技，像行业轮动。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -3587,19 +4860,19 @@
     "how": "一次性的大宗交易，不是在市场上零散成交",
     "purposes": [
      {
-      "k": "deal",
-      "name": "借收购消息退出",
-      "p": 0.272
-     },
-     {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.177
+      "p": 0.249
+     },
+     {
+      "k": "deal",
+      "name": "借收购消息退出",
+      "p": 0.249
      },
      {
       "k": "base",
       "name": "普通减仓",
-      "p": 0.154
+      "p": 0.141
      }
     ],
     "strength": 80,
@@ -3643,12 +4916,12 @@
      "逐笔看（10 个交易日）：买入的量有 4% 发生在股价下跌的日子（同期下跌的日子占 50%），这段时间股价 -15%；后半段的量是前半段的 10 倍以上，越做越多。",
      "它之前的平均买入成本约 $2.79，这次买入价约 $2.45，比成本低 12%：在摊低成本。",
      "持仓阶段：从建仓算起约 8 个月，持股比例最高到过 15.94%；这次之后是它在这只股票上持仓的新高。之前公告过 3 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 8% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次买的量有 66% 集中在 10/16 一天，是平时日成交量的 8 倍——是一次性拿下一大笔（接了别人的大宗，或认购新股），不是在市场上慢慢买。",
      "综合打分：最像「逢低买入」（48%），依据：买入价低于自己的成本；股价在一年区间的低位；买之前股价跌了一轮。其次是「整体加仓（资金流入）」27%、「普通加仓」13%。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
      "这个结论贴着边：打分里某一项的分量差三成，结论就会变成「加仓」。",
-     "前后三周它在 EMR、EWC、IMD、LIN（共 8 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
+     "前后三周它在 EMR、EWC、IMD、MIN（共 6 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -3662,7 +4935,7 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.477
+      "p": 0.476
      },
      {
       "k": "flow",
@@ -3715,14 +4988,14 @@
      "它 7 天前的公告还是加仓，这么快就掉头。",
      "一次减掉了四成以上的持仓，幅度很大。",
      "持仓阶段：从能查到的最早一份公告算起约 10 个月，持股比例最高到过 18.58%；这次之后比最高点少了 54%（按股数算）。之前公告过 3 次买入、0 次减仓。这是它有记录以来第一次减仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次卖的量有 100% 集中在 11/9 一天，是平时日成交量的 44 倍——是一次性卖给了接盘方（大宗交易），不是在市场上慢慢卖：卖得很干脆。",
      "流动性：卖之前的持仓相当于这只股票约 81 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
-     "综合打分：最像「整块转让给特定的接盘方」（62%），依据：对方拿到的持股正好等于它卖出前的全部持股；量集中在一天，像是谈好的大宗。其次是「获利了结」20%。",
-     "怎么做的：整块转给了一个特定的接盘方（倒手）。至于为什么：撇开成交方式不看，动机上最像「获利了结」（在各种动机里占 53%）。",
+     "综合打分：最像「整块转让给特定的接盘方」（64%），依据：对方拿到的持股正好等于它卖出前的全部持股；量集中在一天，像是谈好的大宗。其次是「获利了结」21%。",
+     "怎么做的：整块转给了一个特定的接盘方（倒手）。至于为什么：撇开成交方式不看，动机上最像「获利了结」（在各种动机里占 58%）。",
      "这个结论贴着边：「对方拿到的持股正好等于它卖出前的全部持股」这条证据的分量差三成，结论就会变成「减仓，像获利了结」。所以把握最多算“中”。",
      "接盘方：11/9（和这次变动同一天）「Landchecker Shareholder Entities」公告成为大股东，持股 18.58%——正好等于Perennial卖出前的全部持股（18.58%）。看起来这是一笔谈好的整块转让：它这次先卖掉了一部分，剩下的 8.58% 很可能也通过协议（比如约定以后卖给对方）算进了对方名下。这不是在市场上随便卖掉，而是把股份交给了一个特定的买家（倒手）。",
-     "前后三周它在 3PL、CYG、CYM、LUX（共 5 只） 加仓：这边卖、那边买，像是换股（调仓）。卖的是工业、买的多是原材料/矿业，像行业轮动。",
+     "前后三周它在 3PL、AHE、CYG、CYM（共 7 只） 加仓：这边卖、那边买，像是换股（调仓）。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
     ],
     "style": "主动选股基金",
@@ -3737,17 +5010,17 @@
      {
       "k": "hand",
       "name": "整块转让给特定的接盘方",
-      "p": 0.618
+      "p": 0.639
      },
      {
       "k": "profit",
       "name": "获利了结",
-      "p": 0.202
+      "p": 0.208
      },
      {
       "k": "swap",
       "name": "换股调出",
-      "p": 0.073
+      "p": 0.049
      }
     ],
     "strength": 70,
@@ -3762,7 +5035,7 @@
     "why": {
      "k": "profit",
      "name": "获利了结",
-     "p": 0.53
+     "p": 0.579
     },
     "side": "sell"
    }
@@ -3803,8 +5076,8 @@
      "逐笔看（78 个交易日）：买入的量有 56% 发生在股价下跌的日子（同期下跌的日子占 37%），这段时间股价 -63%。",
      "明细从 2024/11/7 开始，净买入正好等于现有持仓：这个仓位是那时候从零建起来的。",
      "现有持仓里约 37% 是最近 4 个月净买入的。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：最像「逢低买入」（91%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入的量集中在股价下跌的日子。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「逢低买入」（92%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入的量集中在股价下跌的日子。",
      "怎么做的：在市场上买，是同期最主要的买家之一。",
      "前后三周它在 FLX 减仓：像是把钱从那边挪到这只（调仓）。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
@@ -3818,17 +5091,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.906
+      "p": 0.922
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.047
+      "p": 0.039
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.023
+      "p": 0.019
      }
     ],
     "strength": 70,
@@ -3869,9 +5142,9 @@
      "逐笔看（15 个交易日）：买入的量有 92% 发生在股价下跌的日子（同期下跌的日子占 41%），这段时间股价 -72%；后半段的量是前半段的 10 倍以上，越做越多。",
      "明细从 2024/11/7 开始，净买入正好等于现有持仓：这个仓位是那时候从零建起来的。",
      "现有持仓的 100% 是最近 4 个月净买入的，属于快速建仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次买的量有 91% 集中在 11/9 一天，是平时日成交量的 39 倍——是一次性拿下一大笔（接了别人的大宗，或认购新股），不是在市场上慢慢买。",
-     "综合打分：最像「逢低买入」（70%），依据：股价在一年区间的低位；买入的量集中在股价下跌的日子；买之前股价跌了一轮。其次是「普通加仓」14%。",
+     "综合打分：最像「逢低买入」（74%），依据：股价在一年区间的低位；买入的量集中在股价下跌的日子；买之前股价跌了一轮。其次是「普通加仓」12%。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
      "前后三周它在 FLX 减仓：像是把钱从那边挪到这只（调仓）。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
@@ -3886,17 +5159,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.699
+      "p": 0.742
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.137
+      "p": 0.121
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.067
+      "p": 0.059
      }
     ],
     "strength": 61,
@@ -3936,32 +5209,29 @@
      "它 1 天前的公告还是加仓，这么快就掉头。",
      "上一份公告时持有 3,488 万股，这次明细里净卖出 6.3 万股：估计还剩约 3,482 万股（约 5.0%，没算总股本的变化）。",
      "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 30% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "形式上只是刚好跌破 5% 线；综合打分：最像「短线交易」（33%），依据：1 天前还在加仓；这家基金经常卖了不久就反手。其次是「止损或看法变差」23%、「整体减仓（应付赎回）」22%。",
+     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 51% 的情况下一份公告还是同方向，约 29% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "形式上只是刚好跌破 5% 线；综合打分：最像「短线交易」（42%），依据：1 天前还在加仓；这家基金经常卖了不久就反手。其次是「止损或看法变差」29%、「普通减仓」18%。",
      "怎么做的：在市场上卖。",
-     "前后三周它在 ACL、CKF 也在减仓，没看到加仓：更像整体降仓或应付赎回，不一定是单独看空这一只。",
      "平台/多经理：把钱分给很多外部经理和指数组合，合计持仓的变化信号最弱。"
     ],
     "style": "平台/多经理",
-    "tags": [
-     "整体减仓"
-    ],
+    "tags": [],
     "how": "在市场上卖",
     "purposes": [
      {
       "k": "short",
       "name": "短线交易",
-      "p": 0.333
+      "p": 0.418
      },
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.234
+      "p": 0.294
      },
      {
-      "k": "flow",
-      "name": "整体减仓（应付赎回）",
-      "p": 0.217
+      "k": "base",
+      "name": "普通减仓",
+      "p": 0.178
      }
     ],
     "strength": 2,
@@ -4002,11 +5272,10 @@
      "变动时股价约 $3.33，之前近 1 个月 +11%、3 个月 +7%、6 个月 +20%、12 个月 -13%，处在一年区间（$2.65–$3.97）的中间。",
      "逐笔看（83 个交易日）：买入的量有 42% 发生在股价下跌的日子（同期下跌的日子占 45%），这段时间股价 -13%；后半段的量是前半段的 2.4 倍，越做越多。",
      "持仓阶段：从首次越过 5% 披露线算起约 13 个月，持股比例最高到过 5.03%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（28%）。其次是「顺势追加」22%、「逢低买入」20%。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（30%）。其次是「顺势追加」23%、「逢低买入」22%。",
      "怎么做的：在市场上分 83 个交易日慢慢买，不显眼。",
-     "这个结论贴着边：「同期在另外 5 只股票上减仓」这条证据的分量差三成，结论就会变成「换股调入（卖别的、买这只）」。",
-     "前后三周它在 ANN、BAP、EOS、MP1（共 5 只） 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ALD、EOS、MP1 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -4016,17 +5285,17 @@
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.28
+      "p": 0.299
      },
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.219
+      "p": 0.233
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.203
+      "p": 0.217
      }
     ],
     "strength": 29,
@@ -4066,10 +5335,10 @@
      "变动时股价约 $6.31，之前近 1 个月 +13%、3 个月 +20%、6 个月 +45%、12 个月 +8%，处在一年区间（$3.37–$6.35）的高位。",
      "逐笔看（41 个交易日）：买入的量有 54% 发生在股价下跌的日子（同期下跌的日子占 46%），这段时间股价 +41%；后半段的量是前半段的 1.8 倍，越做越多。",
      "最近 4 个月净买入的只占现有持仓的 19%：早就有底仓，这次只是加到了 5% 披露线以上。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "综合打分：最像「顺势追加」（87%），依据：近 3 个月股价在涨；股价在一年区间的高位；买的过程中股价一直在涨，它还在追。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "综合打分：最像「顺势追加」（88%），依据：近 3 个月股价在涨；股价在一年区间的高位；买的过程中股价一直在涨，它还在追。",
      "怎么做的：在市场上分 41 个交易日慢慢买，不显眼。",
-     "前后三周它在 ANN、BAP、EOS、MP1（共 5 只） 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ALD、EOS、MP1 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -4079,17 +5348,17 @@
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.867
+      "p": 0.879
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.061
+      "p": 0.062
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.04
+      "p": 0.026
      }
     ],
     "strength": 28,
@@ -4207,7 +5476,7 @@
      "它 16 天前的公告还是加仓，这么快就掉头。",
      "上一份公告时持有 1,191 万股，这次明细里净卖出 5.3 万股：估计还剩约 1,186 万股（约 5.0%，没算总股本的变化）。",
      "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
      "形式上只是刚好跌破 5% 线；综合打分：几种目的的可能性接近，分不出主次，先按普通减仓看。最高的是「获利了结」（30%）。其次是「短线交易」25%、「仓位管理（涨多了减一点）」21%。",
      "怎么做的：在市场上卖。",
      "前后三周它在 AZJ、GMD、MTS、NWH（共 7 只） 加仓：这边卖、那边买，整体并没有在撤。",
@@ -4270,7 +5539,7 @@
      "它 21 天前的公告还是加仓，这么快就掉头。",
      "上一份公告时持有 1,119 万股，这次明细里净卖出 20.2 万股：估计还剩约 1,099 万股（约 5.0%，没算总股本的变化）。",
      "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5.05%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
      "形式上只是刚好跌破 5% 线；综合打分：最像「短线交易」（34%），依据：21 天前还在加仓；这家基金经常卖了不久就反手。其次是「止损或看法变差」20%、「仓位管理（涨多了减一点）」15%。",
      "怎么做的：在市场上卖。",
      "前后三周它在 AZJ、GMD、MTS、NWH（共 7 只） 加仓：这边卖、那边买，整体并没有在撤。",
@@ -4333,10 +5602,10 @@
      "变动时股价约 $6.33，之前近 1 个月 -21%、3 个月 -12%、6 个月 -5%、12 个月 +34%，处在一年区间（$4.67–$8.20）的中间。",
      "逐笔看（11 个交易日）：买入的量有 51% 发生在股价下跌的日子（同期下跌的日子占 53%），这段时间股价 -14%。",
      "最近 4 个月净买入的只占现有持仓的 3%：早就有底仓，这次只是加到了 5% 披露线以上。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（32%）。其次是「逢低买入」26%、「换股调入」21%。",
+     "这家基金的习惯（按它过去 15 次有后续的动作统计）：约 46% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（35%）。其次是「逢低买入」28%、「换股调入」15%。",
      "怎么做的：在市场上分 11 个交易日慢慢买，不显眼。",
-     "前后三周它在 ANN、BAP、EOS、MP1（共 5 只） 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 ALD、EOS、MP1 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -4346,17 +5615,17 @@
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.322
+      "p": 0.347
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.263
+      "p": 0.284
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.21
+      "p": 0.147
      }
     ],
     "strength": 4,
@@ -4400,9 +5669,8 @@
      "这是它近 4 个月在这只股票上连续第 2 次加仓。",
      "它之前的平均买入成本约 $0.268，这次买入价约 $0.127，比成本低 53%：在摊低成本。",
      "持仓阶段：从建仓算起约 2 个月，持股比例最高到过 11.1%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "综合打分：最像「逢低买入」（85%），依据：股价在一年区间的低位；买入价低于自己的成本；业绩后股价大跌时买入。",
+     "综合打分：最像「逢低买入」（88%），依据：股价在一年区间的低位；买入价低于自己的成本；业绩后股价大跌时买入。",
      "怎么做的：在市场上买，是同期最主要的买家之一。",
-     "前后三周它在 MYG、SKS 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "同一只股票上，名单里的 Regal Funds Management 最近一个月也在加仓：多家同向，信号更强。",
      "同一只股票上，名单里的 Wilson Asset Management 最近一个月却在减仓：机构之间看法不一。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
@@ -4411,7 +5679,6 @@
     "tags": [
      "业绩后",
      "连续加仓",
-     "整体加仓",
      "多家同向",
      "有人反向"
     ],
@@ -4420,17 +5687,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.853
+      "p": 0.881
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.067
+      "p": 0.07
      },
      {
-      "k": "flow",
-      "name": "整体加仓（资金流入）",
-      "p": 0.038
+      "k": "prog",
+      "name": "按计划持续建仓",
+      "p": 0.017
      }
     ],
     "strength": 63,
@@ -4471,7 +5738,7 @@
      "上一份公告时持有 1.01 亿股，这次明细里净卖出 1.01 亿股：基本卖光了，是清仓。",
      "它之前的平均买入成本约 $0.100（按 2026/6/10 以来的公告累计，覆盖了卖出前持仓的 100%），这次卖出价约 $0.066，低了 34%：是亏钱卖的。",
      "持仓阶段：从建仓算起约 5 个月，持股比例最高到过 14.35%；这次之后比最高点至少少了 65%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 1 次买入、2 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「止损或看法变差」（97%），依据：卖出价低于自己的买入成本；卖之前股价跌了不少；股价在一年区间的低位。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
      "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。卖的是必需消费、买的多是科技，像行业轮动。",
@@ -4542,7 +5809,7 @@
      "减掉的不到原持仓的一成多，属于小幅减仓。",
      "它之前的平均买入成本约 $0.093（按 2026/4/23 以来的公告累计，覆盖了卖出前持仓的 100%），这次卖出价约 $0.140，高出 50%：是赚钱卖的。",
      "持仓阶段：从建仓算起约 6 个月，持股比例最高到过 10.83%；这次之后比最高点少了 12%（按股数算）。之前公告过 2 次买入、0 次减仓。这是它建仓以来第一次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「获利了结」（66%），依据：卖出价高于自己的买入成本；卖之前股价涨了一大段。其次是「止损或看法变差」10%、「普通减仓」9%。",
      "怎么做的：在市场上分 11 个交易日慢慢卖，不显眼。",
      "前后三周它在 DXN、ELS 加仓：这边卖、那边买，像是换股（调仓）。而且买的多是同一个行业的，像是在行业里挑了更看好的。",
@@ -4557,7 +5824,7 @@
      {
       "k": "profit",
       "name": "获利了结",
-      "p": 0.661
+      "p": 0.662
      },
      {
       "k": "stop",
@@ -4686,10 +5953,10 @@
      "逐笔看（13 个交易日）：买入的量有 91% 发生在股价下跌的日子（同期下跌的日子占 79%），这段时间股价 -64%；后半段的量是前半段的 3.6 倍，越做越多。",
      "它之前的平均买入成本约 $3.25，这次买入价约 $2.19，比成本低 33%：在摊低成本。",
      "持仓阶段：从建仓算起约 22 个月，持股比例最高到过 13.47%；这次之后是它在这只股票上持仓的新高。之前公告过 4 次买入、3 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "综合打分：最像「逢低买入」（94%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入价低于自己的成本。",
      "怎么做的：在市场上买。",
-     "前后三周它在 AI1、CYC、FLC、GTI（共 10 只） 减仓：像是把钱从那边挪到这只（调仓）。",
+     "前后三周它在 AI1、CYC、FLC、MVP（共 9 只） 减仓：像是把钱从那边挪到这只（调仓）。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -4702,17 +5969,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.94
+      "p": 0.942
      },
      {
       "k": "swap",
       "name": "换股调入",
-      "p": 0.032
+      "p": 0.031
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.018
+      "p": 0.017
      }
     ],
     "strength": 63,
@@ -4751,32 +6018,29 @@
      "它 2 天前的公告还是加仓，这么快就掉头。",
      "上一份公告时持有 3,487 万股，这次明细里净卖出 2.4 万股：估计还剩约 3,484 万股（约 5.0%，没算总股本的变化）。",
      "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 30% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "形式上只是刚好跌破 5% 线；综合打分：最像「短线交易」（33%），依据：2 天前还在加仓；这家基金经常卖了不久就反手。其次是「整体减仓（应付赎回）」22%、「普通减仓」14%。",
+     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 51% 的情况下一份公告还是同方向，约 29% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "形式上只是刚好跌破 5% 线；综合打分：最像「短线交易」（42%），依据：2 天前还在加仓；这家基金经常卖了不久就反手。其次是「普通减仓」18%、「仓位管理（涨多了减一点）」16%。",
      "怎么做的：在市场上卖。",
-     "前后三周它在 ACL、CKF 也在减仓，没看到加仓：更像整体降仓或应付赎回，不一定是单独看空这一只。",
      "平台/多经理：把钱分给很多外部经理和指数组合，合计持仓的变化信号最弱。"
     ],
     "style": "平台/多经理",
-    "tags": [
-     "整体减仓"
-    ],
+    "tags": [],
     "how": "在市场上卖",
     "purposes": [
      {
       "k": "short",
       "name": "短线交易",
-      "p": 0.33
-     },
-     {
-      "k": "flow",
-      "name": "整体减仓（应付赎回）",
-      "p": 0.215
+      "p": 0.415
      },
      {
       "k": "base",
       "name": "普通减仓",
-      "p": 0.14
+      "p": 0.176
+     },
+     {
+      "k": "rebal",
+      "name": "仓位管理（涨多了减一点）",
+      "p": 0.161
      }
     ],
     "strength": 0,
@@ -4820,7 +6084,7 @@
      "逐笔看（12 个交易日）：卖出的量有 5% 发生在股价下跌的日子（同期下跌的日子占 47%），这段时间股价 -18%；后半段的量是前半段的 9.7 倍，越做越多。",
      "它之前的平均买入成本约 $0.100（按 2026/6/10 以来的公告累计，覆盖了卖出前持仓的 100%），这次卖出价约 $0.066，低了 34%：是亏钱卖的。",
      "持仓阶段：从建仓算起约 5 个月，持股比例最高到过 14.35%；这次之后比最高点少了 41%（按股数算）。之前公告过 1 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 92 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 15% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次卖的量有 79% 集中在 11/2 一天，是平时日成交量的 12 倍——是一次性卖给了接盘方（大宗交易），不是在市场上慢慢卖：卖得很干脆。",
      "流动性：卖之前的持仓相当于这只股票约 43 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
      "综合打分：最像「止损或看法变差」（98%），依据：卖出价低于自己的买入成本；卖之前股价跌了不少；股价在一年区间的低位。",
@@ -4893,39 +6157,37 @@
      "这是它近 4 个月在这只股票上连续第 3 次减仓。",
      "长短期方向不一样：长期跌了很多（近 12 个月 -53%），最近在反弹（近 3 个月 +94%）——是趁反弹卖。不知道它的成本，说不准是赚是亏，但不是“高位获利了结”，也不是“越跌越卖”。",
      "持仓阶段：从能查到的最早一份公告算起约 8 个月，持股比例最高到过 12.8%；这次之后比最高点少了 30%（按股数算）。之前公告过 1 次买入、2 次减仓。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 74% 的情况下一份公告还是同方向，约 6% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：最像「趁反弹减仓」（39%），依据：长期跌了很多、最近反弹时卖。其次是「分批减仓（一路在减）」20%、「普通减仓」16%。",
+     "这家基金的习惯（按它过去 11 次有后续的动作统计）：约 72% 的情况下一份公告还是同方向，约 5% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "综合打分：最像「趁反弹减仓」（40%），依据：长期跌了很多、最近反弹时卖。其次是「分批减仓（一路在减）」18%、「普通减仓」16%。",
      "怎么做的：在市场上卖，是同期最主要的卖家之一。",
      "这个结论贴着边：「长期跌了很多、最近反弹时卖」这条证据的分量差三成，结论就会变成「分批减仓，已减掉三成以上」。",
      "前后三周它在 HLS 加仓：这边卖、那边买，整体并没有在撤。",
-     "同一只股票上，名单里的 Australian Retirement Trust 最近一个月也在减仓：多家同向，信号更强。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
     "tags": [
      "连续减仓",
-     "已减三成",
-     "多家同向"
+     "已减三成"
     ],
     "how": "在市场上卖，是同期最主要的卖家之一",
     "purposes": [
      {
       "k": "bounce",
       "name": "趁反弹减仓",
-      "p": 0.393
+      "p": 0.4
      },
      {
       "k": "wind",
       "name": "分批减仓（一路在减）",
-      "p": 0.197
+      "p": 0.184
      },
      {
       "k": "base",
       "name": "普通减仓",
-      "p": 0.155
+      "p": 0.158
      }
     ],
-    "strength": 82,
+    "strength": 72,
     "side": "sell"
    }
   },
@@ -4962,11 +6224,11 @@
      "变动时股价约 $2.61，之前近 1 个月 -29%、3 个月 -36%、6 个月 -57%、12 个月 -21%，处在一年区间（$2.61–$6.74）的低位。",
      "这是它近 4 个月在这只股票上连续第 2 次加仓。",
      "逐笔看（10 个交易日）：买入的量有 99% 发生在股价下跌的日子（同期下跌的日子占 60%），这段时间股价 -10%；后半段的量是前半段的 0.6 倍，越做越少。",
-     "持仓阶段：从首次越过 5% 披露线算起约 35 个月，持股比例最高到过 17.54%；之前已经从最高点减掉过 25%，这次是往回买。之前公告过 12 次买入、5 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
-     "综合打分：最像「逢低买入」（95%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入的量集中在股价下跌的日子。",
+     "持仓阶段：从能查到的最早一份公告算起约 34 个月，持股比例最高到过 17.54%；之前已经从最高点减掉过 25%，这次是往回买。之前公告过 11 次买入、5 次减仓。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：最像「逢低买入」（94%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入的量集中在股价下跌的日子。",
      "怎么做的：在市场上分 10 个交易日慢慢买，不显眼。",
-     "前后三周它在 CPU、PWH、QBE 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 QBE 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -4978,17 +6240,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.949
+      "p": 0.943
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.02
+      "p": 0.023
      },
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.014
+      "p": 0.018
      }
     ],
     "strength": 31,
@@ -5020,7 +6282,7 @@
     "action": "build_dip",
     "label": "逢低建仓",
     "tone": "bull",
-    "confidence": "中",
+    "confidence": "高",
     "reasons": [
      "持股比例首次达到 11.1%，共 4,181 万股。",
      "成为大股东前 4 个月（9/2–11/2，23 笔）：买入 4,233 万股（均价约 $0.268），卖出 108 万股（均价约 $0.282）。",
@@ -5028,16 +6290,14 @@
      "同期小盘股指数（Small Ordinaries）3 个月 -5%、12 个月 -17%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
      "逐笔看（22 个交易日）：买入的量有 61% 发生在股价下跌的日子（同期下跌的日子占 55%），这段时间股价 -69%；后半段的量是前半段的 2.7 倍，越做越多。",
      "现有持仓的 99% 是最近 4 个月净买入的，属于快速建仓。",
-     "综合打分：最像「逢低买入」（49%），依据：股价在一年区间的低位；买的过程中股价一直在跌，它没有停；买之前股价跌了一轮。其次是「普通加仓」27%、「整体加仓（资金流入）」10%。",
+     "综合打分：最像「逢低买入」（53%），依据：股价在一年区间的低位；买的过程中股价一直在跌，它没有停；买之前股价跌了一轮。其次是「普通加仓」29%。",
      "怎么做的：在市场上买。",
-     "前后三周它在 MYG、SKS 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "同一只股票上，名单里的 Regal Funds Management 最近一个月也在加仓：多家同向，信号更强。",
      "同一只股票上，名单里的 Wilson Asset Management 最近一个月却在减仓：机构之间看法不一。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
     ],
     "style": "主动选股基金",
     "tags": [
-     "整体加仓",
      "多家同向",
      "有人反向"
     ],
@@ -5046,17 +6306,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.494
+      "p": 0.534
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.268
+      "p": 0.29
      },
      {
-      "k": "flow",
-      "name": "整体加仓（资金流入）",
-      "p": 0.099
+      "k": "mom",
+      "name": "顺势追加",
+      "p": 0.07
      }
     ],
     "strength": 64,
@@ -5096,10 +6356,10 @@
      "变动时股价约 $1.71，之前近 1 个月 +10%、3 个月 -1%、6 个月 -18%、12 个月 +7%，处在一年区间（$1.26–$2.24）的中间。",
      "逐笔看（39 个交易日）：买入的量有 38% 发生在股价下跌的日子（同期下跌的日子占 43%），这段时间股价 +26%；后半段的量是前半段的 1.9 倍，越做越多。",
      "最近 4 个月净买入的只占现有持仓的 15%：早就有底仓，这次只是加到了 5% 披露线以上。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 30% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（37%）。其次是「逢低买入」22%、「顺势追加」18%。",
+     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 51% 的情况下一份公告还是同方向，约 29% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（38%）。其次是「逢低买入」23%、「顺势追加」18%。",
      "怎么做的：在市场上分 39 个交易日慢慢买，不显眼。",
-     "前后三周它在 ACL、CKF 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 CKF 减仓：有买有卖，属于正常调整。",
      "平台/多经理：把钱分给很多外部经理和指数组合，合计持仓的变化信号最弱。"
     ],
     "style": "平台/多经理",
@@ -5109,17 +6369,17 @@
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.37
+      "p": 0.384
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.223
+      "p": 0.232
      },
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.179
+      "p": 0.185
      }
     ],
     "strength": 20,
@@ -5160,8 +6420,8 @@
      "上一份公告时持有 3,266 万股，这次明细里净卖出 1,649 万股：估计还剩约 1,617 万股（约 4.3%，没算总股本的变化）。",
      "它之前的平均买入成本约 $0.203（按 2026/6/15 以来的公告累计，覆盖了卖出前持仓的 100%），这次卖出价约 $0.178，低了 12%：是亏钱卖的。",
      "持仓阶段：从建仓算起约 5 个月，持股比例最高到过 8.7%；这次之后比最高点至少少了 42%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 4 次买入、0 次减仓。这是它建仓以来第一次减仓。",
-     "这家基金的习惯（按它过去 17 次有后续的动作统计）：约 74% 的情况下一份公告还是同方向，约 12% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：最像「止损或看法变差」（54%），依据：卖出价低于自己的买入成本；建仓没多久、股价不如意就卖，像认错。其次是「短线交易」18%、「普通减仓」14%。",
+     "这家基金的习惯（按它过去 17 次有后续的动作统计）：约 75% 的情况下一份公告还是同方向，约 12% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「止损或看法变差」（54%），依据：卖出价低于自己的买入成本；建仓没多久、股价不如意就卖，像认错。其次是「短线交易」17%、「普通减仓」14%。",
      "怎么做的：在市场上卖。",
      "前后三周它在 SGI、SK1 加仓：这边卖、那边买，像是换股（调仓）。",
      "同一只股票上，名单里的 Ellerston Capital、Regal Funds Management 最近一个月却在加仓：机构之间看法不一。",
@@ -5180,17 +6440,17 @@
      {
       "k": "stop",
       "name": "止损或看法变差",
-      "p": 0.536
+      "p": 0.54
      },
      {
       "k": "short",
       "name": "短线交易",
-      "p": 0.178
+      "p": 0.173
      },
      {
       "k": "base",
       "name": "普通减仓",
-      "p": 0.135
+      "p": 0.136
      }
     ],
     "strength": 53,
@@ -5239,7 +6499,7 @@
     "action": "add_chase",
     "label": "顺势加仓",
     "tone": "bull",
-    "confidence": "高",
+    "confidence": "中",
     "reasons": [
      "持股比例 17.57% → 18.58%，持股数增加 95.0 万股（相当于原持仓的 6%）。",
      "这次披露的明细里（2/26–11/2，51 笔）：买入 96.5 万股（均价约 $0.302），卖出 1.5 万股（均价约 $0.237）。",
@@ -5247,9 +6507,10 @@
      "同期小盘股指数（Small Ordinaries）3 个月 -7%、12 个月 -16%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
      "逐笔看（47 个交易日）：买入的量有 64% 发生在股价下跌的日子（同期下跌的日子占 43%），这段时间股价 -11%；后半段的量是前半段的 0.5 倍，越做越少。",
      "持仓阶段：从能查到的最早一份公告算起约 9 个月，持股比例最高到过 17.57%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：最像「顺势追加」（54%），依据：近 3 个月股价在涨；股价在一年区间的高位。其次是「逢低买入」19%、「普通加仓」14%。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「顺势追加」（48%），依据：近 3 个月股价在涨；股价在一年区间的高位。其次是「逢低买入」24%、「普通加仓」15%。",
      "怎么做的：在市场上买。",
+     "这个结论贴着边：「近 3 个月股价在涨」这条证据的分量差三成，结论就会变成「加仓」。",
      "前后三周它在 FLX 减仓：像是把钱从那边挪到这只（调仓）。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
     ],
@@ -5262,17 +6523,17 @@
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.544
+      "p": 0.475
      },
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.192
+      "p": 0.244
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.14
+      "p": 0.147
      }
     ],
     "strength": 20,
@@ -5388,14 +6649,15 @@
     "action": "add_dip",
     "label": "逢低加仓",
     "tone": "bull",
-    "confidence": "低",
+    "confidence": "中",
     "reasons": [
      "持股比例 6.546% → 7.562%，持股数增加 104 万股（相当于原持仓的 16%）。",
      "变动时股价约 $0.510，之前近 1 个月 -11%、3 个月 -28%、6 个月 -14%、12 个月 -42%，处在一年区间（$0.495–$0.920）的低位。",
      "同期小盘股指数（Small Ordinaries）3 个月 -5%、12 个月 -16%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
      "这是它近 4 个月在这只股票上连续第 3 次加仓。",
      "持仓阶段：从首次越过 5% 披露线算起约 3 个月，持股比例最高到过 6.55%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
-     "综合打分：最像「逢低买入」（74%），依据：买之前股价跌了一轮；股价在一年区间的低位。其次是「普通加仓」10%、「按计划持续建仓」9%。",
+     "这家基金的习惯（按它过去 6 次有后续的动作统计）：约 76% 的情况下一份公告还是同方向，约 7% 会在 3 个月内掉头——样本还少，仅供参考。",
+     "综合打分：最像「逢低买入」（79%），依据：买之前股价跌了一轮；股价在一年区间的低位；这家基金习惯在股价弱的时候买。其次是「按计划持续建仓」9%。",
      "怎么做的：在市场上买。",
      "前后三周它在 AHE 减仓：有买有卖，属于正常调整。",
      "平台/多经理：把钱分给很多外部经理和指数组合，合计持仓的变化信号最弱。"
@@ -5409,17 +6671,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.742
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.102
+      "p": 0.787
      },
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.088
+      "p": 0.087
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.079
      }
     ],
     "strength": 59,
@@ -5461,11 +6723,11 @@
      "逐笔看（14 个交易日）：买入的量有 71% 发生在股价下跌的日子（同期下跌的日子占 46%），这段时间股价 -7%。",
      "它之前的平均买入成本约 $4.66，这次买入价约 $5.17，比成本高 11%：已经赚钱了还在加，是加码。",
      "持仓阶段：从能查到的最早一份公告算起约 31 个月，持股比例最高到过 15.25%；这次之后是它在这只股票上持仓的新高。之前公告过 9 次买入、2 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：最像「顺势追加」（32%），依据：近 3 个月股价在涨；已经赚钱了还在加。其次是「按计划持续建仓」25%、「整体加仓（资金流入）」17%。",
+     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 8% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「顺势追加」（32%），依据：近 3 个月股价在涨；已经赚钱了还在加。其次是「按计划持续建仓」26%、「整体加仓（资金流入）」17%。",
      "怎么做的：在市场上分 14 个交易日慢慢买，不显眼。",
      "这个结论贴着边：「近 3 个月股价在涨」这条证据的分量差三成，结论就会变成「持续加仓，像按计划建仓」。",
-     "前后三周它在 BMC、EMR、EWC、IMD（共 8 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
+     "前后三周它在 BMC、EMR、EWC、IMD（共 6 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "基金自己的说法（LSF《Monthly Report - August 2026》，2026-09-08，英文原文）：“Gold equities, including Eldorado Gold and Westgold Resources, materially outperformed the index, with producers across the sector benefiting from operating leverage and record cash flow, which supported dividends substantially above market expectations.”",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
@@ -5480,17 +6742,17 @@
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.32
+      "p": 0.317
      },
      {
       "k": "prog",
       "name": "按计划持续建仓",
-      "p": 0.251
+      "p": 0.257
      },
      {
       "k": "flow",
       "name": "整体加仓（资金流入）",
-      "p": 0.172
+      "p": 0.171
      }
     ],
     "strength": 42,
@@ -5539,12 +6801,12 @@
      "变动时股价约 $1.40，之前近 1 个月 -15%、3 个月 -23%、6 个月 -22%、12 个月 -27%，处在一年区间（$1.40–$2.19）的低位。",
      "买入发生在收购消息（10/12「Lodgement of Scheme Booklet with ASIC」，从标题看这家公司是被收购的一方）之后：对冲基金这时候买，常见的是做并购套利（赚收购价和市价之间的差价），不代表看好公司本身。",
      "持仓阶段：从能查到的最早一份公告算起约 29 个月，持股比例最高到过 9.34%；之前已经从最高点减掉过 40%，这次是往回买。之前公告过 1 次买入、2 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
+     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 8% 会在 3 个月内掉头——属于一般水平。",
      "交易形状：这次买的量有 100% 集中在 10/29 一天，是平时日成交量的 7 倍——是一次性拿下一大笔（接了别人的大宗，或认购新股），不是在市场上慢慢买。",
      "综合打分：最像「逢低买入」（42%），依据：买之前股价跌了一轮；股价在一年区间的低位；这家基金习惯在股价弱的时候买。其次是「并购套利」24%、「整体加仓（资金流入）」16%。",
      "怎么做的：一次性的大宗交易，不是在市场上零散成交。",
      "这个结论贴着边：「买之前股价跌了一轮」这条证据的分量差三成，结论就会变成「加仓」。",
-     "前后三周它在 BMC、EMR、EWC、IMD（共 8 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
+     "前后三周它在 BMC、EMR、EWC、IMD（共 6 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
      "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
     ],
     "style": "多空对冲基金",
@@ -5692,10 +6954,10 @@
      "变动时股价约 $39.94，之前近 1 个月 +10%、3 个月 -9%、6 个月 +3%、12 个月 -19%，处在一年区间（$36.10–$50.91）的中低位。",
      "逐笔看（95 个交易日）：买入的量有 38% 发生在股价下跌的日子（同期下跌的日子占 51%），这段时间股价 -20%；后半段的量是前半段的 10 倍以上，越做越多。",
      "持仓阶段：从能查到的最早一份公告算起约 14 个月，持股比例最高到过 6.06%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
-     "综合打分：最像「逢低买入」（57%），依据：买之前股价跌了一轮；股价在一年区间的低位；买的过程中股价一直在跌，它没有停。其次是「普通加仓」19%、「换股调入」8%。",
+     "这家基金的习惯（按它过去 74 次有后续的动作统计）：约 85% 的情况下一份公告还是同方向，约 2% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
+     "综合打分：最像「逢低买入」（55%），依据：买之前股价跌了一轮；股价在一年区间的低位；买的过程中股价一直在跌，它没有停。其次是「普通加仓」22%、「按计划持续建仓」8%。",
      "怎么做的：在市场上分 95 个交易日慢慢买，不显眼。",
-     "前后三周它在 CPU、PWH、QBE 减仓：有买有卖，属于正常调整。",
+     "前后三周它在 QBE 减仓：有买有卖，属于正常调整。",
      "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
     ],
     "style": "养老金",
@@ -5705,17 +6967,17 @@
      {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.573
+      "p": 0.551
      },
      {
       "k": "base",
       "name": "普通加仓",
-      "p": 0.192
+      "p": 0.22
      },
      {
-      "k": "swap",
-      "name": "换股调入",
-      "p": 0.081
+      "k": "prog",
+      "name": "按计划持续建仓",
+      "p": 0.083
      }
     ],
     "strength": 25,
@@ -5756,8 +7018,8 @@
      "期间公司公告过融资（8/27「Proposed issue of securities - PC2」），一部分买入可能来自认购新股。",
      "逐笔看（25 个交易日）：买入的量有 34% 发生在股价下跌的日子（同期下跌的日子占 40%），这段时间股价 -12%；后半段的量是前半段的 1.8 倍，越做越多。",
      "最近 4 个月净买入的只占现有持仓的 8%：早就有底仓，这次只是加到了 5% 披露线以上。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（28%）。其次是「逢低买入」29%、「顺势追加」18%。",
+     "这家基金的习惯（按它过去 12 次有后续的动作统计）：约 73% 的情况下一份公告还是同方向，约 20% 会在 3 个月内掉头——属于一般水平。",
+     "综合打分：最像「逢低买入」（34%），依据：买之前股价跌了一轮；买的过程中股价一直在跌，它没有停；这家基金习惯在股价弱的时候买。其次是「普通加仓」27%、「顺势追加」14%。",
      "怎么做的：在市场上买。",
      "前后三周它在 FLX 减仓：像是把钱从那边挪到这只（调仓）。",
      "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
@@ -5769,1301 +7031,22 @@
     "how": "在市场上买",
     "purposes": [
      {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.281
-     },
-     {
       "k": "dip",
       "name": "逢低买入",
-      "p": 0.294
+      "p": 0.345
+     },
+     {
+      "k": "base",
+      "name": "普通加仓",
+      "p": 0.273
      },
      {
       "k": "mom",
       "name": "顺势追加",
-      "p": 0.177
+      "p": 0.143
      }
     ],
     "strength": 24,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "03160606",
-   "code": "LIN",
-   "company": "LINDIAN RESOURCES LIMITED",
-   "date": "2026-10-30",
-   "time": "18:05",
-   "headline": "Change in substantial holding",
-   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160606",
-   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0762d7y89c29dx.pdf",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-28",
-   "voting_power": [
-    12.56,
-    13.74
-   ],
-   "lodged_code": "",
-   "holder": "L1 Capital",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Materials",
-   "insight": {
-    "action": "add_dip",
-    "label": "逢低加仓",
-    "tone": "bull",
-    "confidence": "高",
-    "reasons": [
-     "持股比例 12.56% → 13.74%，持股数增加 2,194 万股（相当于原持仓的 9%）。",
-     "这次披露的明细里（10/21–10/30，8 笔）：买入 2,194 万股（均价约 $0.394）。",
-     "变动时股价约 $0.430，之前近 1 个月 -28%、3 个月 -42%、6 个月 -50%、12 个月 +41%，处在一年区间（$0.300–$1.00）的低位。",
-     "这只股票平时波动就大（一天约 ±5.8%），上面这种幅度的涨在它身上算正常起伏，不当作“涨了一大段”。",
-     "这是它近 4 个月在这只股票上连续第 4 次加仓。",
-     "逐笔看（8 个交易日）：买入的量有 61% 发生在股价下跌的日子（同期下跌的日子占 50%），这段时间股价 ±0%；后半段的量是前半段的 0.4 倍，越做越少。",
-     "它之前的平均买入成本约 $0.620，这次买入价约 $0.394，比成本低 36%：在摊低成本。",
-     "持仓阶段：从建仓算起约 8 个月，持股比例最高到过 12.56%；这次之后是它在这只股票上持仓的新高。之前公告过 4 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：最像「逢低买入」（85%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入价低于自己的成本。",
-     "怎么做的：在市场上买。",
-     "前后三周它在 BMC、EMR、EWC、IMD（共 8 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
-     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
-    ],
-    "style": "多空对冲基金",
-    "tags": [
-     "连续加仓",
-     "整体加仓"
-    ],
-    "how": "在市场上买",
-    "purposes": [
-     {
-      "k": "dip",
-      "name": "逢低买入",
-      "p": 0.854
-     },
-     {
-      "k": "flow",
-      "name": "整体加仓（资金流入）",
-      "p": 0.064
-     },
-     {
-      "k": "prog",
-      "name": "按计划持续建仓",
-      "p": 0.04
-     }
-    ],
-    "strength": 54,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "03160460",
-   "code": "TLC",
-   "company": "The Lottery Corporation",
-   "date": "2026-10-30",
-   "time": "16:41",
-   "headline": "Change in substantial holding",
-   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160460",
-   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07621r6wv438n7.pdf",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-27",
-   "voting_power": [
-    6.24,
-    7.24
-   ],
-   "lodged_code": "",
-   "holder": "UniSuper",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Consumer Discretionary",
-   "insight": {
-    "action": "add_prog",
-    "label": "持续加仓，像按计划建仓",
-    "tone": "bull",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 6.24% → 7.24%，持股数增加 2,234 万股（相当于原持仓的 16%）。",
-     "这次披露的明细里（9/23–10/27，35 笔）：买入 2,469 万股（均价约 $5.05），卖出 234 万股（均价约 $5.11）。",
-     "变动时股价约 $5.30，之前近 1 个月 +10%、3 个月 -5%、6 个月 -3%、12 个月 -6%，处在一年区间（$4.72–$5.76）的中间。",
-     "这是它近 4 个月在这只股票上连续第 3 次加仓。",
-     "逐笔看（13 个交易日）：买入的量有 77% 发生在股价下跌的日子（同期下跌的日子占 44%），这段时间股价 +10%；后半段的量是前半段的 2.3 倍，越做越多。",
-     "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 6.24%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
-     "综合打分：最像「按计划持续建仓」（35%），依据：近 4 个月连续第 3 次加仓；分很多天慢慢买；持仓创了新高。其次是「普通加仓」26%、「逢低买入」24%。",
-     "怎么做的：在市场上分 13 个交易日慢慢买，不显眼。",
-     "这个结论贴着边：「近 4 个月连续第 3 次加仓」这条证据的分量差三成，结论就会变成「加仓」。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [
-     "连续加仓"
-    ],
-    "how": "在市场上分 13 个交易日慢慢买，不显眼",
-    "purposes": [
-     {
-      "k": "prog",
-      "name": "按计划持续建仓",
-      "p": 0.349
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.263
-     },
-     {
-      "k": "dip",
-      "name": "逢低买入",
-      "p": 0.237
-     }
-    ],
-    "strength": 51,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "03160423",
-   "code": "PWH",
-   "company": "PWR Holdings Limited",
-   "date": "2026-10-30",
-   "time": "16:21",
-   "headline": "Change in substantial holding",
-   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160423",
-   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/0761z30fd3h01h.pdf",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-28",
-   "voting_power": [
-    7.07,
-    5.98
-   ],
-   "lodged_code": "",
-   "holder": "AustralianSuper",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Consumer Discretionary",
-   "insight": {
-    "action": "trim_profit",
-    "label": "减仓，像获利了结",
-    "tone": "bear",
-    "confidence": "高",
-    "reasons": [
-     "持股比例 7.07% → 5.98%，持股数减少 109 万股（相当于原持仓的 15%）。",
-     "这次披露的明细里（8/27–10/28，40 笔）：买入 1.5 万股（均价约 $11.06），卖出 111 万股（均价约 $10.38）。",
-     "变动时股价约 $11.50，之前近 1 个月 +14%、3 个月 +16%、6 个月 +31%、12 个月 +31%，处在一年区间（$7.33–$12.15）的高位。",
-     "这是它近 4 个月在这只股票上连续第 2 次减仓。",
-     "逐笔看（25 个交易日）：卖出的量有 32% 发生在股价下跌的日子（同期下跌的日子占 58%），这段时间股价 -4%；后半段的量是前半段的 6.0 倍，越做越多。",
-     "持仓阶段：从能查到的最早一份公告算起约 32 个月，持股比例最高到过 8.65%；这次之后比最高点少了 31%（按股数算）。之前公告过 3 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
-     "综合打分：最像「获利了结」（80%），依据：卖之前股价涨了一大段；股价在一年区间的高位；卖出的量集中在股价上涨的日子（逢高卖）。",
-     "怎么做的：在市场上卖。",
-     "前后三周它在 A4N、PLS、QAN、SGH 加仓：这边卖、那边买，整体并没有在撤。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [
-     "连续减仓",
-     "已减三成"
-    ],
-    "how": "在市场上卖",
-    "purposes": [
-     {
-      "k": "profit",
-      "name": "获利了结",
-      "p": 0.804
-     },
-     {
-      "k": "wind",
-      "name": "分批减仓（一路在减）",
-      "p": 0.07
-     },
-     {
-      "k": "base",
-      "name": "普通减仓",
-      "p": 0.06
-     }
-    ],
-    "strength": 42,
-    "side": "sell"
-   }
-  },
-  {
-   "id": "03160080",
-   "code": "BAP",
-   "company": "Bapcor Limited",
-   "date": "2026-10-30",
-   "time": "10:48",
-   "headline": "Change in substantial holding",
-   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160080",
-   "pdf_url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07614fr8z3my16.pdf",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-26",
-   "voting_power": [
-    11.36,
-    9.52
-   ],
-   "lodged_code": "",
-   "holder": "Hostplus",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Consumer Discretionary",
-   "insight": {
-    "action": "trim_bounce",
-    "label": "趁反弹减仓",
-    "tone": "bear",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 11.36% → 9.52%，持股数减少 1,239 万股（相当于原持仓的 16%）。",
-     "这次披露的明细里（9/17–10/26，8 笔）：卖出 1,239 万股（均价约 $0.821）。",
-     "变动时股价约 $0.820，之前近 1 个月 -2%、3 个月 +105%、6 个月 +44%、12 个月 -57%，处在一年区间（$0.360–$1.89）的中低位。",
-     "这是它近 4 个月在这只股票上连续第 2 次减仓。",
-     "逐笔看（7 个交易日）：卖出的量有 3% 发生在股价下跌的日子（同期下跌的日子占 54%），这段时间股价 +5%；后半段的量是前半段的 10 倍以上，越做越多。",
-     "长短期方向不一样：长期跌了很多（近 12 个月 -54%），最近在反弹（近 3 个月 +106%）——是趁反弹卖。不知道它的成本，说不准是赚是亏，但不是“高位获利了结”，也不是“越跌越卖”。",
-     "持仓阶段：从能查到的最早一份公告算起约 8 个月，持股比例最高到过 12.8%；这次之后比最高点少了 17%（按股数算）。之前公告过 1 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 74% 的情况下一份公告还是同方向，约 6% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：最像「趁反弹减仓」（42%），依据：长期跌了很多、最近反弹时卖。其次是「普通减仓」16%、「获利了结」16%。",
-     "怎么做的：在市场上卖。",
-     "前后三周它在 HLS 加仓：这边卖、那边买，整体并没有在撤。",
-     "同一只股票上，名单里的 Australian Retirement Trust 最近一个月也在减仓：多家同向，信号更强。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [
-     "连续减仓",
-     "多家同向"
-    ],
-    "how": "在市场上卖",
-    "purposes": [
-     {
-      "k": "bounce",
-      "name": "趁反弹减仓",
-      "p": 0.415
-     },
-     {
-      "k": "base",
-      "name": "普通减仓",
-      "p": 0.164
-     },
-     {
-      "k": "profit",
-      "name": "获利了结",
-      "p": 0.164
-     }
-    ],
-    "strength": 47,
-    "side": "sell"
-   }
-  },
-  {
-   "id": "mk-2924-03155413-3A705361",
-   "code": "TAH",
-   "company": "Tabcorp Holdings Limited",
-   "date": "2026-10-29",
-   "time": "17:28",
-   "headline": "Change in substantial holding",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155413-3A705361",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155413-3A705361",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-27",
-   "voting_power": [
-    5.38,
-    6.94
-   ],
-   "lodged_code": "",
-   "holder": "L1 Capital",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Consumer Discretionary",
-   "insight": {
-    "action": "add",
-    "label": "加仓",
-    "tone": "bull",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 5.38% → 6.94%，持股数增加 3,583 万股（相当于原持仓的 29%）。",
-     "这次披露的明细里（5/27–10/28，17 笔）：买入 4,417 万股（均价约 $0.843），卖出 834 万股（均价约 $0.804）。",
-     "变动时股价约 $0.840，之前近 1 个月 -8%、3 个月 -3%、6 个月 -24%、12 个月 -21%，处在一年区间（$0.675–$1.17）的中低位。",
-     "这只股票平时波动就大（一天约 ±3.2%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
-     "期间公司有并购相关的公告（8/10「BET: BetMakers enters Scheme Implementation Deed with TAH」），从标题看这家公司是出手收购的一方（或者只是对方的公告），这里不据此下结论。",
-     "逐笔看（15 个交易日）：买入的量有 52% 发生在股价下跌的日子（同期下跌的日子占 46%），这段时间股价 +22%。",
-     "持仓阶段：从建仓算起约 6 个月，持股比例最高到过 5.38%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：几种目的的可能性接近，分不出主次，先按普通加仓看。最高的是「逢低买入」（32%）。其次是「整体加仓（资金流入）」28%、「普通加仓」21%。",
-     "怎么做的：在市场上分 15 个交易日慢慢买，不显眼。",
-     "这个结论贴着边：「买之前股价跌了一轮」这条证据的分量差三成，结论就会变成「逢低加仓」。",
-     "前后三周它在 BMC、EMR、EWC、LIN（共 7 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
-     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
-    ],
-    "style": "多空对冲基金",
-    "tags": [
-     "整体加仓"
-    ],
-    "how": "在市场上分 15 个交易日慢慢买，不显眼",
-    "purposes": [
-     {
-      "k": "dip",
-      "name": "逢低买入",
-      "p": 0.32
-     },
-     {
-      "k": "flow",
-      "name": "整体加仓（资金流入）",
-      "p": 0.278
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.209
-     }
-    ],
-    "strength": 45,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "mk-2924-03155412-2A1707076",
-   "code": "RG1",
-   "company": "Regal Partners Global Investments Limited",
-   "date": "2026-10-29",
-   "time": "17:28",
-   "headline": "Change in substantial holding - RPL",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155412-2A1707076",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155412-2A1707076",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-27",
-   "voting_power": [
-    9.81,
-    7.78
-   ],
-   "lodged_code": "",
-   "holder": "Regal Funds Management",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "",
-   "insight": {
-    "action": "own_product",
-    "label": "自家旗下产品的持股变化（不是选股）",
-    "tone": "neutral",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 9.81% → 7.78%，持股数减少 639 万股（相当于原持仓的 26%）。",
-     "这是这家基金公司自己旗下（或关联）的上市产品。基金公司持有自家产品，持股变化多半来自种子资金进出、产品回购或分红再投资、产品合并重组，不是在判断这只股票好不好，这里不做买卖目的的推断。",
-     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
-    ],
-    "style": "多空对冲基金",
-    "tags": []
-   }
-  },
-  {
-   "id": "mk-2924-03155407-2A1707074",
-   "code": "RG8",
-   "company": "Regal Asian Investments Limited",
-   "date": "2026-10-29",
-   "time": "17:25",
-   "headline": "Change in substantial holding - RPL",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155407-2A1707074",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155407-2A1707074",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-27",
-   "voting_power": [
-    24.51,
-    20.58
-   ],
-   "lodged_code": "",
-   "holder": "Regal Funds Management",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "",
-   "insight": {
-    "action": "own_product",
-    "label": "自家旗下产品的持股变化（不是选股）",
-    "tone": "neutral",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 24.51% → 20.58%，持股数减少 577 万股（相当于原持仓的 17%）。",
-     "这是这家基金公司自己旗下（或关联）的上市产品。基金公司持有自家产品，持股变化多半来自种子资金进出、产品回购或分红再投资、产品合并重组，不是在判断这只股票好不好，这里不做买卖目的的推断。",
-     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
-    ],
-    "style": "多空对冲基金",
-    "tags": []
-   }
-  },
-  {
-   "id": "mk-2924-03155406-6A1352454",
-   "code": "LUX",
-   "company": "Lux Copper Corp Limited",
-   "date": "2026-10-29",
-   "time": "17:25",
-   "headline": "Change in substantial holding",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155406-6A1352454",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155406-6A1352454",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-08-26",
-   "voting_power": [
-    7.05,
-    8.08
-   ],
-   "lodged_code": "",
-   "holder": "Perennial",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Materials",
-   "insight": {
-    "action": "add_chase",
-    "label": "顺势加仓",
-    "tone": "bull",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 7.05% → 8.08%，持股数增加 125 万股（相当于原持仓的 15%）。",
-     "这次披露的明细里（7/27–8/26，14 笔）：买入 125 万股（均价约 $0.309）。",
-     "变动时股价约 $0.350，之前近 1 个月 +17%。",
-     "这是它近 4 个月在这只股票上连续第 3 次加仓。",
-     "逐笔看（14 个交易日）：买入的量有 9% 发生在股价下跌的日子（同期下跌的日子占 26%），这段时间股价 +17%。",
-     "它之前的平均买入成本约 $0.261，这次买入价约 $0.309，比成本高 18%：已经赚钱了还在加，是加码。",
-     "持仓阶段：从建仓算起约 3 个月，持股比例最高到过 7.05%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：最像「顺势追加」（40%），依据：买入的量集中在股价上涨的日子；已经赚钱了还在加；买的过程中股价一直在涨，它还在追。其次是「普通加仓」24%、「按计划持续建仓」14%。",
-     "怎么做的：在市场上买。",
-     "前后三周它在 FLX 减仓：像是把钱从那边挪到这只（调仓）。",
-     "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
-    ],
-    "style": "主动选股基金",
-    "tags": [
-     "连续加仓",
-     "换股"
-    ],
-    "how": "在市场上买",
-    "purposes": [
-     {
-      "k": "mom",
-      "name": "顺势追加",
-      "p": 0.402
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.235
-     },
-     {
-      "k": "prog",
-      "name": "按计划持续建仓",
-      "p": 0.141
-     }
-    ],
-    "strength": 56,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "mk-2924-03155404-6A1352453",
-   "code": "LUX",
-   "company": "Lux Copper Corp Limited",
-   "date": "2026-10-29",
-   "time": "17:22",
-   "headline": "Change in substantial holding",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155404-6A1352453",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155404-6A1352453",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-07-24",
-   "voting_power": [
-    5.91,
-    7.05
-   ],
-   "lodged_code": "",
-   "holder": "Perennial",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Materials",
-   "insight": {
-    "action": "add",
-    "label": "加仓",
-    "tone": "bull",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 5.91% → 7.05%，持股数增加 138 万股（相当于原持仓的 19%）。",
-     "这次披露的明细里（7/20–7/24，4 笔）：买入 138 万股（均价约 $0.297）。",
-     "它买入的量占了同期全市场成交量的 33%：是这段时间最主要的买家之一，买得很坚决。",
-     "变动时股价约 $0.300。",
-     "期间公司公告过融资（7/15「Prospectus」），一部分买入可能来自认购新股。",
-     "这是它近 4 个月在这只股票上连续第 2 次加仓。",
-     "逐笔看（4 个交易日）：买入的量有 79% 发生在股价下跌的日子（同期下跌的日子占 80%），这段时间股价 -5%。",
-     "它之前的平均买入成本约 $0.254，这次买入价约 $0.297，比成本高 17%：已经赚钱了还在加，是加码。",
-     "持仓阶段：从建仓算起约 3 个月，持股比例最高到过 5.91%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：没有哪种特别的目的明显占上风，按普通加仓看（40%）。其次是「换股调入」19%、「顺势追加」14%。",
-     "怎么做的：在市场上买，是同期最主要的买家之一。",
-     "前后三周它在 FLX 减仓：像是把钱从那边挪到这只（调仓）。",
-     "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
-    ],
-    "style": "主动选股基金",
-    "tags": [
-     "连续加仓",
-     "换股"
-    ],
-    "how": "在市场上买，是同期最主要的买家之一",
-    "purposes": [
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.396
-     },
-     {
-      "k": "swap",
-      "name": "换股调入",
-      "p": 0.194
-     },
-     {
-      "k": "mom",
-      "name": "顺势追加",
-      "p": 0.141
-     }
-    ],
-    "strength": 66,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "mk-2924-03155391-6A1352448",
-   "code": "LUX",
-   "company": "Lux Copper Corp Limited",
-   "date": "2026-10-29",
-   "time": "17:10",
-   "headline": "Becoming a substantial holder",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155391-6A1352448",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03155391-6A1352448",
-   "price_sensitive": false,
-   "type": "becoming",
-   "change_date": "2026-07-17",
-   "voting_power": [
-    5.91
-   ],
-   "lodged_code": "",
-   "holder": "Perennial",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Materials",
-   "insight": {
-    "action": "build_placement",
-    "label": "参与配售建仓",
-    "tone": "bull",
-    "confidence": "高",
-    "reasons": [
-     "持股比例首次达到 5.91%，共 714 万股。",
-     "成为大股东前 4 个月（7/17，1 笔）：买入 714 万股（均价约 $0.254）。",
-     "它买入的量是同期整个市场成交量的 1.6 倍：不可能都是在场内成交的，大部分应该是认购新股（配售）、大宗交易或场外转让。",
-     "变动时股价约 $0.315。",
-     "公司在 7/15「Prospectus」公告了融资：这次买入很可能主要是认购新股（参与融资，价格通常比市价低），不是在市场上抢筹。",
-     "现有持仓的 100% 是最近 4 个月净买入的，属于快速建仓。",
-     "这家基金的习惯（按它过去 8 次有后续的动作统计）：约 66% 的情况下一份公告还是同方向，约 26% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "折价：这批买入的均价约 $0.254，比同期股价的最低收盘价（$0.285）还低 11%——在市场上买不到这个价，是场外按折扣价拿的（配售、折价大宗或行权）。价格不是它在市场上挑的，谈不上“逢低”或“追涨”。",
-     "综合打分：最像「参与融资」（95%），依据：公司同期公告了融资，而且买入量超过场内成交量或总股本明显增加；买入量超过同期全市场成交量，是一次性拿下的。",
-     "怎么做的：多半是认购新股（配售）。至于为什么：从股价和成本上看不出特别的动机。",
-     "前后三周它在 FLX 减仓：像是把钱从那边挪到这只（调仓）。",
-     "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
-    ],
-    "style": "主动选股基金",
-    "tags": [
-     "折价拿货",
-     "参与融资",
-     "换股"
-    ],
-    "how": "多半是认购新股（配售）",
-    "why": {
-     "k": "base",
-     "name": "普通加仓",
-     "p": 0.582
-    },
-    "purposes": [
-     {
-      "k": "plc",
-      "name": "参与融资",
-      "p": 0.947
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.031
-     },
-     {
-      "k": "swap",
-      "name": "换股调入",
-      "p": 0.015
-     }
-    ],
-    "strength": 70,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "mk-2924-03154537-3A705220",
-   "code": "BAP",
-   "company": "BAPCOR LIMITED",
-   "date": "2026-10-28",
-   "time": "16:12",
-   "headline": "Ceasing to be a substantial holder",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03154537-3A705220",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03154537-3A705220",
-   "price_sensitive": false,
-   "type": "ceasing",
-   "change_date": "2026-10-26",
-   "voting_power": [],
-   "lodged_code": "",
-   "holder": "Australian Retirement Trust",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Consumer Discretionary",
-   "insight": {
-    "action": "exit_wind",
-    "label": "分几次减到 5% 以下",
-    "tone": "bear",
-    "confidence": "中",
-    "reasons": [
-     "持股比例降到 5% 以下（上一次披露是 6.93%）。之后的买卖不用再公告。",
-     "这次披露的明细里（9/23–10/26，6 笔）：买入 13.7 万股（均价约 $0.810），卖出 1,496 万股（均价约 $0.819）。",
-     "变动时股价约 $0.820，之前近 1 个月 -2%、3 个月 +105%、6 个月 +44%、12 个月 -57%，处在一年区间（$0.360–$1.89）的中低位。",
-     "这是它近 4 个月在这只股票上连续第 3 次减仓。",
-     "上一份公告时持有 4,662 万股，这次明细里净卖出 1,483 万股：估计还剩约 3,179 万股（约 4.7%，没算总股本的变化）。",
-     "长短期方向不一样：长期跌了很多（近 12 个月 -54%），最近在反弹（近 3 个月 +106%）——是趁反弹卖。不知道它的成本，说不准是赚是亏，但不是“高位获利了结”，也不是“越跌越卖”。",
-     "持仓阶段：从能查到的最早一份公告算起约 7 个月，持股比例最高到过 11.4%；这次之后比最高点至少少了 56%（按持股比例算，被增发摊薄的部分也算在里面）。之前公告过 0 次买入、3 次减仓。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "综合打分：最像「分批减仓（一路在减）」（35%），依据：已经比最高点少了 56%；近 4 个月连续第 3 次减仓；之前已经减过，这次减到了 5% 以下。其次是「趁反弹减仓」28%、「普通减仓」11%。",
-     "怎么做的：在市场上卖。",
-     "这个结论贴着边：「长期跌了很多、最近反弹时卖」这条证据的分量差三成，结论就会变成「趁反弹减到 5% 以下」。",
-     "前后三周它在 AZJ、MTS、NWH、PPT（共 5 只） 加仓：这边卖、那边买，整体并没有在撤。",
-     "同一只股票上，名单里的 Hostplus 最近一个月也在减仓：多家同向，信号更强。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [
-     "连续减仓",
-     "已减三成",
-     "多家同向"
-    ],
-    "how": "在市场上卖",
-    "purposes": [
-     {
-      "k": "wind",
-      "name": "分批减仓（一路在减）",
-      "p": 0.346
-     },
-     {
-      "k": "bounce",
-      "name": "趁反弹减仓",
-      "p": 0.281
-     },
-     {
-      "k": "base",
-      "name": "普通减仓",
-      "p": 0.111
-     }
-    ],
-    "strength": 83,
-    "side": "sell"
-   }
-  },
-  {
-   "id": "mk-2924-03154404-3A705195",
-   "code": "ACL",
-   "company": "Australian Clinical Labs Limited",
-   "date": "2026-10-28",
-   "time": "12:26",
-   "headline": "Change in substantial holding",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03154404-3A705195",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03154404-3A705195",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-27",
-   "voting_power": [
-    8.21,
-    7.2
-   ],
-   "lodged_code": "",
-   "holder": "Colonial First State (CFS)",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Health Care",
-   "insight": {
-    "action": "trim_profit",
-    "label": "减仓，像获利了结",
-    "tone": "bear",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 8.21% → 7.2%，持股数减少 196 万股（相当于原持仓的 13%）。",
-     "这次披露的明细里（5/18–10/27，130 笔）：买入 265 万股（均价约 $2.40），卖出 461 万股（均价约 $2.61）。",
-     "变动时股价约 $2.96，之前近 1 个月 +7%、3 个月 +23%、6 个月 +53%、12 个月 +9%，处在一年区间（$1.83–$2.99）的高位。",
-     "同期小盘股指数（Small Ordinaries）3 个月 -5%、12 个月 -16%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
-     "持仓阶段：从首次越过 5% 披露线算起约 23 个月，持股比例最高到过 8.21%；这次之后比最高点少了 13%（按股数算）。之前公告过 4 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 9 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 30% 会在 3 个月内掉头——样本还少，仅供参考。",
-     "综合打分：最像「获利了结」（71%），依据：卖之前股价涨了一大段；股价在一年区间的高位；已经拿了一年半以上。其次是「仓位管理（涨多了减一点）」17%。",
-     "怎么做的：在市场上卖。",
-     "前后三周它在 KAR 加仓：这边卖、那边买，整体并没有在撤。",
-     "平台/多经理：把钱分给很多外部经理和指数组合，合计持仓的变化信号最弱。"
-    ],
-    "style": "平台/多经理",
-    "tags": [],
-    "how": "在市场上卖",
-    "purposes": [
-     {
-      "k": "profit",
-      "name": "获利了结",
-      "p": 0.706
-     },
-     {
-      "k": "rebal",
-      "name": "仓位管理（涨多了减一点）",
-      "p": 0.169
-     },
-     {
-      "k": "base",
-      "name": "普通减仓",
-      "p": 0.072
-     }
-    ],
-    "strength": 24,
-    "side": "sell"
-   }
-  },
-  {
-   "id": "mk-2924-03153906-2A1706467",
-   "code": "MYG",
-   "company": "MAYFIELD GROUP HOLDINGS LIMITED",
-   "date": "2026-10-27",
-   "time": "18:34",
-   "headline": "Change in substantial holding - Amended",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153906-2A1706467",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153906-2A1706467",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-23",
-   "voting_power": [
-    5.99,
-    7.12
-   ],
-   "lodged_code": "",
-   "holder": "Ellerston Capital",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Industrials",
-   "insight": {
-    "action": "add_dip",
-    "label": "逢低加仓",
-    "tone": "bull",
-    "confidence": "高",
-    "reasons": [
-     "注意：这份公告的逐笔明细加总和持股数的变化对不上（明细多半没读全）。下面的方向和幅度按持股数判断，明细里的均价、买卖时间和交易形状不可信，没有用。",
-     "持股比例 5.99% → 7.12%，持股数增加 153 万股（相当于原持仓的 22%）。",
-     "这次披露的明细里（4/2–10/26，23 笔）：买入 239 万股，卖出 66.8 万股。",
-     "变动时股价约 $1.52，之前近 1 个月 -33%、3 个月 -33%、6 个月 -39%、12 个月 -9%，处在一年区间（$1.52–$3.38）的低位。",
-     "同期小盘股指数（Small Ordinaries）3 个月 -4%、12 个月 -17%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
-     "这只股票平时波动就大（一天约 ±4.5%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
-     "持仓阶段：从建仓算起约 14 个月，持股比例最高到过 7.15%；这次之后是它在这只股票上持仓的新高。之前公告过 2 次买入、0 次减仓。",
-     "综合打分：最像「逢低买入」（76%），依据：买之前股价跌了一轮；股价在一年区间的低位。其次是「普通加仓」14%。",
-     "怎么做的：在市场上买。",
-     "主动选股基金：基金经理自己挑股票，增减持通常反映对这家公司的看法。"
-    ],
-    "style": "主动选股基金",
-    "tags": [],
-    "how": "在市场上买",
-    "purposes": [
-     {
-      "k": "dip",
-      "name": "逢低买入",
-      "p": 0.761
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.142
-     },
-     {
-      "k": "mom",
-      "name": "顺势追加",
-      "p": 0.034
-     }
-    ],
-    "strength": 43,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "mk-2924-03153784-2A1706391",
-   "code": "QAN",
-   "company": "Qantas Airways Ltd",
-   "date": "2026-10-27",
-   "time": "16:20",
-   "headline": "Change in substantial holding",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153784-2A1706391",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153784-2A1706391",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-23",
-   "voting_power": [
-    7.32,
-    8.43
-   ],
-   "lodged_code": "",
-   "holder": "AustralianSuper",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Industrials",
-   "insight": {
-    "action": "add_dip",
-    "label": "逢低加仓",
-    "tone": "bull",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 7.32% → 8.43%，持股数增加 1,678 万股（相当于原持仓的 15%）。",
-     "这次披露的明细里（8/11–10/23，105 笔）：买入 1,756 万股（均价约 $8.97），卖出 78.0 万股（均价约 $8.45）。",
-     "变动时股价约 $8.42，之前近 1 个月 -8%、3 个月 -16%、6 个月 ±0%、12 个月 -20%，处在一年区间（$8.15–$10.87）的低位。",
-     "这是它近 4 个月在这只股票上连续第 2 次加仓。",
-     "逐笔看（39 个交易日）：买入的量有 72% 发生在股价下跌的日子（同期下跌的日子占 62%），这段时间股价 -17%。",
-     "持仓阶段：从建仓算起约 10 个月，持股比例最高到过 7.32%；这次之后是它在这只股票上持仓的新高。之前公告过 3 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
-     "综合打分：最像「逢低买入」（74%），依据：股价在一年区间的低位；买之前股价跌了一轮；买的过程中股价一直在跌，它没有停。其次是「普通加仓」10%、「按计划持续建仓」9%。",
-     "怎么做的：在市场上分 39 个交易日慢慢买，不显眼。",
-     "前后三周它在 CPU、PWH 减仓：有买有卖，属于正常调整。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [
-     "连续加仓"
-    ],
-    "how": "在市场上分 39 个交易日慢慢买，不显眼",
-    "purposes": [
-     {
-      "k": "dip",
-      "name": "逢低买入",
-      "p": 0.741
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.096
-     },
-     {
-      "k": "prog",
-      "name": "按计划持续建仓",
-      "p": 0.094
-     }
-    ],
-    "strength": 36,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "mk-2924-03153750-2A1706375",
-   "code": "ZIP",
-   "company": "ZIP CO LIMITED..",
-   "date": "2026-10-27",
-   "time": "15:08",
-   "headline": "Ceasing to be a substantial holder",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153750-2A1706375",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153750-2A1706375",
-   "price_sensitive": false,
-   "type": "ceasing",
-   "change_date": "2026-10-23",
-   "voting_power": [],
-   "lodged_code": "",
-   "holder": "Australian Retirement Trust",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Financials",
-   "insight": {
-    "action": "slip",
-    "label": "小幅卖出，刚好跌破 5% 线",
-    "tone": "neutral",
-    "confidence": "中",
-    "reasons": [
-     "持股比例降到 5% 以下（上一次披露是 5.045%）。之后的买卖不用再公告。",
-     "这次披露的明细里（10/16–10/23，7 笔）：买入 38.6 万股（均价约 $2.10），卖出 330 万股（均价约 $1.26）。",
-     "变动时股价约 $1.46，之前近 1 个月 -35%、3 个月 -42%、6 个月 -42%、12 个月 -64%，处在一年区间（$1.45–$4.10）的低位。",
-     "上一次披露时就只比 5% 高一点，这次只卖了很少一部分就跌破了披露线，谈不上清仓。",
-     "它 11 天前的公告还是加仓，这么快就掉头。",
-     "上一份公告时持有 6,286 万股，这次明细里净卖出 292 万股：估计还剩约 5,994 万股（约 4.8%，没算总股本的变化）。",
-     "持仓阶段：从首次越过 5% 披露线算起约 1 个月，持股比例最高到过 5.04%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "形式上只是刚好跌破 5% 线；综合打分：最像「止损或看法变差」（67%），依据：卖之前股价跌了不少；股价在一年区间的低位。其次是「短线交易」17%。",
-     "怎么做的：在市场上卖。",
-     "前后三周它在 AZJ、MTS、NWH、PPT（共 5 只） 加仓：这边卖、那边买，整体并没有在撤。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [],
-    "how": "在市场上卖",
-    "purposes": [
-     {
-      "k": "stop",
-      "name": "止损或看法变差",
-      "p": 0.672
-     },
-     {
-      "k": "short",
-      "name": "短线交易",
-      "p": 0.17
-     },
-     {
-      "k": "base",
-      "name": "普通减仓",
-      "p": 0.072
-     }
-    ],
-    "strength": 8,
-    "side": "sell"
-   }
-  },
-  {
-   "id": "mk-2924-03153184-2A1706169",
-   "code": "GTI",
-   "company": "Gratifii Ltd",
-   "date": "2026-10-26",
-   "time": "16:46",
-   "headline": "Change in substantial holding",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153184-2A1706169",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153184-2A1706169",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-22",
-   "voting_power": [
-    19.31,
-    18.19
-   ],
-   "lodged_code": "",
-   "holder": "Regal Funds Management",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Information Technology",
-   "insight": {
-    "action": "trim_loss",
-    "label": "减仓，像止损",
-    "tone": "bear",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 19.31% → 18.19%，持股数减少 615 万股（相当于原持仓的 5%）。",
-     "这次披露的明细里（8/6–10/22，7 笔）：卖出 615 万股（均价约 $0.020）。",
-     "变动时股价约 $0.026，之前近 1 个月 -13%、3 个月 +8%、6 个月 -48%、12 个月 -73%，处在一年区间（$0.018–$0.095）的低位。",
-     "同期小盘股指数（Small Ordinaries）3 个月 -4%、12 个月 -17%：下面说这只股票“涨了/跌了”，看的是它比大盘多涨或多跌的部分。",
-     "这是它近 4 个月在这只股票上连续第 2 次减仓。",
-     "逐笔看（7 个交易日）：卖出的量有 13% 发生在股价下跌的日子（同期下跌的日子占 22%），这段时间股价 +44%。",
-     "减掉的不到原持仓的一成多，属于小幅减仓。",
-     "长短期方向不一样：长期跌了很多（近 12 个月 -56%），最近在反弹（近 3 个月 +12%）——是趁反弹卖。不知道它的成本，说不准是赚是亏，但不是“高位获利了结”，也不是“越跌越卖”。",
-     "持仓阶段：从建仓算起约 31 个月，持股比例最高到过 19.31%。之前公告过 3 次买入、2 次减仓。",
-     "这家基金的习惯（按它过去 87 次有后续的动作统计）：约 63% 的情况下一份公告还是同方向，约 16% 会在 3 个月内掉头——属于一般水平。",
-     "收购线：卖之前持股 19.31%，贴着 20% 的收购线；这次只减到 18.19%。贴着线的大股东小幅减持，常常只是给自己留出余地（比如准备参与下一次融资），不一定是看法变差。",
-     "流动性：卖之前的持仓相当于这只股票约 127 个交易日的全部成交量。这么大的仓位在市场上卖不动，只能分很多次慢慢减，或者找人整块接走——所以“卖得慢、每次卖得少”不代表不坚决。",
-     "综合打分：最像「止损或看法变差」（36%），依据：卖之前股价跌了不少；股价在一年区间的低位。其次是「普通减仓」18%、「趁反弹减仓」17%。",
-     "怎么做的：在市场上卖。",
-     "注意：这次只减了持仓的 5%，大头还留着，而且这个仓位在市场上本来就卖不动，卖之前又贴着 20% 收购线。“止损”是认错离场的意思，用在这里重了：更像是在股价不好的时候先降一点风险。所以把握最多算“中”。",
-     "前后三周它在 ELS 加仓：这边卖、那边买，像是换股（调仓）。",
-     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
-    ],
-    "style": "多空对冲基金",
-    "tags": [
-     "贴着20%线",
-     "仓位难卖",
-     "连续减仓",
-     "换股"
-    ],
-    "how": "在市场上卖",
-    "purposes": [
-     {
-      "k": "stop",
-      "name": "止损或看法变差",
-      "p": 0.365
-     },
-     {
-      "k": "base",
-      "name": "普通减仓",
-      "p": 0.184
-     },
-     {
-      "k": "bounce",
-      "name": "趁反弹减仓",
-      "p": 0.166
-     }
-    ],
-    "strength": 30,
-    "side": "sell"
-   }
-  },
-  {
-   "id": "mk-2924-03153152-3A704973",
-   "code": "CPU",
-   "company": "Computershare Limited",
-   "date": "2026-10-26",
-   "time": "16:23",
-   "headline": "Change in substantial holding",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153152-3A704973",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153152-3A704973",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-22",
-   "voting_power": [
-    10.91,
-    9.9
-   ],
-   "lodged_code": "",
-   "holder": "AustralianSuper",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Industrials",
-   "insight": {
-    "action": "trim_profit",
-    "label": "减仓，像获利了结",
-    "tone": "bear",
-    "confidence": "高",
-    "reasons": [
-     "持股比例 10.91% → 9.9%，持股数减少 586 万股（相当于原持仓的 9%）。",
-     "这次披露的明细里（10/8–10/22，15 笔）：买入 2.1 万股（均价约 $42.37），卖出 588 万股（均价约 $41.59）。",
-     "它卖出的量占了同期全市场成交量的 34%：是这段时间最主要的卖家之一，卖得很坚决。",
-     "变动时股价约 $42.99，之前近 1 个月 +3%、3 个月 +9%、6 个月 +42%、12 个月 +16%，处在一年区间（$27.67–$43.29）的高位。",
-     "这是它近 4 个月在这只股票上连续第 2 次减仓。",
-     "逐笔看（11 个交易日）：卖出的量有 19% 发生在股价下跌的日子（同期下跌的日子占 36%），这段时间股价 +8%。",
-     "减掉的不到原持仓的一成多，属于小幅减仓。",
-     "持仓阶段：从能查到的最早一份公告算起约 30 个月，持股比例最高到过 11.94%；这次之后比最高点少了 19%（按股数算）。之前公告过 1 次买入、1 次减仓。",
-     "这家基金的习惯（按它过去 45 次有后续的动作统计）：约 84% 的情况下一份公告还是同方向，约 4% 会在 3 个月内掉头——一旦开始就倾向一路做下去。",
-     "综合打分：最像「获利了结」（84%），依据：卖之前股价涨了一大段；股价在一年区间的高位；卖出的量集中在股价上涨的日子（逢高卖）。",
-     "怎么做的：在市场上卖，是同期最主要的卖家之一。",
-     "前后三周它在 A4N、PLS、QAN、SGH 加仓：这边卖、那边买，整体并没有在撤。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [
-     "连续减仓"
-    ],
-    "how": "在市场上卖，是同期最主要的卖家之一",
-    "purposes": [
-     {
-      "k": "profit",
-      "name": "获利了结",
-      "p": 0.845
-     },
-     {
-      "k": "rebal",
-      "name": "仓位管理（涨多了减一点）",
-      "p": 0.056
-     },
-     {
-      "k": "base",
-      "name": "普通减仓",
-      "p": 0.042
-     }
-    ],
-    "strength": 52,
-    "side": "sell"
-   }
-  },
-  {
-   "id": "mk-2924-03153150-2A1706134",
-   "code": "HUB",
-   "company": "HUB24 LIMITED",
-   "date": "2026-10-26",
-   "time": "16:21",
-   "headline": "Becoming a substantial holder",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153150-2A1706134",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153150-2A1706134",
-   "price_sensitive": false,
-   "type": "becoming",
-   "change_date": "2026-10-21",
-   "voting_power": [
-    5.07
-   ],
-   "lodged_code": "",
-   "holder": "UniSuper",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Financials",
-   "insight": {
-    "action": "build_dip",
-    "label": "逢低建仓",
-    "tone": "bull",
-    "confidence": "中",
-    "reasons": [
-     "持股比例首次达到 5.07%，共 414 万股。",
-     "成为大股东前 4 个月（6/19–10/22，78 笔）：买入 247 万股（均价约 $72.47），卖出 37.1 万股（均价约 $79.89）。",
-     "变动时股价约 $66.79，之前近 1 个月 -4%、3 个月 -22%、6 个月 -22%、12 个月 -44%，处在一年区间（$61.31–$118.59）的低位。",
-     "这只股票平时波动就大（一天约 ±2.8%），上面这种幅度的跌在它身上算正常起伏，不当作“跌了一大段”。",
-     "逐笔看（33 个交易日）：买入的量有 73% 发生在股价下跌的日子（同期下跌的日子占 57%），这段时间股价 -15%；后半段的量是前半段的 2.2 倍，越做越多。",
-     "现有持仓里约 51% 是最近 4 个月净买入的。",
-     "综合打分：最像「逢低买入」（94%），依据：买之前股价跌了一轮；股价在一年区间的低位；买入的量集中在股价下跌的日子。",
-     "怎么做的：在市场上分 33 个交易日慢慢买，不显眼。",
-     "注意：这份 603 里近 4 个月买的只占现有持仓的 51% 左右，其余是更早买的（603 不要求列出），那部分是什么价位、为什么买的看不出来；而且 603 只要求列买入，这期间有没有卖过也不一定看得到。所以把握最多算“中”。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [],
-    "how": "在市场上分 33 个交易日慢慢买，不显眼",
-    "purposes": [
-     {
-      "k": "dip",
-      "name": "逢低买入",
-      "p": 0.94
-     },
-     {
-      "k": "base",
-      "name": "普通加仓",
-      "p": 0.037
-     },
-     {
-      "k": "mom",
-      "name": "顺势追加",
-      "p": 0.009
-     }
-    ],
-    "strength": 48,
-    "side": "buy"
-   }
-  },
-  {
-   "id": "mk-2924-03153110-3A704959",
-   "code": "ANN",
-   "company": "ANSELL LIMITED",
-   "date": "2026-10-26",
-   "time": "15:33",
-   "headline": "Ceasing to be a substantial holder",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153110-3A704959",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03153110-3A704959",
-   "price_sensitive": false,
-   "type": "ceasing",
-   "change_date": "2026-10-22",
-   "voting_power": [],
-   "lodged_code": "",
-   "holder": "Australian Retirement Trust",
-   "group": "养老金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Health Care",
-   "insight": {
-    "action": "slip",
-    "label": "小幅卖出，刚好跌破 5% 线",
-    "tone": "neutral",
-    "confidence": "中",
-    "reasons": [
-     "持股比例降到 5% 以下（上一次披露是 5.076%）。之后的买卖不用再公告。",
-     "这次披露的明细里（2/5–10/22，188 笔）：买入 272 万股（均价约 $32.03），卖出 306 万股（均价约 $35.54）。",
-     "变动时股价约 $45.76，之前近 1 个月 +8%、3 个月 +42%、6 个月 +70%、12 个月 +36%，处在一年区间（$25.05–$46.35）的高位。",
-     "上一次披露时就只比 5% 高一点，这次只卖了很少一部分就跌破了披露线，谈不上清仓。",
-     "逐笔看（53 个交易日）：卖出的量有 22% 发生在股价下跌的日子（同期下跌的日子占 40%），这段时间股价 +42%。",
-     "上一份公告时持有 730 万股，这次明细里净卖出 33.7 万股：估计还剩约 696 万股（约 4.8%，没算总股本的变化）。",
-     "持仓阶段：从首次越过 5% 披露线算起约 9 个月，持股比例最高到过 5.08%。之前公告过 1 次买入、0 次减仓。这是它成为大股东以来第一次减仓。",
-     "这家基金的习惯（按它过去 13 次有后续的动作统计）：约 50% 的情况下一份公告还是同方向，约 24% 会在 3 个月内掉头——经常做一段就反过来，单独一份公告的分量要打折。",
-     "形式上只是刚好跌破 5% 线；综合打分：最像「获利了结」（69%），依据：卖之前股价涨了一大段；股价在一年区间的高位；卖出的量集中在股价上涨的日子（逢高卖）。其次是「仓位管理（涨多了减一点）」19%。",
-     "怎么做的：在市场上分 53 个交易日慢慢卖，不显眼。",
-     "前后三周它在 AZJ、MTS、NWH、PPT（共 5 只） 加仓：这边卖、那边买，整体并没有在撤。",
-     "养老金：钱来自会员供款，持仓常是多个组合加在一起，不少买卖只是资产配置或资金进出，不一定代表看法。"
-    ],
-    "style": "养老金",
-    "tags": [],
-    "how": "在市场上分 53 个交易日慢慢卖，不显眼",
-    "purposes": [
-     {
-      "k": "profit",
-      "name": "获利了结",
-      "p": 0.692
-     },
-     {
-      "k": "rebal",
-      "name": "仓位管理（涨多了减一点）",
-      "p": 0.191
-     },
-     {
-      "k": "base",
-      "name": "普通减仓",
-      "p": 0.053
-     }
-    ],
-    "strength": 10,
-    "side": "sell"
-   }
-  },
-  {
-   "id": "mk-2924-03152641-6A1351121",
-   "code": "EMR",
-   "company": "EMERALD RESOURCES NL",
-   "date": "2026-10-26",
-   "time": "08:18",
-   "headline": "Change in substantial holding - Amendment",
-   "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03152641-6A1351121",
-   "pdf_url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03152641-6A1351121",
-   "price_sensitive": false,
-   "type": "change",
-   "change_date": "2026-10-21",
-   "voting_power": [
-    5.05,
-    6.29
-   ],
-   "lodged_code": "",
-   "holder": "L1 Capital",
-   "group": "主动基金",
-   "confidence": "高",
-   "ocr": false,
-   "sector": "Materials",
-   "insight": {
-    "action": "add",
-    "label": "加仓",
-    "tone": "bull",
-    "confidence": "中",
-    "reasons": [
-     "持股比例 5.05% → 6.29%，持股数增加 822 万股（相当于原持仓的 25%）。",
-     "这次披露的明细里（9/28–10/23，13 笔）：买入 822 万股（均价约 $6.40）。",
-     "它买入的量占了同期全市场成交量的 30%：是这段时间最主要的买家之一，买得很坚决。",
-     "变动时股价约 $6.31，之前近 1 个月 -10%、3 个月 +16%、6 个月 -2%、12 个月 +21%，处在一年区间（$4.48–$8.00）的中间。",
-     "这是它近 4 个月在这只股票上连续第 2 次加仓。",
-     "逐笔看（13 个交易日）：买入的量有 95% 发生在股价下跌的日子（同期下跌的日子占 65%），这段时间股价 -17%；后半段的量是前半段的 4.1 倍，越做越多。",
-     "持仓阶段：从建仓算起约 5 个月，持股比例最高到过 5.05%；这次之后是它在这只股票上持仓的新高。之前公告过 1 次买入、0 次减仓。",
-     "这家基金的习惯（按它过去 27 次有后续的动作统计）：约 79% 的情况下一份公告还是同方向，约 9% 会在 3 个月内掉头——属于一般水平。",
-     "综合打分：几种目的的可能性接近，分不出主次，先按普通加仓看。最高的是「逢低买入」（26%）。其次是「整体加仓（资金流入）」25%、「顺势追加」20%。",
-     "怎么做的：在市场上买，是同期最主要的买家之一。",
-     "这个结论贴着边：「买入的量集中在股价下跌的日子」这条证据的分量差三成，结论就会变成「逢低加仓」。",
-     "前后三周它在 BMC、EWC、LIN、MIN（共 7 只） 也在加仓，没看到减仓：可能有新资金进来，在整体加仓。",
-     "多空对冲基金：既做多也做空，仓位变化快，一部分买卖可能是对冲或短线交易。"
-    ],
-    "style": "多空对冲基金",
-    "tags": [
-     "连续加仓",
-     "整体加仓"
-    ],
-    "how": "在市场上买，是同期最主要的买家之一",
-    "purposes": [
-     {
-      "k": "dip",
-      "name": "逢低买入",
-      "p": 0.258
-     },
-     {
-      "k": "flow",
-      "name": "整体加仓（资金流入）",
-      "p": 0.247
-     },
-     {
-      "k": "mom",
-      "name": "顺势追加",
-      "p": 0.199
-     }
-    ],
-    "strength": 72,
     "side": "buy"
    }
   }
